@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "set-1",
+    "title": "Time, Ships & Stripes",
+    "cards": [
+      {
+        "id": "tt-1-1",
+        "guid": "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+        "episodeTitle": "Fun Facts About Clocks",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/fcd9b0c4-e490-11f1-aba1-0b1c262de91f/image/4748c5a021daf48c98f7c49987de7a26.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8403631983.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-clocks/id1810507693?i=1000803081174&uo=4",
+        "durationSec": 1035,
+        "cueSeconds": 245,
+        "category": "History",
+        "statement": "America's very first mechanical alarm clock (built in 1787) could only ever ring at 4:00 a.m.",
+        "isLie": false,
+        "revealNote": "TRUTH! Clockmaker Levi Hutchins built it with a single fixed pin set to his exact wake-up time of 4:00 a.m."
+      },
+      {
+        "id": "tt-1-2",
+        "guid": "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
+        "episodeTitle": "Fun Facts About the Mayflower",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020/image/0fd2f702c40dae2893343a5c65727631.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3803890172.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 1016,
+        "cueSeconds": 185,
+        "category": "History",
+        "statement": "Mayflower passengers repaired a cracked wooden ship beam mid-Atlantic using a giant Dutch iron jackscrew.",
+        "isLie": false,
+        "revealNote": "TRUTH! Without that giant iron screw passengers happened to bring from Holland, the ship would have turned back."
+      },
+      {
+        "id": "tt-1-3",
+        "guid": "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
+        "episodeTitle": "Fun Facts About Zebras",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/5e6aa858-e2f1-11f1-906d-a3f092fe795d/image/28fcc65a28f5c5884c5ad0065eb94688.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1489570567.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-zebras/id1810507693?i=1000802656276&uo=4",
+        "durationSec": 930,
+        "cueSeconds": 170,
+        "category": "Animals",
+        "statement": "Zebras evolved black-and-white stripes mainly so lions can't spot them hiding in tall golden grass.",
+        "isLie": true,
+        "revealNote": "LIE! Lions can't even see stripes clearly from 164 feet away—stripes actually scramble the flight vision of biting horseflies!"
+      }
+    ]
+  },
+  {
+    "id": "set-2",
+    "title": "Body Speed & Secret Seeds",
+    "cards": [
+      {
+        "id": "tt-2-1",
+        "guid": "2dbdf010-e3b0-11f1-9667-57e19642bd55",
+        "episodeTitle": "Fun Facts About Your Nervous System",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/2dbdf010-e3b0-11f1-9667-57e19642bd55/image/baf2e1f381c18a2a6f1b1cf0d5d7da63.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1560107009.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-your-nervous-system/id1810507693?i=1000802884111&uo=4",
+        "durationSec": 879,
+        "cueSeconds": 145,
+        "category": "The Human Body",
+        "statement": "Insulated nerve signals in your body can zip along at speeds up to 268 miles per hour.",
+        "isLie": false,
+        "revealNote": "TRUTH! Myelin-insulated alpha motor neurons fire electrical impulses faster than a Formula 1 car."
+      },
+      {
+        "id": "tt-2-2",
+        "guid": "89a8b538-e156-11f1-b956-7b98132a01bb",
+        "episodeTitle": "Fun Facts About the Svalbard Global Seed Vault",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/89a8b538-e156-11f1-b956-7b98132a01bb/image/b8178448a403b204b00f1a2d390897a6.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3676506842.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-svalbard-global-seed-vault/id1810507693?i=1000802205943&uo=4",
+        "durationSec": 947,
+        "cueSeconds": 140,
+        "category": "Geography",
+        "statement": "The Svalbard Global Seed Vault is built deep inside Arctic permafrost so seeds stay frozen even if the power fails.",
+        "isLie": false,
+        "revealNote": "TRUTH! Perched on a remote Norwegian island, the permafrost acts as a natural backup freezer."
+      },
+      {
+        "id": "tt-2-3",
+        "guid": "bbb2aa96-cc27-11f1-b92e-a3b70506d84d",
+        "episodeTitle": "Fun Facts About Blood Cells",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/bbb2aa96-cc27-11f1-b92e-a3b70506d84d/image/1fd9df7f98765ba1f62681bc8fc95d88.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9965046763.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-blood-cells/id1810507693?i=1000797219273&uo=4",
+        "durationSec": 882,
+        "cueSeconds": 365,
+        "category": "The Human Body",
+        "statement": "Every red blood cell in your body has a giant nucleus that takes up half the cell so it can divide rapidly.",
+        "isLie": true,
+        "revealNote": "LIE! Mature human red blood cells actually eject their nucleus to maximize room for oxygen-carrying hemoglobin!"
+      }
+    ]
+  },
+  {
+    "id": "set-3",
+    "title": "Toast, Squid & Horses",
+    "cards": [
+      {
+        "id": "tt-3-1",
+        "guid": "60e6d496-dcb4-11f1-a6ef-a339681d88a8",
+        "episodeTitle": "Fun Facts About Toast",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/60e6d496-dcb4-11f1-a6ef-a339681d88a8/image/294ed9594319b277846b66089e6ad86e.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7320917416.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-toast/id1810507693?i=1000800955034&uo=4",
+        "durationSec": 908,
+        "cueSeconds": 155,
+        "category": "Food",
+        "statement": "Ancient Romans invented toast partly as a clever way to preserve stale bread and mask slightly off flavors.",
+        "isLie": false,
+        "revealNote": "TRUTH! The English word 'toast' even comes from the Latin 'tostum,' meaning to scorch or burn."
+      },
+      {
+        "id": "tt-3-2",
+        "guid": "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
+        "episodeTitle": "Fun Facts About Squid",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/8ba0d37c-dbe6-11f1-aa26-0fea8a87be53/image/3dcaa3a7440fb897860a69aca5eec1f5.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6448341355.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-squid/id1810507693?i=1000800725792&uo=4",
+        "durationSec": 1006,
+        "cueSeconds": 145,
+        "category": "Animals",
+        "statement": "Squid have three hearts—two to pump blood through their gills and one to pump it to the rest of their body.",
+        "isLie": false,
+        "revealNote": "TRUTH! Just like octopuses, squid are triple-hearted cephalopods with blue copper-based blood."
+      },
+      {
+        "id": "tt-3-3",
+        "guid": "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
+        "episodeTitle": "Fun Facts About Horses",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/dffbf7ae-d8ac-11f1-b1e2-539421f25cc4/image/1e03c0fce2bdd5f84394e7d5fb190ed3.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9628445280.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-horses/id1810507693?i=1000800004677&uo=4",
+        "durationSec": 1006,
+        "cueSeconds": 365,
+        "category": "Animals",
+        "statement": "Horses cannot breathe through their noses, which is why they always gallop with their mouths wide open.",
+        "isLie": true,
+        "revealNote": "LIE! It's the exact opposite—horses are obligate nasal breathers and can ONLY breathe through their noses!"
+      }
+    ]
+  },
+  {
+    "id": "set-4",
+    "title": "Glow, Taste & Avocados",
+    "cards": [
+      {
+        "id": "tt-4-1",
+        "guid": "c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3",
+        "episodeTitle": "Fun Facts About Bioluminescence",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3/image/e6324b47ccca44cf8bb04e7e8d9f434c.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4524360470.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-bioluminescence/id1810507693?i=1000799770936&uo=4",
+        "durationSec": 988,
+        "cueSeconds": 225,
+        "category": "Science",
+        "statement": "Over 75% of creatures living in the deep ocean can produce their own bioluminescent light.",
+        "isLie": false,
+        "revealNote": "TRUTH! Deep-sea bioluminescence is the rule rather than the exception, used for hunting, defense, and communication."
+      },
+      {
+        "id": "tt-4-2",
+        "guid": "c2b60e18-cdb3-11f1-9688-e3715929d78c",
+        "episodeTitle": "Fun Facts About Avocados",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c2b60e18-cdb3-11f1-9688-e3715929d78c/image/9782b66c7e158da7eeaef41ac65aaadc.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6190258455.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-avocados/id1810507693?i=1000797577959&uo=4",
+        "durationSec": 936,
+        "cueSeconds": 355,
+        "category": "Food",
+        "statement": "Avocados originally evolved their massive pits so giant prehistoric ground sloths would swallow and disperse them.",
+        "isLie": false,
+        "revealNote": "TRUTH! Ancient megafauna swallowed whole avocados and dropped the intact seeds miles away."
+      },
+      {
+        "id": "tt-4-3",
+        "guid": "e8db10fc-ce7b-11f1-8130-03edb0c28355",
+        "episodeTitle": "Fun Facts About Your Gustatory System",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/e8db10fc-ce7b-11f1-8130-03edb0c28355/image/62caa2960c49a4ee31f9813c395bec45.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5848681137.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-your-gustatory-system/id1810507693?i=1000797741817&uo=4",
+        "durationSec": 825,
+        "cueSeconds": 215,
+        "category": "The Human Body",
+        "statement": "Your tongue is divided into four strict flavor zones where sweet can only be tasted at the tip and bitter at the back.",
+        "isLie": true,
+        "revealNote": "LIE! The famous 'tongue map' is a total myth—taste buds all over your tongue detect all five basic tastes!"
+      }
+    ]
+  },
+  {
+    "id": "set-5",
+    "title": "Pink Lakes & Ancient Wonders",
+    "cards": [
+      {
+        "id": "tt-5-1",
+        "guid": "c574345a-cb5a-11f1-b6ea-73aba040875c",
+        "episodeTitle": "Fun Facts About Lake Hillier",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c574345a-cb5a-11f1-b6ea-73aba040875c/image/f42d64468b01d00bec19345771523acc.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8535205590.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-lake-hillier/id1810507693?i=1000797033083&uo=4",
+        "durationSec": 995,
+        "cueSeconds": 475,
+        "category": "Geography",
+        "statement": "Australia's Lake Hillier stays bubblegum pink year-round—even if you scoop a glass of water out of it.",
+        "isLie": false,
+        "revealNote": "TRUTH! Salt-loving microalgae and halobacteria give Lake Hillier its permanent strawberry-milkshake color."
+      },
+      {
+        "id": "tt-5-2",
+        "guid": "b67dc146-bce1-11f1-8474-3369f27944d2",
+        "episodeTitle": "Fun Facts About the Rosetta Stone",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/b67dc146-bce1-11f1-8474-3369f27944d2/image/dc235f674ff33d53c0f2286ea17410c0.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8313273625.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-rosetta-stone/id1810507693?i=1000792526022&uo=4",
+        "durationSec": 714,
+        "cueSeconds": 255,
+        "category": "History",
+        "statement": "The Rosetta Stone was originally a dramatic royal love letter carved by Cleopatra to Mark Antony.",
+        "isLie": true,
+        "revealNote": "LIE! It was actually a bureaucratic tax-exemption decree honoring King Ptolemy V, written in three scripts!"
+      },
+      {
+        "id": "tt-5-3",
+        "guid": "ae964b0e-bb71-11f1-b784-ff658f6d9dc3",
+        "episodeTitle": "Fun Facts About Komodo Dragons",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/ae964b0e-bb71-11f1-b784-ff658f6d9dc3/image/6956e70a3ba0dba78039498e0489323a.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4094582481.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-komodo-dragons/id1810507693?i=1000792149630&uo=4",
+        "durationSec": 835,
+        "cueSeconds": 565,
+        "category": "Animals",
+        "statement": "Komodo dragons can reproduce without a mate through a rare process called parthenogenesis.",
+        "isLie": false,
+        "revealNote": "TRUTH! Female Komodo dragons have produced healthy clutches of eggs with zero male involvement."
+      }
+    ]
+  },
+  {
+    "id": "set-6",
+    "title": "Space, Oranges & Alcatraz",
+    "cards": [
+      {
+        "id": "tt-6-1",
+        "guid": "dc62d816-b77c-11f1-839b-c7d330d17b7c",
+        "episodeTitle": "Fun Facts About Apollo 13",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/dc62d816-b77c-11f1-839b-c7d330d17b7c/image/520536b6a9665255a70545105f55c185.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6184748468.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-apollo-13/id1810507693?i=1000791419212&uo=4",
+        "durationSec": 914,
+        "cueSeconds": 575,
+        "category": "Space",
+        "statement": "NASA engineers saved the Apollo 13 astronauts by figuring out how to fit a square air filter into a round hole using duct tape and cardboard.",
+        "isLie": false,
+        "revealNote": "TRUTH! Using only items onboard, Mission Control invented a makeshift 'mailbox' CO2 scrubber."
+      },
+      {
+        "id": "tt-6-2",
+        "guid": "537807b0-b6eb-11f1-befa-3f4b5fd9746d",
+        "episodeTitle": "Fun Facts About Oranges",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/537807b0-b6eb-11f1-befa-3f4b5fd9746d/image/86f500525973cbd00abfff8c15656498.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3350064584.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-oranges/id1810507693?i=1000791240063&uo=4",
+        "durationSec": 1018,
+        "cueSeconds": 335,
+        "category": "Food",
+        "statement": "The color orange was named after the fruit—before oranges reached Europe, English speakers called the color 'yellow-red.'",
+        "isLie": false,
+        "revealNote": "TRUTH! Before the 1500s, English literally used 'geoluread' (yellow-red) for the color orange!"
+      },
+      {
+        "id": "tt-6-3",
+        "guid": "c4149632-b556-11f1-aa05-d78b7047b3c3",
+        "episodeTitle": "Fun Facts About Alcatraz",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c4149632-b556-11f1-aa05-d78b7047b3c3/image/17fc1d5175ffd3ba5f958ebab30a0b08.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7680627035.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-alcatraz/id1810507693?i=1000790893440&uo=4",
+        "durationSec": 1005,
+        "cueSeconds": 270,
+        "category": "History",
+        "statement": "Alcatraz prison kept its showers freezing cold to toughen up inmates and discourage escape plots.",
+        "isLie": true,
+        "revealNote": "LIE! Alcatraz deliberately served HOT showers so inmates wouldn't acclimatize to the icy San Francisco Bay water!"
+      }
+    ]
+  },
+  {
+    "id": "set-7",
+    "title": "Carrots, Pizza & Duct Tape",
+    "cards": [
+      {
+        "id": "tt-7-1",
+        "guid": "b247b6ea-aca6-11f1-9cde-479b93ec1118",
+        "episodeTitle": "Fun Facts About Carrots",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/b247b6ea-aca6-11f1-9cde-479b93ec1118/image/370e6011751ffcee02e1e65ee4c4513a.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2001495315.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-carrots/id1810507693?i=1000788813146&uo=4",
+        "durationSec": 833,
+        "cueSeconds": 625,
+        "category": "Food",
+        "statement": "Wild carrots were originally purple and yellow before Dutch growers popularized bright orange carrots.",
+        "isLie": false,
+        "revealNote": "TRUTH! Purple, white, and yellow carrots came centuries before the sweet orange variety we know today."
+      },
+      {
+        "id": "tt-7-2",
+        "guid": "6600d3de-a648-11f1-9525-17cbe42daf98",
+        "episodeTitle": "Fun Facts About Duct Tape",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/6600d3de-a648-11f1-9525-17cbe42daf98/image/740d221c790599784e9b08caf2034350.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5503082208.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-duct-tape/id1810507693?i=1000787339840&uo=4",
+        "durationSec": 914,
+        "cueSeconds": 215,
+        "category": "Everyday Objects",
+        "statement": "Duct tape was originally created during World War II to seal military ammunition cases against water.",
+        "isLie": false,
+        "revealNote": "TRUTH! Factory worker Vesta Stoudt wrote directly to FDR proposing waterproof cloth tape for ammo boxes!"
+      },
+      {
+        "id": "tt-7-3",
+        "guid": "22e96352-a807-11f1-9588-5fc8a06a32cd",
+        "episodeTitle": "Fun Facts About Pizza",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/22e96352-a807-11f1-9588-5fc8a06a32cd/image/0d3d4dea72bc03c3c6c086013719c7c6.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9041357207.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-pizza/id1810507693?i=1000787796698&uo=4",
+        "durationSec": 972,
+        "cueSeconds": 455,
+        "category": "Food",
+        "statement": "Modern tomato-sauce pizza was invented in Chicago in 1898 by an Italian baker who ran out of bread pans.",
+        "isLie": true,
+        "revealNote": "LIE! Tomato-topped pizza originated in Naples, Italy in the 1700s–1800s as an affordable street food for workers!"
+      }
+    ]
+  },
+  {
+    "id": "set-8",
+    "title": "Art Heists & Giant Crabs",
+    "cards": [
+      {
+        "id": "tt-8-1",
+        "guid": "5c195f58-a260-11f1-b99b-1f93bd69ed9a",
+        "episodeTitle": "Fun Facts About the Theft of the Mona Lisa",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/5c195f58-a260-11f1-b99b-1f93bd69ed9a/image/afabc301496e99d5a193be18497883a0.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7898168842.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-theft-of-the-mona-lisa/id1810507693?i=1000786448641&uo=4",
+        "durationSec": 944,
+        "cueSeconds": 410,
+        "category": "Art",
+        "statement": "The Mona Lisa became the most famous painting on Earth largely AFTER it was stolen from the Louvre in 1911.",
+        "isLie": false,
+        "revealNote": "TRUTH! Before the 1911 heist made global headlines, it wasn't even the most visited painting in the Louvre."
+      },
+      {
+        "id": "tt-8-2",
+        "guid": "bd4b620c-a1b2-11f1-a300-47f8b2f17eb7",
+        "episodeTitle": "Fun Facts About the Japanese Spider Crab",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/bd4b620c-a1b2-11f1-a300-47f8b2f17eb7/image/4f3c9aa87420f88ccad1109e7e210acc.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8135170156.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-japanese-spider-crab/id1810507693?i=1000786216293&uo=4",
+        "durationSec": 825,
+        "cueSeconds": 415,
+        "category": "Animals",
+        "statement": "The Japanese spider crab can grow a leg span wider than a compact car—up to 12 feet from claw to claw.",
+        "isLie": false,
+        "revealNote": "TRUTH! It has the largest leg span of any arthropod on Earth."
+      },
+      {
+        "id": "tt-8-3",
+        "guid": "9de71afa-aafe-11f1-a644-fb802f1207b5",
+        "episodeTitle": "Fun Facts About the Sistine Chapel",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/9de71afa-aafe-11f1-a644-fb802f1207b5/image/ce904bbd69c0a6e41e1fcb5ceae8b7e1.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3731490514.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-sistine-chapel/id1810507693?i=1000788418691&uo=4",
+        "durationSec": 883,
+        "cueSeconds": 450,
+        "category": "Art",
+        "statement": "Michelangelo painted the entire Sistine Chapel ceiling lying flat on his back on a padded hammock.",
+        "isLie": true,
+        "revealNote": "LIE! He actually stood upright on wooden scaffolding with his neck craned back—and wrote a hilarious poem complaining about paint dripping in his face!"
+      }
+    ]
+  },
+  {
+    "id": "set-9",
+    "title": "Kiwis, Chalk & Cotton Candy",
+    "cards": [
+      {
+        "id": "tt-9-1",
+        "guid": "d25998f0-9206-11f1-b216-cb5cb86a8948",
+        "episodeTitle": "Fun Facts About Cotton Candy",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/d25998f0-9206-11f1-b216-cb5cb86a8948/image/4a6b917326c96d4646d5283ee02065a1.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7741901927.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-cotton-candy/id1810507693?i=1000780409901&uo=4",
+        "durationSec": 861,
+        "cueSeconds": 385,
+        "category": "Food",
+        "statement": "Cotton candy was co-invented by a dentist who teamed up with a candy maker to spin melted sugar.",
+        "isLie": false,
+        "revealNote": "TRUTH! Nashville dentist William Morrison and confectioner John C. Wharton debuted 'Fairy Floss' in 1904!"
+      },
+      {
+        "id": "tt-9-2",
+        "guid": "5e8e96a8-9b72-11f1-8917-3308a64a462c",
+        "episodeTitle": "Fun Facts About Kiwi (Birds)",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/5e8e96a8-9b72-11f1-8917-3308a64a462c/image/1d15753c3b36028e162304a066ff6ff3.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6271585578.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-kiwi-birds/id1810507693?i=1000784255209&uo=4",
+        "durationSec": 761,
+        "cueSeconds": 450,
+        "category": "Animals",
+        "statement": "New Zealand's kiwi bird lays one of the largest eggs relative to body size of any bird on Earth.",
+        "isLie": false,
+        "revealNote": "TRUTH! A kiwi egg can take up roughly 20% of the mother's entire body weight."
+      },
+      {
+        "id": "tt-9-3",
+        "guid": "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
+        "episodeTitle": "Fun Facts About Kiwifruit",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67/image/45f0f241c8583a5ff94c1bb913632aae.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7947048213.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-kiwifruit/id1810507693?i=1000784004015&uo=4",
+        "durationSec": 817,
+        "cueSeconds": 475,
+        "category": "Food",
+        "statement": "Kiwifruit is native to New Zealand, where Maori farmers cultivated it for thousands of years.",
+        "isLie": true,
+        "revealNote": "LIE! Kiwifruit is actually native to China (originally called Chinese gooseberry) and was renamed in New Zealand in 1959!"
+      }
+    ]
+  },
+  {
+    "id": "set-10",
+    "title": "Sharks, Coffee & Toothbrushes",
+    "cards": [
+      {
+        "id": "tt-10-1",
+        "guid": "7de42778-8c79-11f1-888d-eb2f93f461d2",
+        "episodeTitle": "Fun Facts About Whale Sharks",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/7de42778-8c79-11f1-888d-eb2f93f461d2/image/77824f5eb56a6fffdef8529b1831adb0.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5377738059.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-whale-sharks/id1810507693?i=1000779234765&uo=4",
+        "durationSec": 838,
+        "cueSeconds": 325,
+        "category": "Animals",
+        "statement": "The whale shark is the biggest fish in the ocean, yet it eats mostly microscopic plankton and tiny fish.",
+        "isLie": false,
+        "revealNote": "TRUTH! These gentle filter-feeding giants can grow over 40 feet long."
+      },
+      {
+        "id": "tt-10-2",
+        "guid": "b821c28e-7f30-11f1-b96c-9341ff407996",
+        "episodeTitle": "Fun Facts About Toothbrushes",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/b821c28e-7f30-11f1-b96c-9341ff407996/image/3912ad4486ccbb1d3ce037e67408865d.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1362148655.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-toothbrushes/id1810507693?i=1000776723195&uo=4",
+        "durationSec": 912,
+        "cueSeconds": 335,
+        "category": "History",
+        "statement": "Early bristle toothbrushes in 15th-century China were made using stiff hairs from the backs of hogs' necks.",
+        "isLie": false,
+        "revealNote": "TRUTH! Hog bristles mounted in bamboo or bone handles were the standard until nylon arrived in 1938!"
+      },
+      {
+        "id": "tt-10-3",
+        "guid": "a935fbe6-8642-11f1-b413-7b205d7bb972",
+        "episodeTitle": "Fun Facts About Coffee",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/a935fbe6-8642-11f1-b413-7b205d7bb972/image/49debeeacab3b88fc42b58cc6f2f0cb3.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2042730771.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-coffee/id1810507693?i=1000777995667&uo=4",
+        "durationSec": 832,
+        "cueSeconds": 385,
+        "category": "Food",
+        "statement": "Dark roast coffee packs nearly twice as much caffeine per scoop as light roast coffee.",
+        "isLie": true,
+        "revealNote": "LIE! Roasting actually breaks down caffeine slightly—light and dark roasts have nearly identical caffeine, with light often edging ahead!"
+      }
+    ]
+  },
+  {
+    "id": "set-11",
+    "title": "Islands, Owls & Crows",
+    "cards": [
+      {
+        "id": "tt-11-1",
+        "guid": "2934ec64-7e62-11f1-8f83-1f058129a137",
+        "episodeTitle": "Fun Facts About Surtsey Island",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/2934ec64-7e62-11f1-8f83-1f058129a137/image/e4a3a34f3292783ac58b472dcbd53608.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3315582963.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-surtsey-island/id1810507693?i=1000776558761&uo=4",
+        "durationSec": 1178,
+        "cueSeconds": 890,
+        "category": "Geography",
+        "statement": "Surtsey Island off Iceland didn't exist until 1963, when an underwater volcano erupted and built a brand-new island.",
+        "isLie": false,
+        "revealNote": "TRUTH! Scientists treat it as a strict natural laboratory to watch how life colonizes bare volcanic rock."
+      },
+      {
+        "id": "tt-11-2",
+        "guid": "891b6bfe-702e-11f1-b4a8-f3f3d67d9466",
+        "episodeTitle": "Fun Facts About Crows",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/891b6bfe-702e-11f1-b4a8-f3f3d67d9466/image/ff317e2686cd40e96d8d232a9fcc50eb.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2254716341.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-crows/id1810507693?i=1000774155774&uo=4",
+        "durationSec": 967,
+        "cueSeconds": 240,
+        "category": "Animals",
+        "statement": "Crows can recognize individual human faces, remember who wronged them, and even teach their flock to avoid that person.",
+        "isLie": false,
+        "revealNote": "TRUTH! Studies show crows hold grudges for years and pass warnings to other crows."
+      },
+      {
+        "id": "tt-11-3",
+        "guid": "6c4891a4-7683-11f1-b812-936d17271caf",
+        "episodeTitle": "Fun Facts About Owls",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/6c4891a4-7683-11f1-b812-936d17271caf/image/f527b77fd0d3ddfde6c535cf720775be.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7320132805.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-owls/id1810507693?i=1000775292938&uo=4",
+        "durationSec": 890,
+        "cueSeconds": 305,
+        "category": "Animals",
+        "statement": "Owls can spin their heads in a full 360-degree circle thanks to a rubbery spiral spine.",
+        "isLie": true,
+        "revealNote": "LIE! Owls can turn their heads an astonishing 270 degrees—not a full 360—using extra neck vertebrae and backup blood vessels!"
+      }
+    ]
+  },
+  {
+    "id": "set-12",
+    "title": "Peanut Butter, Pistachios & Bubbles",
+    "cards": [
+      {
+        "id": "tt-12-1",
+        "guid": "5e51172e-6ea9-11f1-b0fb-d7b20aab3a70",
+        "episodeTitle": "Fun Facts About Pistachios",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/5e51172e-6ea9-11f1-b0fb-d7b20aab3a70/image/0b2aedade9aa05a7dbb3e9e6bc00c67d.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4302289771.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-pistachios/id1810507693?i=1000773851335&uo=4",
+        "durationSec": 881,
+        "cueSeconds": 675,
+        "category": "Food",
+        "statement": "Large shipments of pistachios can spontaneously catch fire if stored improperly because of their high oil content.",
+        "isLie": false,
+        "revealNote": "TRUTH! Under warm, damp conditions, self-heating oil reactions make bulk pistachios a real shipping fire hazard!"
+      },
+      {
+        "id": "tt-12-2",
+        "guid": "e7752f38-7424-11f1-87da-03485dda1738",
+        "episodeTitle": "Fun Facts About Peanut Butter",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/e7752f38-7424-11f1-87da-03485dda1738/image/3720169d4157598b83918e766c365271.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6702758908.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-peanut-butter/id1810507693?i=1000774811887&uo=4",
+        "durationSec": 848,
+        "cueSeconds": 315,
+        "category": "Food",
+        "statement": "George Washington Carver invented modern creamy peanut butter in 1895 while working at Tuskegee Institute.",
+        "isLie": true,
+        "revealNote": "LIE! Carver popularized hundreds of peanut uses, but Marcellus Gilmore Edson and John Harvey Kellogg patented peanut paste/butter earlier!"
+      },
+      {
+        "id": "tt-12-3",
+        "guid": "c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8",
+        "episodeTitle": "Fun Facts About Emperor Norton",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8/image/9816a6edd35462b4a440cee2bb654d37.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6620614595.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-emperor-norton/id1810507693?i=1000774003706&uo=4",
+        "durationSec": 965,
+        "cueSeconds": 430,
+        "category": "People",
+        "statement": "In 1859, a San Francisco resident declared himself 'Emperor of the United States,' and local restaurants and banks actually honored his self-printed currency.",
+        "isLie": false,
+        "revealNote": "TRUTH! Joshua Norton became a beloved San Francisco folk icon whose funeral drew over 10,000 mourners."
+      }
+    ]
+  },
+  {
+    "id": "set-13",
+    "title": "Food Origins: Donuts, Sushi & Tacos",
+    "cards": [
+      {
+        "id": "tt-13-1",
+        "guid": "669a8018-4ff6-11f1-82a5-7bd0dff58d16",
+        "episodeTitle": "Fun Facts About Sushi",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/669a8018-4ff6-11f1-82a5-7bd0dff58d16/image/3d2961526c50b3d23d924a02208ffaae.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8288367318.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-sushi/id1810507693?i=1000767911884&uo=4",
+        "durationSec": 1011,
+        "cueSeconds": 545,
+        "category": "Food",
+        "statement": "Sushi originally began as a way to preserve fish in fermented rice—and people actually threw the rice away before eating the fish!",
+        "isLie": false,
+        "revealNote": "TRUTH! Early narezushi used salty fermented rice purely as a preservative."
+      },
+      {
+        "id": "tt-13-2",
+        "guid": "c3a5a3b8-429b-11f1-9f56-d3e324bc8e7f",
+        "episodeTitle": "Fun Facts About Potato Chips",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c3a5a3b8-429b-11f1-9f56-d3e324bc8e7f/image/8778057777c0814854d7534ee745746d.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8473457890.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-potato-chips/id1810507693?i=1000764255688&uo=4",
+        "durationSec": 955,
+        "cueSeconds": 390,
+        "category": "Food",
+        "statement": "Potato chips became famous partly through a legend of a chef slicing potatoes paper-thin to spite a picky diner who sent his fries back.",
+        "isLie": false,
+        "revealNote": "TRUTH! Chef George Crum at Moon's Lake House in Saratoga Springs helped cement crispy 'Saratoga chips' in American lore."
+      },
+      {
+        "id": "tt-13-3",
+        "guid": "c3bf78b6-5587-11f1-994b-834d0c09938c",
+        "episodeTitle": "Fun Facts About Donuts",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c3bf78b6-5587-11f1-994b-834d0c09938c/image/b0a5f63648dc4da9764374987a039202.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4384124834.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-donuts/id1810507693?i=1000769045174&uo=4",
+        "durationSec": 850,
+        "cueSeconds": 235,
+        "category": "Food",
+        "statement": "The hole in the middle of a donut was invented by police officers so they could stack donuts on their nightsticks.",
+        "isLie": true,
+        "revealNote": "LIE! Ship captain Hanson Gregory claimed he punched out the raw, doughy center of fried cakes in 1847 so they would cook evenly!"
+      }
+    ]
+  },
+  {
+    "id": "set-14",
+    "title": "Space, Diamonds & Fire",
+    "cards": [
+      {
+        "id": "tt-14-1",
+        "guid": "8c3e42a8-3df1-11f1-9b84-9332fd4f497a",
+        "episodeTitle": "Fun Facts About Diamonds",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/8c3e42a8-3df1-11f1-9b84-9332fd4f497a/image/ac0909202d39681ca9e6be9fc798b085.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3394810716.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-diamonds/id1810507693?i=1000763023256&uo=4",
+        "durationSec": 1012,
+        "cueSeconds": 585,
+        "category": "Science",
+        "statement": "Scientists believe it may literally rain microscopic diamonds deep inside the atmospheres of Neptune and Uranus.",
+        "isLie": false,
+        "revealNote": "TRUTH! Extreme pressure and heat inside ice giants can crush carbon atoms into diamond rain."
+      },
+      {
+        "id": "tt-14-2",
+        "guid": "1485da7c-4d9c-11f1-a352-cfcc2a8c71c7",
+        "episodeTitle": "Fun Facts About Dark Matter",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/1485da7c-4d9c-11f1-a352-cfcc2a8c71c7/image/a90eba2a5d42d7dfebfa38a14fdc3c49.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8493930225.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-dark-matter/id1810507693?i=1000767341944&uo=4",
+        "durationSec": 859,
+        "cueSeconds": 620,
+        "category": "Space",
+        "statement": "Ordinary matter—every star, planet, and person—makes up less than 5% of the entire universe.",
+        "isLie": false,
+        "revealNote": "TRUTH! Dark matter and dark energy account for roughly 95% of the cosmos."
+      },
+      {
+        "id": "tt-14-3",
+        "guid": "91026296-3b6e-11f0-b515-63b3a41d4182",
+        "episodeTitle": "Fun Facts About the Sun",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/91026296-3b6e-11f0-b515-63b3a41d4182/image/b068d10398e89faf360447eb5ca67b03.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5681888057.mp3?updated=1748467415",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 723,
+        "cueSeconds": 265,
+        "category": "Space",
+        "statement": "The Sun is actually a giant ball of burning coal and liquid fire fueled by oxygen in space.",
+        "isLie": true,
+        "revealNote": "LIE! Space has no oxygen for fire—the Sun shines via nuclear fusion, smashing hydrogen atoms into helium!"
+      }
+    ]
+  },
+  {
+    "id": "set-15",
+    "title": "Pandas, Octopuses & Platypuses",
+    "cards": [
+      {
+        "id": "tt-15-1",
+        "guid": "5a222c92-16a2-11f1-bddf-979a75197b15",
+        "episodeTitle": "Fun Facts About Platypuses",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/5a222c92-16a2-11f1-bddf-979a75197b15/image/7214bdfbeb83a92df7df7c38c9ad9681.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3472116708.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-platypuses/id1810507693?i=1000752845467&uo=4",
+        "durationSec": 756,
+        "cueSeconds": 495,
+        "category": "Animals",
+        "statement": "Platypuses glow blue-green under ultraviolet light AND males have venomous spurs on their hind legs.",
+        "isLie": false,
+        "revealNote": "TRUTH! As if laying eggs and having a duck bill weren't wild enough, platypuses are biofluorescent and venomous!"
+      },
+      {
+        "id": "tt-15-2",
+        "guid": "30814f86-4668-11f0-8198-8b9ec6d3dceb",
+        "episodeTitle": "Fun Facts About Octopuses",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/30814f86-4668-11f0-8198-8b9ec6d3dceb/image/aa24df807e35a3d9945c2617bed9f16d.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3730702839.mp3?updated=1749607676",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 673,
+        "cueSeconds": 200,
+        "category": "Animals",
+        "statement": "Octopuses have nine brains—one central brain plus a mini-brain inside each of their eight arms.",
+        "isLie": false,
+        "revealNote": "TRUTH! Roughly two-thirds of an octopus's neurons live in its arms, letting each arm taste and explore independently."
+      },
+      {
+        "id": "tt-15-3",
+        "guid": "6458ef0a-3229-11f1-9a52-7f1ecb094194",
+        "episodeTitle": "Fun Facts About Pandas",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/6458ef0a-3229-11f1-9a52-7f1ecb094194/image/570d0218230abf849a82ca833222b197.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6018025641.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-pandas/id1810507693?i=1000759989628&uo=4",
+        "durationSec": 863,
+        "cueSeconds": 355,
+        "category": "Animals",
+        "statement": "Giant pandas hibernate for four months every winter inside hollowed-out bamboo caves.",
+        "isLie": true,
+        "revealNote": "LIE! Because bamboo is so low in calories, pandas can't build enough fat to hibernate—they just move down to warmer valleys in winter!"
+      }
+    ]
+  },
+  {
+    "id": "set-16",
+    "title": "Paper Clips, Showers & Glitter",
+    "cards": [
+      {
+        "id": "tt-16-1",
+        "guid": "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
+        "episodeTitle": "Fun Facts About Paper Clips",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/d1140aa6-2e39-11f1-938f-7fb2c7459b89/image/1edc1d11ed0e792ef0c1026d081df57b.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3866416471.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-paper-clips/id1810507693?i=1000758803721&uo=4",
+        "durationSec": 929,
+        "cueSeconds": 520,
+        "category": "Everyday Objects",
+        "statement": "During World War II, Norwegians wore paper clips on their lapels as a silent symbol of resistance and unity.",
+        "isLie": false,
+        "revealNote": "TRUTH! The paper clip meant 'we are bound together' during the Nazi occupation of Norway."
+      },
+      {
+        "id": "tt-16-2",
+        "guid": "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
+        "episodeTitle": "Fun Facts About Glitter",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/b89d3dc6-1831-11f1-90b7-7b218b1b880b/image/268fe594d7f52444dfe2b2f76c7b04e5.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2222964588.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-glitter/id1810507693?i=1000753184552&uo=4",
+        "durationSec": 745,
+        "cueSeconds": 295,
+        "category": "Everyday Objects",
+        "statement": "One of the biggest mystery buyers of glitter in the world is rumored to be the boat-making and industrial coatings industry.",
+        "isLie": false,
+        "revealNote": "TRUTH! Marine gel-coats, car paints, and industrial finishes consume massive tons of specialized glitter."
+      },
+      {
+        "id": "tt-16-3",
+        "guid": "b64723e0-7b3a-11f1-8bcd-13d29ced09fc",
+        "episodeTitle": "Fun Facts About Microwaves",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/b64723e0-7b3a-11f1-8bcd-13d29ced09fc/image/23925703e312c1e1465ac0c53b96cd95.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7807957293.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-microwaves/id1810507693?i=1000776086850&uo=4",
+        "durationSec": 1001,
+        "cueSeconds": 230,
+        "category": "Science",
+        "statement": "The microwave oven was invented on purpose by a chef trying to melt chocolate evenly without burning it.",
+        "isLie": true,
+        "revealNote": "LIE! Engineer Percy Spencer discovered it by accident in 1945 when radar waves melted a chocolate bar right inside his pocket!"
+      }
+    ]
+  },
+  {
+    "id": "set-17",
+    "title": "Castles, Pompeii & Stonehenge",
+    "cards": [
+      {
+        "id": "tt-17-1",
+        "guid": "cda6d9d2-ee94-11f0-a07c-ebf11f96dc76",
+        "episodeTitle": "Fun Facts About Pompeii",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/cda6d9d2-ee94-11f0-a07c-ebf11f96dc76/image/eac2c3d58052f4228b161620c5b1f935.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3789540464.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 815,
+        "cueSeconds": 230,
+        "category": "History",
+        "statement": "Archaeologists in Pompeii have uncovered intact fast-food street counters called thermopolia with painted menus still visible.",
+        "isLie": false,
+        "revealNote": "TRUTH! Ancient Romans grabbed hot stews and spiced wine on the go from colorful sidewalk counters!"
+      },
+      {
+        "id": "tt-17-2",
+        "guid": "8b3c51d2-f5a4-11f0-9a01-a32935b8e796",
+        "episodeTitle": "Fun Facts About Stonehenge",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/8b3c51d2-f5a4-11f0-9a01-a32935b8e796/image/195e046ab5a5bb6b11d385d2e1d81a66.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3237778332.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 795,
+        "cueSeconds": 265,
+        "category": "History",
+        "statement": "Some of Stonehenge's massive bluestones were hauled over 140 miles from hills in Wales.",
+        "isLie": false,
+        "revealNote": "TRUTH! Neolithic builders transported multi-ton stones all the way from the Preseli Hills."
+      },
+      {
+        "id": "tt-17-3",
+        "guid": "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
+        "episodeTitle": "Fun Facts About Neuschwanstein Castle",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/51e7815c-78e6-11f1-9e7e-f3f2eea18634/image/f33029671afcd1523b9452b42ef443e9.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7557668216.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-neuschwanstein-castle/id1810507693?i=1000775608881&uo=4",
+        "durationSec": 823,
+        "cueSeconds": 430,
+        "category": "Geography",
+        "statement": "Neuschwanstein Castle was built in the 1200s as a medieval fortress to defend Bavaria from Viking raids.",
+        "isLie": true,
+        "revealNote": "LIE! King Ludwig II started building it in 1869 as a fairy-tale tribute to composer Richard Wagner—it even had indoor plumbing and a telephone!"
+      }
+    ]
+  },
+  {
+    "id": "set-18",
+    "title": "Tardigrades, Wombats & Honey Bees",
+    "cards": [
+      {
+        "id": "tt-18-1",
+        "guid": "1ad146fe-6770-11f0-b365-174080e288e7",
+        "episodeTitle": "Fun Facts About Wombats",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/1ad146fe-6770-11f0-b365-174080e288e7/image/409000580e94c4052bae6a541f5bbcb7.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9628243278.mp3?updated=1753916971",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 635,
+        "cueSeconds": 395,
+        "category": "Animals",
+        "statement": "Wombats are the only known animals on Earth that produce cube-shaped poop.",
+        "isLie": false,
+        "revealNote": "TRUTH! Special elasticity in their intestines shapes square pellets that don't roll off rocks when marking territory!"
+      },
+      {
+        "id": "tt-18-2",
+        "guid": "c4d8f5d0-bf76-11f0-b9ee-2b805a832f88",
+        "episodeTitle": "Fun Facts About Tardigrades",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c4d8f5d0-bf76-11f0-b9ee-2b805a832f88/image/25797e90baa918da3677751ad08c18a9.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3254653755.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 863,
+        "cueSeconds": 280,
+        "category": "Animals",
+        "statement": "Microscopic tardigrades ('water bears') have survived direct exposure to the vacuum and radiation of outer space.",
+        "isLie": false,
+        "revealNote": "TRUTH! By entering a dry 'tun' state, tardigrades endure boiling heat, freezing cold, and space vacuum."
+      },
+      {
+        "id": "tt-18-3",
+        "guid": "2178a9f0-7ca8-11f0-a87b-27351ff8ef39",
+        "episodeTitle": "Fun Facts About Honey Bees",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/2178a9f0-7ca8-11f0-a87b-27351ff8ef39/image/b1bcda8c86d0aaed147570403018dedb.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3844564488.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 647,
+        "cueSeconds": 260,
+        "category": "Animals",
+        "statement": "Worker honey bees live for about five years, while the queen bee only lives for a single summer.",
+        "isLie": true,
+        "revealNote": "LIE! It's flipped—summer worker bees live only ~6 weeks, while a queen bee can live 3 to 5 years!"
+      }
+    ]
+  },
+  {
+    "id": "set-19",
+    "title": "Music Legends: Liszt, Beatles & Piano",
+    "cards": [
+      {
+        "id": "tt-19-1",
+        "guid": "c8fb967e-5e02-11f1-9795-eb2748808876",
+        "episodeTitle": "Fun Facts About Franz Liszt and Lisztomania",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c8fb967e-5e02-11f1-9795-eb2748808876/image/f01c4737923c2087e3f7095d4f71336d.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1822579783.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-franz-liszt-and-lisztomania/id1810507693?i=1000770727271&uo=4",
+        "durationSec": 882,
+        "cueSeconds": 575,
+        "category": "Music",
+        "statement": "19th-century pianist Franz Liszt sparked 'Lisztomania,' with fans fighting over his broken piano strings and discarded gloves.",
+        "isLie": false,
+        "revealNote": "TRUTH! Liszt was rock-and-roll's original heartthrob a full century before Elvis and The Beatles!"
+      },
+      {
+        "id": "tt-19-2",
+        "guid": "df79ca30-ab04-11f0-897f-379a582666bb",
+        "episodeTitle": "Fun Facts About the Piano",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/df79ca30-ab04-11f0-897f-379a582666bb/image/71293c92a85bbc2609a5fbc1d174be01.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4729134007.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 860,
+        "cueSeconds": 215,
+        "category": "Music",
+        "statement": "The piano's full original Italian name, 'pianoforte,' literally translates to 'soft-loud.'",
+        "isLie": false,
+        "revealNote": "TRUTH! Unlike harpsichords, Cristofori's invention let musicians play softly or loudly depending on key pressure."
+      },
+      {
+        "id": "tt-19-3",
+        "guid": "620aeb68-e210-11f0-96c4-87d87f7623c1",
+        "episodeTitle": "Fun Facts About The Beatles",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/620aeb68-e210-11f0-96c4-87d87f7623c1/image/5e4225987b3724ce4f705078c90416ca.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9201421493.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 838,
+        "cueSeconds": 645,
+        "category": "Music",
+        "statement": "Every member of The Beatles graduated from the Royal Academy of Music in London before forming the band.",
+        "isLie": true,
+        "revealNote": "LIE! None of The Beatles could even read standard sheet music fluently—they learned by ear and sheer genius!"
+      }
+    ]
+  },
+  {
+    "id": "set-20",
+    "title": "Everyday Surprises: Pencils, LEGO & Toilets",
+    "cards": [
+      {
+        "id": "tt-20-1",
+        "guid": "ab946720-bb8f-11f0-87dc-03e153c9de0e",
+        "episodeTitle": "Fun Facts About LEGO",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/ab946720-bb8f-11f0-87dc-03e153c9de0e/image/ab79a7623e8223f42a1080f0a771330e.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1511395440.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 939,
+        "cueSeconds": 390,
+        "category": "Everyday Objects",
+        "statement": "The LEGO Group is actually the largest tire manufacturer in the world by sheer number of tires produced each year.",
+        "isLie": false,
+        "revealNote": "TRUTH! LEGO molds hundreds of millions of tiny rubber tires annually—far more than Goodyear or Michelin!"
+      },
+      {
+        "id": "tt-20-2",
+        "guid": "d881a298-6117-11f0-a58a-079777d029ee",
+        "episodeTitle": "Fun Facts About Pencils",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/d881a298-6117-11f0-a58a-079777d029ee/image/4f1ab45c68374e8436df1b1ba80eb967.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3189797531.mp3?updated=1752541850",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 946,
+        "cueSeconds": 710,
+        "category": "History",
+        "statement": "Standard wooden pencils have never actually contained toxic lead—the core has always been graphite mixed with clay.",
+        "isLie": false,
+        "revealNote": "TRUTH! People mistook dark graphite deposits in 1500s England for a form of lead ore, and the name stuck!"
+      },
+      {
+        "id": "tt-20-3",
+        "guid": "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
+        "episodeTitle": "Fun Facts About Erasers",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5/image/ae8c937307df17ac5783ce3017d1d5fb.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4704291721.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-erasers/id1810507693?i=1000781705695&uo=4",
+        "durationSec": 945,
+        "cueSeconds": 210,
+        "category": "History",
+        "statement": "Before rubber erasers were invented, writers erased pencil marks by rubbing them with dried banana peels.",
+        "isLie": true,
+        "revealNote": "LIE! Before rubber was discovered in 1770, people actually rolled up moistened white breadcrumbs to lift graphite off paper!"
+      }
+    ]
+  },
+  {
+    "id": "set-21",
+    "title": "World Landmarks: Eiffel, Taj & Great Wall",
+    "cards": [
+      {
+        "id": "tt-21-1",
+        "guid": "c635f2bc-3131-11f0-a6a0-e788ee83b20b",
+        "episodeTitle": "Fun Facts About the Eiffel Tower",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c635f2bc-3131-11f0-a6a0-e788ee83b20b/image/70bc8b1d50f582852c8fe48eb9442ba7.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3201215882.mp3?updated=1747275330",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 903,
+        "cueSeconds": 545,
+        "category": "Geography",
+        "statement": "The Eiffel Tower grows up to six inches taller during hot summer days because of thermal expansion of its iron.",
+        "isLie": false,
+        "revealNote": "TRUTH! Heat makes the puddle-iron lattice expand, and the sun-facing side even leans slightly away!"
+      },
+      {
+        "id": "tt-21-2",
+        "guid": "760f2e96-9cd6-11f0-a09c-4b802c372db5",
+        "episodeTitle": "Fun Facts About The Great Wall of China",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/760f2e96-9cd6-11f0-a09c-4b802c372db5/image/3d722cb408c5635f623574aadbb8fb6b.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2055234999.mp3?updated=1759146388",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 773,
+        "cueSeconds": 415,
+        "category": "History",
+        "statement": "The Great Wall of China is the only human-made structure easily visible to the naked eye from the Moon.",
+        "isLie": true,
+        "revealNote": "LIE! Astronauts have confirmed you cannot see the Great Wall with the naked eye from the Moon—or even easily from low Earth orbit!"
+      },
+      {
+        "id": "tt-21-3",
+        "guid": "1b04188a-44df-11f0-8c85-3bd77b4824ee",
+        "episodeTitle": "Fun Facts About The Sydney Opera House",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/1b04188a-44df-11f0-8c85-3bd77b4824ee/image/566c741f3bafe448a1a391a6c7c6af04.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4920067048.mp3?updated=1749438848",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 703,
+        "cueSeconds": 225,
+        "category": "Geography",
+        "statement": "The Sydney Opera House's iconic white sails are covered in more than one million self-cleaning Swedish ceramic tiles.",
+        "isLie": false,
+        "revealNote": "TRUTH! Glossy and matte chevron tiles shed rainwater so the shells stay bright in the harbor sun."
+      }
+    ]
+  },
+  {
+    "id": "set-22",
+    "title": "Sweet & Savory: Chocolate, Bananas & Ketchup",
+    "cards": [
+      {
+        "id": "tt-22-1",
+        "guid": "83ede016-4006-11f0-bcc7-331a7bb37788",
+        "episodeTitle": "Fun Facts About Ketchup",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/83ede016-4006-11f0-bcc7-331a7bb37788/image/47d725fad20869bd8acd62ce28a1ddf3.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1355535253.mp3?updated=1748915989",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 896,
+        "cueSeconds": 205,
+        "category": "Food",
+        "statement": "In the 1830s, tomato ketchup was briefly sold as a miracle medicine pill claimed to cure indigestion and diarrhea.",
+        "isLie": false,
+        "revealNote": "TRUTH! Dr. John Cook Bennett promoted 'tomato extract' ketchup pills before it became a burger staple!"
+      },
+      {
+        "id": "tt-22-2",
+        "guid": "fd0649ec-9363-11f0-835d-07342a0bf984",
+        "episodeTitle": "Fun Facts About Bananas",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/fd0649ec-9363-11f0-835d-07342a0bf984/image/c921608af46c5e3d65b6574b3d1b10cd.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9026473015.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 763,
+        "cueSeconds": 185,
+        "category": "Food",
+        "statement": "Botanically speaking, a banana is officially classified as a berry—while a strawberry is NOT a berry.",
+        "isLie": false,
+        "revealNote": "TRUTH! True berries develop from a single flower ovary with seeds inside—making bananas, kiwis, and watermelons berries!"
+      },
+      {
+        "id": "tt-22-3",
+        "guid": "c4056798-4a4f-11f0-b461-ff6e59c30f75",
+        "episodeTitle": "Fun Facts About Chocolate",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/c4056798-4a4f-11f0-b461-ff6e59c30f75/image/d846e5eaf17136410f729c2729069c2a.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2049900035.mp3?updated=1750161869",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 737,
+        "cueSeconds": 545,
+        "category": "Food",
+        "statement": "White chocolate gets its creamy color from bleached cocoa beans soaked in mountain spring water.",
+        "isLie": true,
+        "revealNote": "LIE! White chocolate contains cocoa butter (the fat from the bean) mixed with milk and sugar—no cocoa solids at all!"
+      }
+    ]
+  },
+  {
+    "id": "set-23",
+    "title": "Your Body: Eyes, Sleep & Brain",
+    "cards": [
+      {
+        "id": "tt-23-1",
+        "guid": "e9254fa2-1dea-11f0-b4e5-87762bb19f84",
+        "episodeTitle": "The Human Brain",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/e9254fa2-1dea-11f0-b4e5-87762bb19f84/image/68840e5ea2ed6329576007b5f613bbcc.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8973760034.mp3?updated=1745973238",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 898,
+        "cueSeconds": 470,
+        "category": "The Human Body",
+        "statement": "Your brain contains no pain receptors of its own, which is why surgeons can sometimes perform brain surgery while a patient is awake.",
+        "isLie": false,
+        "revealNote": "TRUTH! Headaches come from surrounding tissues, blood vessels, and nerves—not the brain tissue itself."
+      },
+      {
+        "id": "tt-23-2",
+        "guid": "30363434-5166-11f0-95e1-5b9d4f3d468b",
+        "episodeTitle": "Fun Facts About Your Bones",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/30363434-5166-11f0-95e1-5b9d4f3d468b/image/966654f4eee1e0d766287cf47084f046.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5404732819.mp3?updated=1750816280",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 722,
+        "cueSeconds": 310,
+        "category": "The Human Body",
+        "statement": "Babies are born with roughly 270 to 300 bones—nearly 100 more than an adult—which later fuse together as they grow.",
+        "isLie": false,
+        "revealNote": "TRUTH! Flexible infant bones fuse into the 206 bones of an adult skeleton."
+      },
+      {
+        "id": "tt-23-3",
+        "guid": "490f14ee-797f-11f0-95ac-07a21c273528",
+        "episodeTitle": "Fun Facts About Sleep",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/490f14ee-797f-11f0-95ac-07a21c273528/image/d35bc2084be32a90fc7e99afc5b3dc96.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7339613815.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 810,
+        "cueSeconds": 410,
+        "category": "The Human Body",
+        "statement": "Humans only ever dream during the first 10 minutes after falling asleep, before deep sleep shuts the brain down.",
+        "isLie": true,
+        "revealNote": "LIE! Vivid dreaming peaks during REM sleep cycles later in the night—and your brain is nearly as active as when awake!"
+      }
+    ]
+  },
+  {
+    "id": "set-24",
+    "title": "Ocean Wonders & Weird Creatures",
+    "cards": [
+      {
+        "id": "tt-24-1",
+        "guid": "49d9ca6e-345a-11f0-9c07-ef51f4b84373",
+        "episodeTitle": "Fun Facts About Axolotls",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/49d9ca6e-345a-11f0-9c07-ef51f4b84373/image/31b8ac8dfc61bb9d4ecf7da210aefa37.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1273961344.mp3?updated=1747622585",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 789,
+        "cueSeconds": 210,
+        "category": "Animals",
+        "statement": "Axolotls can regenerate not just lost limbs, but also parts of their spinal cord, heart, and even brain without scarring.",
+        "isLie": false,
+        "revealNote": "TRUTH! These smiling Mexican salamanders are biological superpowers studied by regenerative medicine researchers."
+      },
+      {
+        "id": "tt-24-2",
+        "guid": "ea39bac2-89f6-11f0-bb39-cbb12f7e3000",
+        "episodeTitle": "Fun Facts About Dolphins",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/ea39bac2-89f6-11f0-bb39-cbb12f7e3000/image/c4ddd4b7405d2eb1909ab047737475b0.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7454830549.mp3?updated=1757039214",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 809,
+        "cueSeconds": 540,
+        "category": "Animals",
+        "statement": "Dolphins sleep with one half of their brain awake and one eye open so they can keep surfacing to breathe.",
+        "isLie": false,
+        "revealNote": "TRUTH! Unihemispheric sleep lets dolphins rest while still swimming and watching for predators."
+      },
+      {
+        "id": "tt-24-3",
+        "guid": "7de42778-8c79-11f1-888d-eb2f93f461d2",
+        "episodeTitle": "Fun Facts About Whale Sharks",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/7de42778-8c79-11f1-888d-eb2f93f461d2/image/77824f5eb56a6fffdef8529b1831adb0.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5377738059.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-whale-sharks/id1810507693?i=1000779234765&uo=4",
+        "durationSec": 838,
+        "cueSeconds": 325,
+        "category": "Animals",
+        "statement": "Every single shark species will suffocate within two minutes if it stops swimming forward.",
+        "isLie": true,
+        "revealNote": "LIE! While great whites need forward motion, many sharks—like nurse sharks and horn sharks—can pump water over their gills while resting on the ocean floor!"
+      }
+    ]
+  }
+]

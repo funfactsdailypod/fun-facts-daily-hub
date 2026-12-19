@@ -1,0 +1,566 @@
+{
+  "categories": [
+    {
+      "id": "cat-food",
+      "title": "Food",
+      "icon": "🍕",
+      "color": "#FF6B4A",
+      "tagline": "Delicious origins, weird culinary lore & tasty science.",
+      "episodeGuids": [
+        "60e6d496-dcb4-11f1-a6ef-a339681d88a8",
+        "c2b60e18-cdb3-11f1-9688-e3715929d78c",
+        "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
+        "537807b0-b6eb-11f1-befa-3f4b5fd9746d",
+        "b247b6ea-aca6-11f1-9cde-479b93ec1118",
+        "22e96352-a807-11f1-9588-5fc8a06a32cd",
+        "a5450514-a027-11f1-8660-7b01244e7579",
+        "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
+        "86a5b27e-95ec-11f1-9972-f736d6b68af7",
+        "d25998f0-9206-11f1-b216-cb5cb86a8948",
+        "a935fbe6-8642-11f1-b413-7b205d7bb972",
+        "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
+        "e7752f38-7424-11f1-87da-03485dda1738",
+        "5e51172e-6ea9-11f1-b0fb-d7b20aab3a70",
+        "fda9e578-6600-11f1-895f-9b92ce7d720f"
+      ],
+      "totalMatching": 49,
+      "type": "category"
+    },
+    {
+      "id": "cat-animals",
+      "title": "Animals",
+      "icon": "🐾",
+      "color": "#FF9F1C",
+      "tagline": "Wild adaptations, ocean oddities & lovable creatures.",
+      "episodeGuids": [
+        "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
+        "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
+        "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
+        "bc8eeb36-d19b-11f1-af01-67502c6687ca",
+        "2fe85290-ccf4-11f1-aa8e-d7c684392d27",
+        "54281bfc-c670-11f1-b55d-33b14c4f7f86",
+        "68352e40-bdf2-11f1-9866-630ee53ef1a1",
+        "ae964b0e-bb71-11f1-b784-ff658f6d9dc3",
+        "aef02754-b613-11f1-b473-23d80fe7004c",
+        "12c92fd2-b06f-11f1-b0c4-1332140ea84c",
+        "4692e158-a5a9-11f1-a312-dfb0baeb8978",
+        "bd4b620c-a1b2-11f1-a300-47f8b2f17eb7",
+        "5e8e96a8-9b72-11f1-8917-3308a64a462c",
+        "8d21d0e6-912e-11f1-b9eb-8f8041468be4",
+        "7de42778-8c79-11f1-888d-eb2f93f461d2"
+      ],
+      "totalMatching": 64,
+      "type": "category"
+    },
+    {
+      "id": "cat-history",
+      "title": "History",
+      "icon": "🏛️",
+      "color": "#E76F51",
+      "tagline": "Forgotten stories, ancient empires & surprising turning points.",
+      "episodeGuids": [
+        "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
+        "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+        "798bc976-d989-11f1-8ebc-13f919e63447",
+        "39088456-d732-11f1-bf42-33e81abb265a",
+        "6c8b7fb6-d33d-11f1-8a05-a340c407d946",
+        "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
+        "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539",
+        "f562178a-c750-11f1-92f6-e3bc88082cf2",
+        "6d110aac-c37d-11f1-ad5a-4beb3cee15ea",
+        "23eeed72-c05c-11f1-9360-ab422cbc36b4",
+        "b67dc146-bce1-11f1-8474-3369f27944d2",
+        "d7d4c9d0-badd-11f1-96e4-eb8dc3194ddc",
+        "dc62d816-b77c-11f1-839b-c7d330d17b7c",
+        "c4149632-b556-11f1-aa05-d78b7047b3c3",
+        "d1de1de8-aa51-11f1-b482-f7ec74515305"
+      ],
+      "totalMatching": 115,
+      "type": "category"
+    },
+    {
+      "id": "cat-science",
+      "title": "Science",
+      "icon": "🔬",
+      "color": "#00A896",
+      "tagline": "How the universe, nature & inventions actually work.",
+      "episodeGuids": [
+        "2dbdf010-e3b0-11f1-9667-57e19642bd55",
+        "89a8b538-e156-11f1-b956-7b98132a01bb",
+        "2663de16-df09-11f1-8635-9ff15a42c34c",
+        "c83a09dc-de31-11f1-935a-8b7369e0b947",
+        "c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3",
+        "9200809a-d403-11f1-a745-f7702dbbc8db",
+        "bbb2aa96-cc27-11f1-b92e-a3b70506d84d",
+        "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
+        "10a4d264-c1d2-11f1-a045-3b95281b58f8",
+        "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
+        "d61ca298-bc5e-11f1-a41e-c3149b2bd967",
+        "c4149632-b556-11f1-aa05-d78b7047b3c3",
+        "3cbed34c-b235-11f1-96bf-6b718be75e9c",
+        "28bf72fa-b11f-11f1-b4e8-07b455f91703",
+        "d61e2728-ad7f-11f1-ab4a-63da8ff283f5"
+      ],
+      "totalMatching": 85,
+      "type": "category"
+    },
+    {
+      "id": "cat-space",
+      "title": "Space",
+      "icon": "🚀",
+      "color": "#5B5FE8",
+      "tagline": "Planets, telescopes, astronauts & cosmic mysteries.",
+      "episodeGuids": [
+        "d61ca298-bc5e-11f1-a41e-c3149b2bd967",
+        "dc62d816-b77c-11f1-839b-c7d330d17b7c",
+        "561fc03a-abf0-11f1-96cc-1f244c2c7772",
+        "7de42778-8c79-11f1-888d-eb2f93f461d2",
+        "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
+        "1485da7c-4d9c-11f1-a352-cfcc2a8c71c7",
+        "e12b3e68-48e8-11f1-9541-17811d45fdbf",
+        "47c18cb2-475a-11f1-a6ac-8ff23ff79194",
+        "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
+        "4d157b14-1e8e-11f1-b5b7-8f7ee06902ed",
+        "9b9242ea-fa5d-11f0-8b7e-27cf0edc92ba",
+        "c11ab108-e06f-11f0-8241-072a9a8e55c7",
+        "392cf04e-c4ef-11f0-b632-578d9af7c361",
+        "56106ec0-b9f0-11f0-ada6-7bac8dd38bc4",
+        "4f353f42-a968-11f0-9e31-83da4fb62285"
+      ],
+      "totalMatching": 25,
+      "type": "category"
+    },
+    {
+      "id": "cat-art",
+      "title": "Art",
+      "icon": "🎨",
+      "color": "#C77DFF",
+      "tagline": "Masterpieces, heists, architecture & creative rebels.",
+      "episodeGuids": [
+        "19d9d5ae-e23a-11f1-bcbd-9701b6f4f8c0",
+        "9de71afa-aafe-11f1-a644-fb802f1207b5",
+        "5c195f58-a260-11f1-b99b-1f93bd69ed9a",
+        "16a11cce-9778-11f1-a232-bf7882cb9a7c",
+        "f2018db2-855d-11f1-807f-4726263adbf7",
+        "0c0141d8-7c05-11f1-ac29-6b187a4bef2f",
+        "179acbc6-6211-11f1-8c9f-ebf81f2648a6",
+        "9f141580-54b5-11f1-a593-bf7f0dc19c5b",
+        "bf97099c-53f8-11f1-a8f1-a769e23979a8",
+        "ff273256-3933-11f1-bdfe-eb9c8c610264",
+        "40d5af30-30ff-11f1-bc00-872cbdf494b0",
+        "6bc854c8-1b50-11f1-bba8-df9485b901c9",
+        "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
+        "90941bfa-15c6-11f1-a1c7-0bbd21acef0c",
+        "5dce0f78-fb22-11f0-a932-7bae3b86d1ee"
+      ],
+      "totalMatching": 30,
+      "type": "category"
+    },
+    {
+      "id": "cat-music",
+      "title": "Music",
+      "icon": "🎵",
+      "color": "#FF4D8D",
+      "tagline": "Instruments, legends & the history behind the beat.",
+      "episodeGuids": [
+        "728c6bc8-75b9-11f1-871f-ef854a7daaac",
+        "c8fb967e-5e02-11f1-9795-eb2748808876",
+        "dbe7bffe-2650-11f1-93a8-ff4cd090ee81",
+        "526cce6c-e5e7-11f0-a28d-3b509566a8ff",
+        "620aeb68-e210-11f0-96c4-87d87f7623c1",
+        "39b677fe-e13e-11f0-a0bd-17450c8c70af",
+        "8c68fd80-dfb5-11f0-9987-f36b2375fe48",
+        "df79ca30-ab04-11f0-897f-379a582666bb",
+        "54e743f4-9a86-11f0-b6e1-1b94cbdb9b6d",
+        "0697c34a-929d-11f0-92af-2328c239588c",
+        "10457cce-8d2b-11f0-8905-0fc40aec80ab",
+        "8bf61122-4739-11f0-b6d6-a3214a7f35aa"
+      ],
+      "totalMatching": 12,
+      "type": "category"
+    },
+    {
+      "id": "cat-geography",
+      "title": "Geography",
+      "icon": "🌍",
+      "color": "#2EC4B6",
+      "tagline": "Pink lakes, underground rivers & extraordinary places.",
+      "episodeGuids": [
+        "89a8b538-e156-11f1-b956-7b98132a01bb",
+        "9de3b214-d657-11f1-bd9f-f7b9da4252e0",
+        "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
+        "c574345a-cb5a-11f1-b6ea-73aba040875c",
+        "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
+        "de17c1d2-afc3-11f1-bc17-5f68a69762ea",
+        "ab34b6d0-a4e2-11f1-a69b-bf73b421537a",
+        "2e77812a-9f58-11f1-903f-6f01672637a0",
+        "12c74400-8c85-11f1-9491-ff1811553074",
+        "c611ab90-83d4-11f1-8138-33d9a7eee594",
+        "2934ec64-7e62-11f1-8f83-1f058129a137",
+        "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
+        "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
+        "040b927e-6861-11f1-a913-e7d53aa26b43",
+        "7d4d307e-6506-11f1-a319-cfc84a33d94f"
+      ],
+      "totalMatching": 45,
+      "type": "category"
+    },
+    {
+      "id": "cat-everyday",
+      "title": "Everyday Objects",
+      "icon": "💡",
+      "color": "#F4A261",
+      "tagline": "Hidden histories of things sitting right in your house.",
+      "episodeGuids": [
+        "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+        "2663de16-df09-11f1-8635-9ff15a42c34c",
+        "c83a09dc-de31-11f1-935a-8b7369e0b947",
+        "6600d3de-a648-11f1-9525-17cbe42daf98",
+        "16a11cce-9778-11f1-a232-bf7882cb9a7c",
+        "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
+        "d6d957c8-8c87-11f1-960f-b7bd9e6440e2",
+        "cb5f6abc-7112-11f1-85cd-93ac618dc6e2",
+        "bf971a76-4828-11f1-8728-a30ae855506d",
+        "6cbc9c60-386d-11f1-a0d4-8710f30b6649",
+        "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
+        "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
+        "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
+        "e82c62c0-112d-11f1-8e16-832911096056",
+        "0ac934d4-f031-11f0-abd7-57cc11e42148"
+      ],
+      "totalMatching": 28,
+      "type": "category"
+    },
+    {
+      "id": "cat-people",
+      "title": "People",
+      "icon": "🌟",
+      "color": "#3A86FF",
+      "tagline": "Unsung pioneers, eccentric visionaries & icons.",
+      "episodeGuids": [
+        "f0489d16-dd74-11f1-a3d7-17365336b88f",
+        "798bc976-d989-11f1-8ebc-13f919e63447",
+        "265eef82-d0d1-11f1-9a71-8bb079202db3",
+        "b8171c6e-c907-11f1-9bcc-03414622bda1",
+        "e58db2c2-b889-11f1-819a-277bc78f5c70",
+        "dec77226-b2a2-11f1-b216-2f3c65d0ecba",
+        "c789ac34-9cfc-11f1-be1f-77d34c67a0be",
+        "d6d957c8-8c87-11f1-960f-b7bd9e6440e2",
+        "af9c42b8-8180-11f1-9aa3-93b95cb3f140",
+        "c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8",
+        "47e8e23e-6b8c-11f1-aa54-3f59d5f226b5",
+        "c20514c8-63aa-11f1-af68-d78cfee0c6e1",
+        "c8fb967e-5e02-11f1-9795-eb2748808876",
+        "405f4734-49b7-11f1-8d18-5fc222e266b4",
+        "34d87954-3d2c-11f1-ad73-176735c7d93b"
+      ],
+      "totalMatching": 38,
+      "type": "category"
+    },
+    {
+      "id": "cat-body",
+      "title": "The Human Body",
+      "icon": "🧠",
+      "color": "#EF476F",
+      "tagline": "Nerves, senses, sleep & the marvels inside you.",
+      "episodeGuids": [
+        "2dbdf010-e3b0-11f1-9667-57e19642bd55",
+        "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
+        "e8db10fc-ce7b-11f1-8130-03edb0c28355",
+        "bbb2aa96-cc27-11f1-b92e-a3b70506d84d",
+        "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
+        "28bf72fa-b11f-11f1-b4e8-07b455f91703",
+        "7378ce7c-a73d-11f1-8342-13205b3bd291",
+        "04eadf74-9c23-11f1-8986-277dee4dbbe4",
+        "ab6d3390-4da1-11f1-af33-5b887fa18808",
+        "25964cc0-37a3-11f1-b474-c36cd34e0cbc",
+        "7f86f32a-27e4-11f1-978f-832b48c7200e",
+        "405da45e-fc93-11f0-b892-97c5e15902ac",
+        "089d280e-f70d-11f0-a612-2ff2120958fd",
+        "4a3b82c4-f65e-11f0-bca2-e3ef516c63d2",
+        "7df1e8a2-ec35-11f0-b0b5-bb94266a7b63"
+      ],
+      "totalMatching": 21,
+      "type": "category"
+    }
+  ],
+  "vibes": [
+    {
+      "id": "vibe-dinner-table",
+      "title": "Dinner Table Starters",
+      "icon": "🍽️",
+      "color": "#FF7A00",
+      "type": "vibe",
+      "tagline": "Guaranteed conversation sparks for family dinner or road trips.",
+      "episodeGuids": [
+        "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+        "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
+        "60e6d496-dcb4-11f1-a6ef-a339681d88a8",
+        "6600d3de-a648-11f1-9525-17cbe42daf98",
+        "89a8b538-e156-11f1-b956-7b98132a01bb",
+        "c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8",
+        "5c195f58-a260-11f1-b99b-1f93bd69ed9a",
+        "b821c28e-7f30-11f1-b96c-9341ff407996",
+        "91729c9a-262f-11f0-bbf2-5fc4bc7766c9",
+        "22e96352-a807-11f1-9588-5fc8a06a32cd"
+      ]
+    },
+    {
+      "id": "vibe-small-wonders",
+      "title": "Small Wonders",
+      "icon": "✨",
+      "color": "#00BFA6",
+      "type": "vibe",
+      "tagline": "Our snappiest, shortest bite-sized episodes packed with big surprises.",
+      "episodeGuids": [
+        "1ad146fe-6770-11f0-b365-174080e288e7",
+        "2178a9f0-7ca8-11f0-a87b-27351ff8ef39",
+        "291e2e0a-50a7-11f0-bb62-2ff8dff603ea",
+        "a89d1b1a-0d43-11f1-be09-e743ddc09f50",
+        "247be410-65cd-11f0-880d-434808ac063a",
+        "30814f86-4668-11f0-8198-8b9ec6d3dceb",
+        "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
+        "a13a47ee-529f-11f0-91ce-4371159eca50",
+        "4170ed8c-36b5-11f0-8e59-cf2f24ab8655",
+        "1b04188a-44df-11f0-8c85-3bd77b4824ee"
+      ]
+    },
+    {
+      "id": "vibe-too-cool-for-school",
+      "title": "Too Cool for School",
+      "icon": "🎒",
+      "color": "#3A86FF",
+      "type": "vibe",
+      "tagline": "Fresh insights into K–12 science, history, math & literature topics.",
+      "episodeGuids": [
+        "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
+        "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
+        "01f3bf72-9974-11f1-8f8f-9f1b67f82fa7",
+        "2dbdf010-e3b0-11f1-9667-57e19642bd55",
+        "561fc03a-abf0-11f1-96cc-1f244c2c7772",
+        "a9499c2e-815b-11f0-91e6-e716cad4ed15",
+        "22e96352-a807-11f1-9588-5fc8a06a32cd",
+        "79630a70-6696-11f0-ba7c-9bee2abc2749",
+        "af2c629a-3f64-11f0-a0f8-3728811452ac",
+        "d72f1d74-4a4e-11f0-bd0c-8ba418d2b157",
+        "c9f4acc8-1c5e-11f0-ae24-635fb96995bc",
+        "91053862-aa2d-11f0-80c2-bba1bc36e8a9"
+      ]
+    },
+    {
+      "id": "vibe-weird-food",
+      "title": "Weird Food History",
+      "icon": "🥨",
+      "color": "#FF4D6D",
+      "type": "vibe",
+      "tagline": "Strange origins of ketchup, cotton candy, root beer, toast & more.",
+      "episodeGuids": [
+        "83ede016-4006-11f0-bcc7-331a7bb37788",
+        "d25998f0-9206-11f1-b216-cb5cb86a8948",
+        "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
+        "c3a5a3b8-429b-11f1-9f56-d3e324bc8e7f",
+        "3c14caf6-3a07-11f1-9ed8-9b8d28a07152",
+        "c180efa6-1385-11f1-841c-db391ca08a64",
+        "303e66be-c046-11f0-b3ea-a7eb9637efd9",
+        "c4056798-4a4f-11f0-b461-ff6e59c30f75",
+        "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
+        "c2b60e18-cdb3-11f1-9688-e3715929d78c"
+      ]
+    },
+    {
+      "id": "vibe-mind-blowing-nature",
+      "title": "Mind-Blowing Nature",
+      "icon": "🌋",
+      "color": "#2EC4B6",
+      "type": "vibe",
+      "tagline": "Glowing oceans, pink lakes, immortal tardigrades & moving desert rocks.",
+      "episodeGuids": [
+        "c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3",
+        "c574345a-cb5a-11f1-b6ea-73aba040875c",
+        "c4d8f5d0-bf76-11f0-b9ee-2b805a832f88",
+        "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
+        "2934ec64-7e62-11f1-8f83-1f058129a137",
+        "30814f86-4668-11f0-8198-8b9ec6d3dceb",
+        "c11ab108-e06f-11f0-8241-072a9a8e55c7",
+        "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
+        "9de3b214-d657-11f1-bd9f-f7b9da4252e0",
+        "49d9ca6e-345a-11f0-9c07-ef51f4b84373"
+      ]
+    },
+    {
+      "id": "vibe-objectively-awesome",
+      "title": "Objectively Awesome",
+      "icon": "📎",
+      "color": "#FFB703",
+      "type": "vibe",
+      "tagline": "The amazing origins of everyday objects.",
+      "episodeGuids": [
+        "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
+        "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
+        "3cbed34c-b235-11f1-96bf-6b718be75e9c",
+        "b64723e0-7b3a-11f1-8bcd-13d29ced09fc",
+        "2663de16-df09-11f1-8635-9ff15a42c34c",
+        "c83a09dc-de31-11f1-935a-8b7369e0b947",
+        "1b8cda0e-e6b9-11f0-aba6-17a8b3d90e05",
+        "d881a298-6117-11f0-a58a-079777d029ee",
+        "bfa3a058-6902-11f0-b323-bb12ed76c136",
+        "c7ab0516-4fd0-11f0-8fad-6febe60db8fb"
+      ]
+    },
+    {
+      "id": "vibe-rabbit-hole",
+      "title": "Midnight Rabbit Hole",
+      "icon": "🐇",
+      "color": "#7B2CBF",
+      "type": "vibe",
+      "tagline": "Eerie mysteries, secret living spaces, wild crimes & unexplained history.",
+      "episodeGuids": [
+        "9200809a-d403-11f1-a745-f7702dbbc8db",
+        "8e2b1394-12b7-11f1-aeb2-67f0f9f53858",
+        "ee5a2a2a-a7d7-11f0-b85d-77025c6d73df",
+        "31caaada-d3e5-11f0-9c24-8fa5be15c520",
+        "5e7e1986-a005-11f0-9fd5-c315195e6860",
+        "ad437f9a-d569-11f0-9085-83870c220c09",
+        "a318e2ec-b2d9-11f0-90b8-2303e75df81c",
+        "a175aa60-b540-11f0-8712-3f909ffba767",
+        "c4149632-b556-11f1-aa05-d78b7047b3c3",
+        "89a8b538-e156-11f1-b956-7b98132a01bb"
+      ]
+    }
+  ],
+  "spaceStops": [
+    {
+      "guid": "91026296-3b6e-11f0-b515-63b3a41d4182",
+      "label": "The Sun",
+      "icon": "☀️",
+      "group": "Star",
+      "color": "#FFB703"
+    },
+    {
+      "guid": "c3c27b18-83b6-11f0-a8f6-e7d3564a9305",
+      "label": "Mercury",
+      "icon": "🪨",
+      "group": "Planet",
+      "color": "#A8A29E"
+    },
+    {
+      "guid": "a80c3f38-7710-11f0-ba5f-cf692fa4a564",
+      "label": "Venus",
+      "icon": "🌕",
+      "group": "Planet",
+      "color": "#F59E0B"
+    },
+    {
+      "guid": "18b0c8b6-4594-11f0-a2fb-a7900b6b46bd",
+      "label": "The Moon",
+      "icon": "🌙",
+      "group": "Moon",
+      "color": "#CBD5E1"
+    },
+    {
+      "guid": "392cf04e-c4ef-11f0-b632-578d9af7c361",
+      "label": "ISS",
+      "icon": "🛰️",
+      "group": "Orbit",
+      "color": "#38BDF8"
+    },
+    {
+      "guid": "3912ad44-272b-11f1-b6b4-e7129716550a",
+      "label": "Satellites",
+      "icon": "📡",
+      "group": "Orbit",
+      "color": "#60A5FA"
+    },
+    {
+      "guid": "dc62d816-b77c-11f1-839b-c7d330d17b7c",
+      "label": "Apollo 13",
+      "icon": "🚀",
+      "group": "Mission",
+      "color": "#FB7185"
+    },
+    {
+      "guid": "c01a805e-35d8-11f0-b4e1-074294984ee4",
+      "label": "Dr. Mae Jemison",
+      "icon": "👩‍🚀",
+      "group": "Explorer",
+      "color": "#C084FC"
+    },
+    {
+      "guid": "634aaf8a-1dea-11f0-8a51-db90bfdae2e3",
+      "label": "NASA Tech",
+      "icon": "🛸",
+      "group": "Mission",
+      "color": "#2DD4BF"
+    },
+    {
+      "guid": "05bbefae-5c6b-11f0-8e97-cf302222e757",
+      "label": "Mars",
+      "icon": "🔴",
+      "group": "Planet",
+      "color": "#EF4444"
+    },
+    {
+      "guid": "9b9242ea-fa5d-11f0-8b7e-27cf0edc92ba",
+      "label": "Asteroids",
+      "icon": "☄️",
+      "group": "Belt",
+      "color": "#94A3B8"
+    },
+    {
+      "guid": "147bd93a-9430-11f0-844d-37f28ba18a5a",
+      "label": "Jupiter",
+      "icon": "🟠",
+      "group": "Planet",
+      "color": "#F97316"
+    },
+    {
+      "guid": "c743a530-9e70-11f0-82c1-43e28f2a1620",
+      "label": "Saturn",
+      "icon": "🪐",
+      "group": "Planet",
+      "color": "#EAB308"
+    },
+    {
+      "guid": "4f353f42-a968-11f0-9e31-83da4fb62285",
+      "label": "Uranus",
+      "icon": "🩵",
+      "group": "Planet",
+      "color": "#22D3EE"
+    },
+    {
+      "guid": "56106ec0-b9f0-11f0-ada6-7bac8dd38bc4",
+      "label": "Neptune",
+      "icon": "🔵",
+      "group": "Planet",
+      "color": "#3B82F6"
+    },
+    {
+      "guid": "561fc03a-abf0-11f1-96cc-1f244c2c7772",
+      "label": "Solar System",
+      "icon": "🌌",
+      "group": "Overview",
+      "color": "#818CF8"
+    },
+    {
+      "guid": "d61ca298-bc5e-11f1-a41e-c3149b2bd967",
+      "label": "James Webb",
+      "icon": "🔭",
+      "group": "Deep Space",
+      "color": "#FACC15"
+    },
+    {
+      "guid": "1485da7c-4d9c-11f1-a352-cfcc2a8c71c7",
+      "label": "Dark Matter",
+      "icon": "🕳️",
+      "group": "Deep Space",
+      "color": "#A855F7"
+    },
+    {
+      "guid": "c11ab108-e06f-11f0-8241-072a9a8e55c7",
+      "label": "Northern Lights",
+      "icon": "✨",
+      "group": "Space Weather",
+      "color": "#34D399"
+    }
+  ]
+}
