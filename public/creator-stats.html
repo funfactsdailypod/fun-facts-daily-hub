@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creator Popularity &amp; Likes Dashboard — Fun Facts Daily</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <style>
+    .stats-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    table.stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+    table.stats-table th, table.stats-table td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    table.stats-table th {
+      background: var(--bg-subtle);
+      font-weight: 800;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft);
+    }
+    table.stats-table tr:last-child td {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="brand-btn" style="cursor:default;">
+        <img src="./icons/logo-192.png" alt="Fun Facts Daily" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">Creator Popularity Dashboard</span>
+          <span class="brand-sub">Private • Not Search-Indexed (noindex)</span>
+        </span>
+      </div>
+      <div class="header-actions">
+        <a href="./" class="btn btn--ghost btn--sm">← Back to Podcast Hub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="stats-root">
+    <div class="loading-shell">
+      <div class="loading-spinner"></div>
+      <p>Loading episode &amp; category popularity data...</p>
+    </div>
+  </main>
+
+  <script type="module">
+    import { escapeHtml } from './js/config.js';
+    import { computePopularityReport, initLikesEngine } from './js/likes.js';
+
+    const root = document.getElementById('stats-root');
+
+    function showToast(msg) {
+      const stack = document.getElementById('toast-stack');
+      const el = document.createElement('div');
+      el.className = 'toast';
+      el.textContent = msg;
+      stack.appendChild(el);
+      setTimeout(() => el.remove(), 3000);
+    }
+
+    function csvEscape(val) {
+      const str = String(val ?? '');
+      return /[",\r\n]/.test(str) ? `"${str.replace(/"/g, '""')}"` : str;
+    }
+
+    function downloadCsv(filename, headers, rows) {
+      const bom = '\uFEFF';
+      const content = [headers.map(csvEscape).join(','), ...rows.map((r) => r.map(csvEscape).join(','))].join('\r\n');
+      const blob = new Blob([bom + content], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function toTsv(headers, rows) {
+      const clean = (v) => String(v ?? '').replace(/[\t\r\n]+/g, ' ');
+      return [headers.map(clean).join('\t'), ...rows.map((r) => r.map(clean).join('\t'))].join('\n');
+    }
+
+    async function boot() {
+      try {
+        const [epsRes] = await Promise.all([fetch('./data/episodes.json'), initLikesEngine()]);
+        const episodes = await epsRes.json();
+
+        // Also check live latest RSS so brand-new episodes appear if liked
+        try {
+          const liveRes = await fetch('/api/latest-rss');
+          if (liveRes.ok) {
+            const live = await liveRes.json();
+            if (live?.guid && !episodes.some((e) => e.guid === live.guid)) {
+              episodes.unshift({
+                index: -1,
+                guid: live.guid,
+                title: live.title,
+                topic: live.title,
+                pubDate: live.pubDate,
+                durationSec: live.durationSec,
+                primaryCategory: 'Latest',
+                categories: ['Latest'],
+                location: null
+              });
+            }
+          }
+        } catch {
+          // ignore
+        }
+
+        const report = computePopularityReport(episodes);
+        const maxCatLikes = Math.max(1, ...report.categoryRows.map((c) => c.totalLikes));
+        const sourceLabel =
+          report.source === 'supabase' ? '☁️ Global Cloud Likes (Supabase)'
+          : report.source === 'local-server' ? '🖥️ Local Server Likes (data/likes.json)'
+          : '📱 This Browser Likes';
+
+        const epHeaders = [
+          'Rank', 'Episode Title', 'Topic', 'Primary Category', 'All Categories',
+          'Total Likes', 'Fact Likes', 'Episode Likes', 'Tip Likes',
+          'Rotation Weight', 'Globe Region', 'Duration (sec)', 'Publish Date', 'GUID'
+        ];
+        const epTableRows = report.epRows.map((r, idx) => [
+          idx + 1, r.ep.title, r.ep.topic, r.ep.primaryCategory,
+          (r.ep.categories || []).join(' | '),
+          r.totalLikes, r.factLikes, r.episodeLikes, r.tipLikes,
+          r.rotationWeight, r.ep.location?.region || '', r.ep.durationSec || '', r.ep.pubDate || '', r.ep.guid
+        ]);
+
+        const catHeaders = ['Rank', 'Category', 'Total Likes', 'Liked Episodes', 'Total Episodes', 'Avg Likes / Episode'];
+        const catTableRows = report.categoryRows.map((c, idx) => [
+          idx + 1, c.category, c.totalLikes, c.likedEpisodes, c.totalEpisodes, c.avgLikesPerEpisode
+        ]);
+
+        root.innerHTML = `
+          <div class="page-header">
+            <div>
+              <div class="page-eyebrow">🔒 Private Host Analytics</div>
+              <h1 class="page-title">Listener Likes &amp; Topic Popularity</h1>
+              <p class="page-desc">
+                Bookmark this private page to track which episodes and categories listeners like most—and export directly to Google Sheets or Excel.
+                <br/><strong style="color:var(--teal);">Active source: ${sourceLabel}</strong>
+              </p>
+            </div>
+            <button type="button" class="btn btn--ghost btn--sm" id="btn-refresh">↻ Refresh Data</button>
+          </div>
+
+          <div class="score-summary-grid" style="margin-bottom:20px;">
+            <div class="stat-box" style="background:var(--coral-soft);">
+              <div class="stat-box__val">${report.totalLikesAll}</div>
+              <div class="stat-box__lbl">❤️ Total Likes</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">${report.likedEpisodesCount}</div>
+              <div class="stat-box__lbl">🎙️ Liked Episodes</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">${escapeHtml(report.categoryRows[0]?.totalLikes > 0 ? report.categoryRows[0].category : '—')}</div>
+              <div class="stat-box__lbl">🏆 #1 Category</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">${episodes.length}</div>
+              <div class="stat-box__lbl">📚 Tracked Episodes</div>
+            </div>
+          </div>
+
+          <div class="card card--warm" style="margin-bottom:24px;">
+            <h2 style="font-size:1.25rem;margin-bottom:6px;">📊 Export to Google Sheets / Excel</h2>
+            <p style="margin:0 0 14px;font-size:0.88rem;color:var(--ink-soft);">
+              Download a <code>.csv</code> file to import into Google Drive, OR click <strong>Copy for Google Sheets</strong> and press <kbd>Cmd+V</kbd> inside any Google Sheet!
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button type="button" class="btn btn--primary" id="btn-dl-ep-csv">⬇️ Episodes CSV</button>
+              <button type="button" class="btn btn--ink" id="btn-dl-cat-csv">⬇️ Categories CSV</button>
+              <button type="button" class="btn btn--teal" id="btn-copy-ep-sheets">📋 Copy Episodes for Google Sheets</button>
+              <button type="button" class="btn btn--ghost" id="btn-copy-cat-sheets">📋 Copy Categories for Google Sheets</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:24px;">
+            <h2 style="font-size:1.25rem;margin-bottom:14px;">📚 Category Popularity Breakdown</h2>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${report.categoryRows.map((c) => {
+                const pct = Math.round((c.totalLikes / maxCatLikes) * 100);
+                return `
+                  <div style="background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;">
+                    <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;margin-bottom:4px;flex-wrap:wrap;gap:6px;">
+                      <span>${escapeHtml(c.category)} <span style="font-weight:500;color:var(--ink-muted);">(${c.likedEpisodes}/${c.totalEpisodes} episodes liked)</span></span>
+                      <span>❤️ ${c.totalLikes} likes • avg ${c.avgLikesPerEpisode}/ep</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-bar__fill" style="width:${c.totalLikes > 0 ? Math.max(4, pct) : 0}%;background:var(--coral);"></div></div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+              <h2 style="font-size:1.25rem;">🔥 Episode Popularity Rankings (Top 50)</h2>
+              <span style="font-size:0.8rem;color:var(--ink-muted);">Sorted by Total Likes • Higher likes = heavier rotation in Random Fact Generator</span>
+            </div>
+            <div class="stats-table-wrap">
+              <table class="stats-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Episode</th>
+                    <th>Category</th>
+                    <th>Total ❤️</th>
+                    <th>Fact / Ep / Tip</th>
+                    <th>Rotation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${report.epRows.slice(0, 50).map((r, idx) => `
+                    <tr>
+                      <td><strong>${idx + 1}</strong></td>
+                      <td><strong>${escapeHtml(r.ep.title)}</strong></td>
+                      <td><span class="cat-badge">${escapeHtml(r.ep.primaryCategory)}</span></td>
+                      <td><strong>${r.totalLikes}</strong></td>
+                      <td class="mono-time">${r.factLikes} / ${r.episodeLikes} / ${r.tipLikes}</td>
+                      <td class="mono-time">${r.rotationWeight}×</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+
+        const stamp = new Date().toISOString().slice(0, 10);
+        document.getElementById('btn-refresh')?.addEventListener('click', () => location.reload());
+        document.getElementById('btn-dl-ep-csv')?.addEventListener('click', () => {
+          downloadCsv(`fun-facts-daily-episodes-${stamp}.csv`, epHeaders, epTableRows);
+          showToast('⬇️ Downloaded Episodes CSV!');
+        });
+        document.getElementById('btn-dl-cat-csv')?.addEventListener('click', () => {
+          downloadCsv(`fun-facts-daily-categories-${stamp}.csv`, catHeaders, catTableRows);
+          showToast('⬇️ Downloaded Categories CSV!');
+        });
+        document.getElementById('btn-copy-ep-sheets')?.addEventListener('click', async () => {
+          await navigator.clipboard.writeText(toTsv(epHeaders, epTableRows));
+          showToast('📋 Copied all episodes! Open a Google Sheet and press Cmd+V.');
+        });
+        document.getElementById('btn-copy-cat-sheets')?.addEventListener('click', async () => {
+          await navigator.clipboard.writeText(toTsv(catHeaders, catTableRows));
+          showToast('📋 Copied all categories! Open a Google Sheet and press Cmd+V.');
+        });
+      } catch (err) {
+        root.innerHTML = `<div class="card"><h2>Error loading stats</h2><p>${escapeHtml(err.message)}</p></div>`;
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>

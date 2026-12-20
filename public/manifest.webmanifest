@@ -1,0 +1,25 @@
+{
+  "name": "Fun Facts Daily — Official Podcast Hub",
+  "short_name": "Fun Facts",
+  "description": "Listen to Fun Facts Daily, spin the 3D Global Explorer, build playlists with trivia quests, play Trivia Challenge, Two Truths & a Lie, and flip News You Can Use cards!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FFD23F",
+  "icons": [
+    {
+      "src": "./icons/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
