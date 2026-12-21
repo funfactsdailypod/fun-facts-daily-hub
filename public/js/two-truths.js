@@ -55,7 +55,7 @@ export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShare
         <div class="card card--warm" style="margin-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
           <div>
             <h3 style="font-size:1.3rem;color:${spottedLie ? 'var(--green)' : 'var(--coral)'};">
-              ${spottedLie ? '🎉 Nailed it! You spotted the lie! (+15 pts)' : '😜 Fooled ya! That one was actually TRUE! (+5 curiosity pts)'}
+              ${spottedLie ? '🎉 Nailed it! You spotted the lie! (+100 pts)' : '😜 Fooled ya! That one was actually TRUE! (+25 curiosity pts)'}
             </h3>
             <p style="margin:4px 0 0;font-size:0.9rem;color:var(--ink-soft);">
               All three cards have flipped below—listen to any episode right inside its card to dive deeper!
@@ -163,7 +163,7 @@ export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShare
       const lieCard = shuffledCards.find((c) => c.isLie);
       onShareCard({
         kind: 'two-truths',
-        badge: spottedLie ? '🕵️ SPOTTED THE LIE! (+15 PTS)' : '🎭 TWO TRUTHS & A LIE',
+        badge: spottedLie ? '🕵️ SPOTTED THE LIE! (+100 PTS)' : '🎭 TWO TRUTHS & A LIE',
         title: `Theme: ${currentSet.title}`,
         body: `The sneaky lie was: "${lieCard?.statement || ''}" — ${lieCard?.revealNote || ''}`,
         footer: 'Can you spot the lie on Fun Facts Daily?',

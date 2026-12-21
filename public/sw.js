@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ffd-hub-v3';
+const CACHE_NAME = 'ffd-hub-v7';
 const APP_SHELL = [
   './',
   './index.html',
@@ -46,7 +46,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
 
   event.respondWith(
-    fetch(req)
+    fetch(new Request(req, { cache: 'no-cache' }))
       .then((res) => {
         if (res && res.ok) {
           const clone = res.clone();

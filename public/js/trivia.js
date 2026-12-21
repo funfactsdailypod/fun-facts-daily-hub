@@ -6,7 +6,8 @@ import { renderQrSvg } from './qr.js';
 import { getState, recordGroupGamePlayed, recordTriviaAnswer } from './storage.js';
 
 export function mountTriviaView(container, { episodes, initialRoomCode = '', onShareCard, onToast, onConfetti }) {
-  const epByGuid = new Map(episodes.map((e) => [e.guid, e]));
+  const triviaEpisodes = episodes.filter((e) => e.trivia && e.trivia.question && Array.isArray(e.trivia.options));
+  const epByGuid = new Map(triviaEpisodes.map((e) => [e.guid, e]));
   const roomClient = new GroupRoomClient();
   roomClient.init();
 
@@ -40,14 +41,14 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
   function pickNextSolo() {
     const state = getState();
     const pool = selectedCat === 'ALL'
-      ? episodes
-      : episodes.filter((e) => e.categories.includes(selectedCat));
+      ? triviaEpisodes
+      : triviaEpisodes.filter((e) => (e.categories || []).includes(selectedCat));
     const unseen = pool.filter((e) => !state.triviaAnsweredGuids.includes(e.guid));
     const source = unseen.length ? unseen : pool;
     const filtered = source.length > 1 && currentSoloEp
       ? source.filter((e) => e.guid !== currentSoloEp.guid)
       : source;
-    currentSoloEp = filtered[Math.floor(Math.random() * filtered.length)] || episodes[0];
+    currentSoloEp = filtered[Math.floor(Math.random() * filtered.length)] || triviaEpisodes[0];
     soloAnswered = false;
     soloChosen = null;
   }
@@ -98,8 +99,8 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
       }
     } else {
       const pool = builderSelectionMode === 'category' && builderCategory !== 'ALL'
-        ? episodes.filter((e) => e.categories.includes(builderCategory))
-        : [...episodes];
+        ? triviaEpisodes.filter((e) => (e.categories || []).includes(builderCategory))
+        : [...triviaEpisodes];
       const shuffled = [...pool].sort(() => Math.random() - 0.5);
       guids = shuffled.slice(0, Math.min(builderCount, shuffled.length)).map((e) => e.guid);
     }
@@ -208,7 +209,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
     const ep = currentSoloEp;
     const t = ep.trivia;
     const letters = ['A', 'B', 'C', 'D'];
-    const pool = selectedCat === 'ALL' ? episodes : episodes.filter((e) => e.categories.includes(selectedCat));
+    const pool = selectedCat === 'ALL' ? triviaEpisodes : triviaEpisodes.filter((e) => (e.categories || []).includes(selectedCat));
     const unseenCount = pool.filter((e) => !state.triviaAnsweredGuids.includes(e.guid)).length;
 
     return `
@@ -226,7 +227,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
             <span class="cat-badge" style="background:var(--sun-soft);">${escapeHtml(ep.primaryCategory)}</span>
             <span style="font-size:0.82rem;color:var(--ink-muted);font-weight:700;">${unseenCount} unseen in this topic</span>
           </div>
-          <span class="mono-time" style="color:var(--orange);font-weight:700;">+10 pts per right answer</span>
+          <span class="mono-time" style="color:var(--orange);font-weight:700;">+100 pts per right answer</span>
         </div>
 
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
@@ -259,7 +260,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
           <div class="reveal-panel">
             <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
               <strong style="font-size:1.05rem;">
-                ${soloChosen === t.correctIndex ? '🎉 Spot on! +10 Universal Points' : '💡 Nice try! Here’s the real fun fact:'}
+                ${soloChosen === t.correctIndex ? '🎉 Spot on! +100 Universal Points' : '💡 Nice try! Here’s the real fun fact:'}
               </strong>
               <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                 ${renderLikeBtnHtml(ep.guid, 'fact')}
@@ -315,8 +316,8 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
     if (friendsSub === 'create') {
       const q = builderSearch.trim().toLowerCase();
       const searchList = q
-        ? episodes.filter((e) => `${e.title} ${e.topic} ${e.categories.join(' ')}`.toLowerCase().includes(q)).slice(0, 35)
-        : episodes.slice(0, 25);
+        ? triviaEpisodes.filter((e) => `${e.title || ''} ${e.topic || ''} ${(e.categories || []).join(' ')}`.toLowerCase().includes(q)).slice(0, 35)
+        : triviaEpisodes.slice(0, 25);
 
       return `
         <div class="card card--warm">
@@ -470,7 +471,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
 
     // Question or Reveal phase
     const qIdx = room.currentIndex;
-    const ep = epByGuid.get(room.questionGuids[qIdx]) || episodes[0];
+    const ep = epByGuid.get(room.questionGuids[qIdx]) || triviaEpisodes[0];
     const t = ep.trivia;
     const me = room.players?.[myPlayerId];
     const myAns = me?.answers?.[String(qIdx)];
@@ -538,7 +539,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
         <div>
           <div class="page-eyebrow">⚡ Curated Archive Edition</div>
           <h1 class="page-title">Trivia Challenge</h1>
-          <p class="page-desc">Test your curiosity with ${episodes.length} hand-curated archive questions in Solo Mode, or host a live Play with Friends match choosing specific episodes, categories, or random picks.</p>
+          <p class="page-desc">Test your curiosity with ${triviaEpisodes.length} hand-curated archive questions in Solo Mode, or host a live Play with Friends match choosing specific episodes, categories, or random picks.</p>
         </div>
         <div class="mode-switcher">
           <button type="button" class="mode-tab ${tab === 'solo' ? 'is-active' : ''}" data-trivia-tab="solo">☀️ Solo Archive</button>

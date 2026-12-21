@@ -1150,5 +1150,293 @@
         "revealNote": "LIE! While great whites need forward motion, many sharks—like nurse sharks and horn sharks—can pump water over their gills while resting on the ocean floor!"
       }
     ]
+  },
+  {
+    "id": "set-25",
+    "title": "Gum, Arctic Foxes & Holiday Movies",
+    "cards": [
+      {
+        "id": "tt-25-1",
+        "guid": "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+        "episodeTitle": "Fun Facts About Gum",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11/image/ff08c0817590cd1db4d2b9b0e4958301.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3161101551.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 917,
+        "cueSeconds": 240,
+        "category": "Food",
+        "statement": "If you accidentally swallow chewing gum, it sticks to your stomach lining and takes about seven years to digest.",
+        "isLie": true,
+        "revealNote": "LIE! Although your body can't digest the rubbery gum base, your digestive muscles move it right through your system in just a few days!"
+      },
+      {
+        "id": "tt-25-2",
+        "guid": "4f89d0a8-f9c0-11f1-adc9-97160734297f",
+        "episodeTitle": "Fun Facts About Arctic Foxes",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f89d0a8-f9c0-11f1-adc9-97160734297f/image/5c7518e9f566aa7cd42c23e08191daaa.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2664446647.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 943,
+        "cueSeconds": 180,
+        "category": "Animals",
+        "statement": "Weighing just 7 to 11 pounds, Arctic foxes do not even begin to shiver until temperatures plunge below -40 degrees Fahrenheit.",
+        "isLie": false,
+        "revealNote": "TRUTH! Researchers in the 1950s even saw an Arctic fox sit in -112°F air for a full hour without its core body temperature dropping!"
+      },
+      {
+        "id": "tt-25-3",
+        "guid": "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
+        "episodeTitle": "Fun Facts About Elf",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/35d6aa70-f761-11f1-bbfa-e3bf516dda63/image/66a5205655f877a45f381e1d1d2f8603.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7440814878.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 956,
+        "cueSeconds": 280,
+        "category": "History",
+        "statement": "Will Ferrell really ate the maple-syrup spaghetti topped with candy while filming 'Elf'—giving him headaches and trouble sleeping.",
+        "isLie": false,
+        "revealNote": "TRUTH! While the cotton balls were swapped for undyed cotton candy, the candy-topped maple-syrup spaghetti was 100% real!"
+      }
+    ]
+  },
+  {
+    "id": "set-26",
+    "title": "Vikings, Narwhals & Andy Warhol",
+    "cards": [
+      {
+        "id": "tt-26-1",
+        "guid": "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+        "episodeTitle": "Fun Facts About Vikings",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/7f7fc998-f1eb-11f1-b814-5345eec3d5ff/image/778c931ee1a3bbfb9c088f6aaeea8ee1.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4674632830.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 1011,
+        "cueSeconds": 175,
+        "category": "History",
+        "statement": "Viking warriors wore heavy horned iron helmets into battle to intimidate coastal villages across Europe.",
+        "isLie": true,
+        "revealNote": "LIE! Real Vikings wore practical rounded iron caps—horned helmets were invented in 1876 by costume designer Carl Emil Doepler for a Wagner opera!"
+      },
+      {
+        "id": "tt-26-2",
+        "guid": "441c77e2-f381-11f1-a267-93679e603a32",
+        "episodeTitle": "Fun Facts About Narwhals",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/441c77e2-f381-11f1-a267-93679e603a32/image/c568cb9121db3bb0a7632df000490d1e.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9162801126.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 844,
+        "cueSeconds": 195,
+        "category": "Animals",
+        "statement": "A narwhal's 10-foot spiraling horn is actually an overgrown upper left canine tooth packed with millions of sensory nerves.",
+        "isLie": false,
+        "revealNote": "TRUTH! Narwhals have no chewing teeth inside their mouths, and their spiraling canine tusk senses water temperature, pressure, and salinity!"
+      },
+      {
+        "id": "tt-26-3",
+        "guid": "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
+        "episodeTitle": "Fun Facts About Andy Warhol",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ad7aa730-f2a6-11f1-a0bb-239e5a04174f/image/3f5976970abd8ba3d0f6b4e9ee3e8580.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3202748564.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 997,
+        "cueSeconds": 230,
+        "category": "People",
+        "statement": "When archivists opened Andy Warhol's 610 cardboard Time Capsules, they found a wrapped, mummified ancient Egyptian human foot inside.",
+        "isLie": false,
+        "revealNote": "TRUTH! Alongside everyday mail and receipts, Warhol had tucked away a mummified foot likely bought at a New York flea market!"
+      }
+    ]
+  },
+  {
+    "id": "set-27",
+    "title": "Trains, Greek Myths & Raccoons",
+    "cards": [
+      {
+        "id": "tt-27-1",
+        "guid": "940b54be-edfd-11f1-a148-53027a699e14",
+        "episodeTitle": "Fun Facts About Trains",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/940b54be-edfd-11f1-a148-53027a699e14/image/14cb98e1702e5157dbc1f7b58195849b.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3825178505.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 1344,
+        "cueSeconds": 300,
+        "category": "Everyday Objects",
+        "statement": "Standard 4-foot-8.5-inch railroad tracks were copied directly from the wheel spacing of ancient Roman war chariots.",
+        "isLie": true,
+        "revealNote": "LIE! That's a famous internet myth—English pioneer George Stephenson actually based the gauge on northern English coal mine wagonways in 1830!"
+      },
+      {
+        "id": "tt-27-2",
+        "guid": "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+        "episodeTitle": "Fun Facts About Greek Mythology",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9b592d82-ed34-11f1-9a27-cb5ef2b68cc1/image/16488cce5a6e9d8219682a0e5716e2cb.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9358068759.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 920,
+        "cueSeconds": 270,
+        "category": "History",
+        "statement": "In the original ancient Greek myth, Pandora opened a giant ceramic storage jar (a pithos)—not a box.",
+        "isLie": false,
+        "revealNote": "TRUTH! Dutch scholar Erasmus of Rotterdam mistranslated 'pithos' into the Latin word for box in 1508, and 'Pandora's box' stuck forever!"
+      },
+      {
+        "id": "tt-27-3",
+        "guid": "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+        "episodeTitle": "Fun Facts About Jimothy",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ae0eab16-e9b8-11f1-96ef-471dd5d6f840/image/4b4491d08be83e6c34f3b9e30df50fad.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6404358547.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 865,
+        "cueSeconds": 260,
+        "category": "Animals",
+        "statement": "A viral Seattle raccoon named Jimothy inspired matching donations that raised more than $250,000 for the Ballard Food Bank.",
+        "isLie": false,
+        "revealNote": "TRUTH! After a painting of Jimothy sold for over $6,500, community matching gifts surged past a quarter of a million dollars!"
+      }
+    ]
+  },
+  {
+    "id": "set-28",
+    "title": "Ice, JELL-O & Hippos",
+    "cards": [
+      {
+        "id": "tt-28-1",
+        "guid": "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+        "episodeTitle": "Fun Facts About Fiona the Hippo",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/755b8ad6-ef86-11f1-b4cb-b712e4557c18/image/4a0c36054ff8c949bce724b3a911f2bb.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8000515665.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 946,
+        "cueSeconds": 210,
+        "category": "Animals",
+        "statement": "Even though hippos spend up to 16 hours a day in rivers and pools, they cannot actually swim or float.",
+        "isLie": false,
+        "revealNote": "TRUTH! Their super-dense bones pull them straight to the bottom so they bound off the riverbed in bouncy underwater leaps!"
+      },
+      {
+        "id": "tt-28-2",
+        "guid": "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+        "episodeTitle": "Fun Facts About JELL-O",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/bdb07d72-eeba-11f1-b1ac-6f972c43d5bf/image/b66ff8bd86ddd28dc679540b91576c70.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3016096766.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 802,
+        "cueSeconds": 240,
+        "category": "Food",
+        "statement": "JELL-O was once sold in savory 1964 salad flavors including celery, seasoned tomato, and mixed vegetable.",
+        "isLie": false,
+        "revealNote": "TRUTH! And it even tinted the color-changing horses in 1939's 'The Wizard of Oz' before becoming Utah's official state snack!"
+      },
+      {
+        "id": "tt-28-3",
+        "guid": "5ce8f816-f829-11f1-923e-4b955165ae2e",
+        "episodeTitle": "Fun Facts About Ice",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ce8f816-f829-11f1-923e-4b955165ae2e/image/8912b9894045b5f5ec84a85384a901c6.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2740402532.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 968,
+        "cueSeconds": 210,
+        "category": "Science",
+        "statement": "Ice skates glide smoothly only because the sharp blade melts the ice purely through extreme downward pressure.",
+        "isLie": true,
+        "revealNote": "LIE! Pressure alone isn't enough—ice naturally carries a microscopic disordered liquid-like surface layer that works alongside friction!"
+      }
+    ]
+  },
+  {
+    "id": "set-29",
+    "title": "Science Myths & Human History",
+    "cards": [
+      {
+        "id": "tt-29-1",
+        "guid": "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
+        "episodeTitle": "Fun Facts About Menstruation",
+        "artworkUrl": "https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2648502901.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 907,
+        "cueSeconds": 260,
+        "category": "The Human Body",
+        "statement": "Women who live together automatically synchronize their menstrual cycles through airborne pheromones.",
+        "isLie": true,
+        "revealNote": "LIE! Large modern studies have debunked the 'McClintock effect'—overlapping cycles come down to natural cycle variations and confirmation bias!"
+      },
+      {
+        "id": "tt-29-2",
+        "guid": "f9a47a00-f445-11f1-b641-2f5d7da3261e",
+        "episodeTitle": "Fun Facts About Human Rights Day",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/f9a47a00-f445-11f1-b641-2f5d7da3261e/image/b491dec8f5df0ce118c90c09b568a225.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9742433633.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 864,
+        "cueSeconds": 220,
+        "category": "History",
+        "statement": "The 1948 Universal Declaration of Human Rights holds the Guinness World Record as the most translated document on Earth (578 languages).",
+        "isLie": false,
+        "revealNote": "TRUTH! And Article 24 even recognizes rest, leisure, and paid vacation as basic human rights!"
+      },
+      {
+        "id": "tt-29-3",
+        "guid": "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
+        "episodeTitle": "Fun Facts About the Wampanoag People",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/d9471340-e7a1-11f1-83b4-7789c2b9fc75/image/3091263cf349a2edcac63df716a00122.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8439879079.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 876,
+        "cueSeconds": 265,
+        "category": "History",
+        "statement": "The very first Bible ever printed in North America (1663) was published in the Wôpanâak language—over a century before an English Bible.",
+        "isLie": false,
+        "revealNote": "TRUTH! Printed in Cambridge, Massachusetts, that 1663 Bible even helped the Wampanoag Nation revive fluent native speakers starting in 1993!"
+      }
+    ]
+  },
+  {
+    "id": "set-30",
+    "title": "Cool Science, Rapa Nui & Stuffing",
+    "cards": [
+      {
+        "id": "tt-30-1",
+        "guid": "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+        "episodeTitle": "Fun Facts About Jimothy",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ae0eab16-e9b8-11f1-96ef-471dd5d6f840/image/4b4491d08be83e6c34f3b9e30df50fad.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6404358547.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 865,
+        "cueSeconds": 260,
+        "category": "Animals",
+        "statement": "Raccoons dunk their food in water because they are obsessive about washing away dirt and germs before eating.",
+        "isLie": true,
+        "revealNote": "LIE! Known as 'dousing,' wetting their ultra-sensitive paws softens the skin and amplifies their sense of touch so they can inspect snacks!"
+      },
+      {
+        "id": "tt-30-2",
+        "guid": "5ea1182a-ec60-11f1-bdea-4faf27402df4",
+        "episodeTitle": "Fun Facts About Rapa Nui/Easter Island",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ea1182a-ec60-11f1-bdea-4faf27402df4/image/669e8be9ea5064c5ec0abdab3bc70f81.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4415279839.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 1011,
+        "cueSeconds": 310,
+        "category": "Geography",
+        "statement": "Astronauts passing overhead on the International Space Station are sometimes closer to Easter Island than any other humans on Earth.",
+        "isLie": false,
+        "revealNote": "TRUTH! Rapa Nui sits over 1,200 miles from its nearest inhabited neighbor—making ISS astronauts ~250 miles up closer!"
+      },
+      {
+        "id": "tt-30-3",
+        "guid": "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
+        "episodeTitle": "Fun Facts About Stuffing",
+        "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ec67bea-e870-11f1-817c-a3fd9dfb8ac6/image/0ea1b705898d65f50a5c3f4d272702ad.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+        "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8148371549.mp3",
+        "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+        "durationSec": 891,
+        "cueSeconds": 190,
+        "category": "Food",
+        "statement": "An 1807 French cookbook featured a wild stuffing recipe that packed 17 different birds inside one another.",
+        "isLie": false,
+        "revealNote": "TRUTH! That extravagant banquet dish directly foreshadowed the modern Thanksgiving turducken!"
+      }
+    ]
   }
 ]

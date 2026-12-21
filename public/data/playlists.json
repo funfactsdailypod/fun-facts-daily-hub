@@ -7,6 +7,11 @@
       "color": "#FF6B4A",
       "tagline": "Delicious origins, weird culinary lore & tasty science.",
       "episodeGuids": [
+        "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+        "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+        "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+        "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
+        "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
         "60e6d496-dcb4-11f1-a6ef-a339681d88a8",
         "c2b60e18-cdb3-11f1-9688-e3715929d78c",
         "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
@@ -16,14 +21,9 @@
         "a5450514-a027-11f1-8660-7b01244e7579",
         "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
         "86a5b27e-95ec-11f1-9972-f736d6b68af7",
-        "d25998f0-9206-11f1-b216-cb5cb86a8948",
-        "a935fbe6-8642-11f1-b413-7b205d7bb972",
-        "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
-        "e7752f38-7424-11f1-87da-03485dda1738",
-        "5e51172e-6ea9-11f1-b0fb-d7b20aab3a70",
-        "fda9e578-6600-11f1-895f-9b92ce7d720f"
+        "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5"
       ],
-      "totalMatching": 49,
+      "totalMatching": 55,
       "type": "category"
     },
     {
@@ -33,6 +33,10 @@
       "color": "#FF9F1C",
       "tagline": "Wild adaptations, ocean oddities & lovable creatures.",
       "episodeGuids": [
+        "4f89d0a8-f9c0-11f1-adc9-97160734297f",
+        "441c77e2-f381-11f1-a267-93679e603a32",
+        "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+        "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
         "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
         "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
         "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
@@ -43,13 +47,9 @@
         "ae964b0e-bb71-11f1-b784-ff658f6d9dc3",
         "aef02754-b613-11f1-b473-23d80fe7004c",
         "12c92fd2-b06f-11f1-b0c4-1332140ea84c",
-        "4692e158-a5a9-11f1-a312-dfb0baeb8978",
-        "bd4b620c-a1b2-11f1-a300-47f8b2f17eb7",
-        "5e8e96a8-9b72-11f1-8917-3308a64a462c",
-        "8d21d0e6-912e-11f1-b9eb-8f8041468be4",
-        "7de42778-8c79-11f1-888d-eb2f93f461d2"
+        "4692e158-a5a9-11f1-a312-dfb0baeb8978"
       ],
-      "totalMatching": 64,
+      "totalMatching": 68,
       "type": "category"
     },
     {
@@ -59,23 +59,23 @@
       "color": "#E76F51",
       "tagline": "Forgotten stories, ancient empires & surprising turning points.",
       "episodeGuids": [
+        "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
+        "6bb7244e-f509-11f1-a64c-77e677779478",
+        "f9a47a00-f445-11f1-b641-2f5d7da3261e",
+        "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+        "940b54be-edfd-11f1-a148-53027a699e14",
+        "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+        "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
+        "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
         "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
         "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
         "798bc976-d989-11f1-8ebc-13f919e63447",
         "39088456-d732-11f1-bf42-33e81abb265a",
         "6c8b7fb6-d33d-11f1-8a05-a340c407d946",
         "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
-        "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539",
-        "f562178a-c750-11f1-92f6-e3bc88082cf2",
-        "6d110aac-c37d-11f1-ad5a-4beb3cee15ea",
-        "23eeed72-c05c-11f1-9360-ab422cbc36b4",
-        "b67dc146-bce1-11f1-8474-3369f27944d2",
-        "d7d4c9d0-badd-11f1-96e4-eb8dc3194ddc",
-        "dc62d816-b77c-11f1-839b-c7d330d17b7c",
-        "c4149632-b556-11f1-aa05-d78b7047b3c3",
-        "d1de1de8-aa51-11f1-b482-f7ec74515305"
+        "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539"
       ],
-      "totalMatching": 115,
+      "totalMatching": 124,
       "type": "category"
     },
     {
@@ -85,6 +85,10 @@
       "color": "#00A896",
       "tagline": "How the universe, nature & inventions actually work.",
       "episodeGuids": [
+        "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
+        "5ce8f816-f829-11f1-923e-4b955165ae2e",
+        "441c77e2-f381-11f1-a267-93679e603a32",
+        "940b54be-edfd-11f1-a148-53027a699e14",
         "2dbdf010-e3b0-11f1-9667-57e19642bd55",
         "89a8b538-e156-11f1-b956-7b98132a01bb",
         "2663de16-df09-11f1-8635-9ff15a42c34c",
@@ -95,13 +99,9 @@
         "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
         "10a4d264-c1d2-11f1-a045-3b95281b58f8",
         "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
-        "d61ca298-bc5e-11f1-a41e-c3149b2bd967",
-        "c4149632-b556-11f1-aa05-d78b7047b3c3",
-        "3cbed34c-b235-11f1-96bf-6b718be75e9c",
-        "28bf72fa-b11f-11f1-b4e8-07b455f91703",
-        "d61e2728-ad7f-11f1-ab4a-63da8ff283f5"
+        "d61ca298-bc5e-11f1-a41e-c3149b2bd967"
       ],
-      "totalMatching": 85,
+      "totalMatching": 93,
       "type": "category"
     },
     {
@@ -137,6 +137,7 @@
       "color": "#C77DFF",
       "tagline": "Masterpieces, heists, architecture & creative rebels.",
       "episodeGuids": [
+        "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
         "19d9d5ae-e23a-11f1-bcbd-9701b6f4f8c0",
         "9de71afa-aafe-11f1-a644-fb802f1207b5",
         "5c195f58-a260-11f1-b99b-1f93bd69ed9a",
@@ -150,10 +151,9 @@
         "40d5af30-30ff-11f1-bc00-872cbdf494b0",
         "6bc854c8-1b50-11f1-bba8-df9485b901c9",
         "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
-        "90941bfa-15c6-11f1-a1c7-0bbd21acef0c",
-        "5dce0f78-fb22-11f0-a932-7bae3b86d1ee"
+        "90941bfa-15c6-11f1-a1c7-0bbd21acef0c"
       ],
-      "totalMatching": 30,
+      "totalMatching": 31,
       "type": "category"
     },
     {
@@ -186,6 +186,7 @@
       "color": "#2EC4B6",
       "tagline": "Pink lakes, underground rivers & extraordinary places.",
       "episodeGuids": [
+        "5ea1182a-ec60-11f1-bdea-4faf27402df4",
         "89a8b538-e156-11f1-b956-7b98132a01bb",
         "9de3b214-d657-11f1-bd9f-f7b9da4252e0",
         "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
@@ -199,10 +200,9 @@
         "2934ec64-7e62-11f1-8f83-1f058129a137",
         "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
         "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
-        "040b927e-6861-11f1-a913-e7d53aa26b43",
-        "7d4d307e-6506-11f1-a319-cfc84a33d94f"
+        "040b927e-6861-11f1-a913-e7d53aa26b43"
       ],
-      "totalMatching": 45,
+      "totalMatching": 47,
       "type": "category"
     },
     {
@@ -212,6 +212,8 @@
       "color": "#F4A261",
       "tagline": "Hidden histories of things sitting right in your house.",
       "episodeGuids": [
+        "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+        "940b54be-edfd-11f1-a148-53027a699e14",
         "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
         "2663de16-df09-11f1-8635-9ff15a42c34c",
         "c83a09dc-de31-11f1-935a-8b7369e0b947",
@@ -224,11 +226,9 @@
         "6cbc9c60-386d-11f1-a0d4-8710f30b6649",
         "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
         "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
-        "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
-        "e82c62c0-112d-11f1-8e16-832911096056",
-        "0ac934d4-f031-11f0-abd7-57cc11e42148"
+        "b89d3dc6-1831-11f1-90b7-7b218b1b880b"
       ],
-      "totalMatching": 28,
+      "totalMatching": 30,
       "type": "category"
     },
     {
@@ -238,6 +238,8 @@
       "color": "#3A86FF",
       "tagline": "Unsung pioneers, eccentric visionaries & icons.",
       "episodeGuids": [
+        "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
+        "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
         "f0489d16-dd74-11f1-a3d7-17365336b88f",
         "798bc976-d989-11f1-8ebc-13f919e63447",
         "265eef82-d0d1-11f1-9a71-8bb079202db3",
@@ -250,11 +252,9 @@
         "c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8",
         "47e8e23e-6b8c-11f1-aa54-3f59d5f226b5",
         "c20514c8-63aa-11f1-af68-d78cfee0c6e1",
-        "c8fb967e-5e02-11f1-9795-eb2748808876",
-        "405f4734-49b7-11f1-8d18-5fc222e266b4",
-        "34d87954-3d2c-11f1-ad73-176735c7d93b"
+        "c8fb967e-5e02-11f1-9795-eb2748808876"
       ],
-      "totalMatching": 38,
+      "totalMatching": 40,
       "type": "category"
     },
     {
@@ -264,6 +264,7 @@
       "color": "#EF476F",
       "tagline": "Nerves, senses, sleep & the marvels inside you.",
       "episodeGuids": [
+        "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
         "2dbdf010-e3b0-11f1-9667-57e19642bd55",
         "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
         "e8db10fc-ce7b-11f1-8130-03edb0c28355",
@@ -277,10 +278,9 @@
         "7f86f32a-27e4-11f1-978f-832b48c7200e",
         "405da45e-fc93-11f0-b892-97c5e15902ac",
         "089d280e-f70d-11f0-a612-2ff2120958fd",
-        "4a3b82c4-f65e-11f0-bca2-e3ef516c63d2",
-        "7df1e8a2-ec35-11f0-b0b5-bb94266a7b63"
+        "4a3b82c4-f65e-11f0-bca2-e3ef516c63d2"
       ],
-      "totalMatching": 21,
+      "totalMatching": 22,
       "type": "category"
     }
   ],
@@ -333,6 +333,10 @@
       "type": "vibe",
       "tagline": "Fresh insights into K–12 science, history, math & literature topics.",
       "episodeGuids": [
+        "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+        "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+        "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
+        "f9a47a00-f445-11f1-b641-2f5d7da3261e",
         "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
         "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
         "01f3bf72-9974-11f1-8f8f-9f1b67f82fa7",
@@ -343,8 +347,7 @@
         "79630a70-6696-11f0-ba7c-9bee2abc2749",
         "af2c629a-3f64-11f0-a0f8-3728811452ac",
         "d72f1d74-4a4e-11f0-bd0c-8ba418d2b157",
-        "c9f4acc8-1c5e-11f0-ae24-635fb96995bc",
-        "91053862-aa2d-11f0-80c2-bba1bc36e8a9"
+        "c9f4acc8-1c5e-11f0-ae24-635fb96995bc"
       ]
     },
     {
@@ -353,8 +356,11 @@
       "icon": "🥨",
       "color": "#FF4D6D",
       "type": "vibe",
-      "tagline": "Strange origins of ketchup, cotton candy, root beer, toast & more.",
+      "tagline": "Strange origins of gum, JELL-O, stuffing, ketchup, cotton candy & more.",
       "episodeGuids": [
+        "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+        "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+        "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
         "83ede016-4006-11f0-bcc7-331a7bb37788",
         "d25998f0-9206-11f1-b216-cb5cb86a8948",
         "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
@@ -363,8 +369,7 @@
         "c180efa6-1385-11f1-841c-db391ca08a64",
         "303e66be-c046-11f0-b3ea-a7eb9637efd9",
         "c4056798-4a4f-11f0-b461-ff6e59c30f75",
-        "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
-        "c2b60e18-cdb3-11f1-9688-e3715929d78c"
+        "fdad519c-80c0-11f1-b83d-2b81ce9f80ac"
       ]
     },
     {
@@ -373,8 +378,11 @@
       "icon": "🌋",
       "color": "#2EC4B6",
       "type": "vibe",
-      "tagline": "Glowing oceans, pink lakes, immortal tardigrades & moving desert rocks.",
+      "tagline": "Arctic foxes, narwhals, glowing oceans, pink lakes & moving desert rocks.",
       "episodeGuids": [
+        "4f89d0a8-f9c0-11f1-adc9-97160734297f",
+        "441c77e2-f381-11f1-a267-93679e603a32",
+        "5ce8f816-f829-11f1-923e-4b955165ae2e",
         "c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3",
         "c574345a-cb5a-11f1-b6ea-73aba040875c",
         "c4d8f5d0-bf76-11f0-b9ee-2b805a832f88",
@@ -383,7 +391,6 @@
         "30814f86-4668-11f0-8198-8b9ec6d3dceb",
         "c11ab108-e06f-11f0-8241-072a9a8e55c7",
         "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
-        "9de3b214-d657-11f1-bd9f-f7b9da4252e0",
         "49d9ca6e-345a-11f0-9c07-ef51f4b84373"
       ]
     },

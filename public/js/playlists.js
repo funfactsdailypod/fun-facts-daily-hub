@@ -62,7 +62,7 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
       return;
     }
     const matches = episodes.filter((ep) => {
-      const hay = `${ep.title} ${ep.topic} ${ep.categories.join(' ')} ${ep.keywords.join(' ')} ${ep.factoid}`.toLowerCase();
+      const hay = `${ep.title || ''} ${ep.topic || ''} ${(ep.categories || []).join(' ')} ${(ep.keywords || []).join(' ')} ${ep.factoid || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
@@ -262,7 +262,7 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
           questState.answeredCurrent
             ? `
           <div class="reveal-panel">
-            <strong>${questState.chosenIndex === t.correctIndex ? '🎉 Correct! +10 pts' : '💡 Good guess! Here’s the fun fact:'}</strong>
+            <strong>${questState.chosenIndex === t.correctIndex ? '🎉 Correct! +100 pts' : '💡 Good guess! Here’s the fun fact:'}</strong>
             <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">${escapeHtml(t.explanation)}</p>
             <div>
               <button type="button" class="btn btn--ink" id="btn-quest-next">
@@ -466,8 +466,19 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     if (!resEl) return;
     const q = builderQuery.trim().toLowerCase();
     const list = q
-      ? episodes.filter((e) => `${e.title} ${e.topic} ${e.categories.join(' ')} ${e.keywords.join(' ')}`.toLowerCase().includes(q)).slice(0, 40)
+      ? episodes
+          .filter((e) =>
+            `${e.title || ''} ${e.topic || ''} ${(e.categories || []).join(' ')} ${(e.keywords || []).join(' ')} ${e.factoid || ''}`
+              .toLowerCase()
+              .includes(q)
+          )
+          .slice(0, 40)
       : episodes.slice(0, 25);
+
+    if (!list.length) {
+      resEl.innerHTML = `<p style="color:var(--ink-muted);text-align:center;padding:14px;margin:0;">No episodes matched "${escapeHtml(builderQuery)}" — try a different keyword!</p>`;
+      return;
+    }
 
     resEl.innerHTML = list
       .map((ep) => {

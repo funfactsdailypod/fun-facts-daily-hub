@@ -12,15 +12,15 @@ export const SHOW_CONFIG = {
   defaultArtwork:
     'https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress',
   points: {
-    triviaCorrect: 10,
-    twoTruthsCorrect: 15,
-    twoTruthsAttempt: 5,
-    playlistQuestionCorrect: 10,
-    playlistQuestBonus: 20,
-    episodeListenBonus: 10,
-    friendsCorrectBase: 10,
-    friendsFirstBonus: 5,
-    friendsSecondBonus: 2
+    triviaCorrect: 100,
+    twoTruthsCorrect: 100,
+    twoTruthsAttempt: 25,
+    playlistQuestionCorrect: 100,
+    playlistQuestBonus: 200,
+    episodeListenBonus: 100,
+    friendsCorrectBase: 100,
+    friendsFirstBonus: 50,
+    friendsSecondBonus: 20
   }
 };
 
@@ -246,18 +246,18 @@ export const ACHIEVEMENT_BADGES = [
     title: 'Curiosity Spark',
     icon: '✨',
     color: '#FFD23F',
-    description: 'Earn 250 universal points across the site.',
-    check: (s) => (s.totalPoints || 0) >= 250,
-    progress: (s) => [Math.min(s.totalPoints || 0, 250), 250]
+    description: 'Earn 1,000 universal points across the site.',
+    check: (s) => (s.totalPoints || 0) >= 1000,
+    progress: (s) => [Math.min(s.totalPoints || 0, 1000), 1000]
   },
   {
     id: 'pts_1000',
     title: 'Fun Facts Legend',
     icon: '🏆',
     color: '#C77DFF',
-    description: 'Earn 1,000 universal points across trivia, games & listening.',
-    check: (s) => (s.totalPoints || 0) >= 1000,
-    progress: (s) => [Math.min(s.totalPoints || 0, 1000), 1000]
+    description: 'Earn 5,000 universal points across trivia, games & listening.',
+    check: (s) => (s.totalPoints || 0) >= 5000,
+    progress: (s) => [Math.min(s.totalPoints || 0, 5000), 5000]
   },
   {
     id: 'party_starter',

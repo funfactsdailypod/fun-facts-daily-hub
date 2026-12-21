@@ -23,9 +23,9 @@ function getSupabaseEndpoint() {
 
 export function recomputeRoomScores(room) {
   if (!room || !room.players || typeof room.players !== 'object') return room;
-  const basePts = SHOW_CONFIG.points.friendsCorrectBase || 10;
-  const firstBonus = SHOW_CONFIG.points.friendsFirstBonus || 5;
-  const secondBonus = SHOW_CONFIG.points.friendsSecondBonus || 2;
+  const basePts = SHOW_CONFIG.points.friendsCorrectBase || 100;
+  const firstBonus = SHOW_CONFIG.points.friendsFirstBonus || 50;
+  const secondBonus = SHOW_CONFIG.points.friendsSecondBonus || 20;
   const qCount = Array.isArray(room.questionGuids) ? room.questionGuids.length : 0;
 
   for (const p of Object.values(room.players)) {

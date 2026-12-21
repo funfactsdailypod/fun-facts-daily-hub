@@ -152,7 +152,7 @@ window.addEventListener('ffd:badges-unlocked', (e) => {
 
 window.addEventListener('ffd:listen-credited', (e) => {
   const ep = e.detail;
-  if (ep) showToast(`🎧 +10 pts Listening Bonus! Progress toward ${ep.primaryCategory} badge!`);
+  if (ep) showToast(`🎧 +100 pts Listening Bonus! Progress toward ${ep.primaryCategory} badge!`);
 });
 
 window.addEventListener('ffd:sleep-timer-changed', (e) => {
@@ -332,7 +332,7 @@ function openScorecardModal() {
         listenedCount: cur.listenedGuids.length,
         liesSpotted: cur.twoTruthsCorrect
       },
-      body: `Trivia: ${cur.pointsBySource.trivia} pts • 2 Truths: ${cur.pointsBySource.twoTruths} pts • Playlist Quests: ${cur.pointsBySource.playlistQuests} pts`,
+      body: `Trivia: ${cur.pointsBySource.trivia || 0} pts • 5 Clues: ${cur.pointsBySource.fiveClues || 0} pts • 2 Truths: ${cur.pointsBySource.twoTruths || 0} pts • Quests: ${cur.pointsBySource.playlistQuests || 0} pts`,
       footer: 'Play & listen at Fun Facts Daily Official Hub',
       shareText: `🏅 My Fun Facts Daily Scorecard (${cur.profile.name})\n⭐ ${cur.totalPoints} Universal Points\n🏅 ${earned}/${ALL_BADGES.length} Badges Unlocked\n🎧 ${cur.listenedGuids.length} Episodes Heard`
     });
@@ -710,6 +710,10 @@ async function refreshLiveLatestEpisode() {
     if (existing) {
       liveLatestEpisode = { ...existing, _isLiveFeed: true };
     } else {
+      const cleanDesc = live.description || 'Listen to the newest episode of Fun Facts Daily with Kyle Wood!';
+      const liveKeywords = `${live.title || ''} ${cleanDesc}`
+        .toLowerCase()
+        .match(/[a-z]{3,}/g) || [];
       const freshEp = {
         index: -1,
         guid: live.guid,
@@ -722,8 +726,10 @@ async function refreshLiveLatestEpisode() {
         appleUrl: live.appleUrl || SHOW_CONFIG.appleShowUrl,
         primaryCategory: 'Latest',
         categories: ['Latest'],
-        factoid: live.description || 'Listen to the newest episode of Fun Facts Daily with Kyle Wood!',
-        shortFact: live.description || 'Listen to the newest episode of Fun Facts Daily with Kyle Wood!',
+        keywords: Array.from(new Set(liveKeywords)).slice(0, 20),
+        relatedGuids: [],
+        factoid: cleanDesc,
+        shortFact: cleanDesc,
         _isLiveFeed: true
       };
       liveLatestEpisode = freshEp;
@@ -739,6 +745,15 @@ async function refreshLiveLatestEpisode() {
     // Graceful fallback to static catalog when offline
   }
 }
+
+// Global fallback if any external podcast cover art fails to load
+window.addEventListener('error', (e) => {
+  const target = e.target;
+  if (target && target.tagName === 'IMG' && !target.dataset.fallbackApplied) {
+    target.dataset.fallbackApplied = '1';
+    target.src = './icons/logo-512.png';
+  }
+}, true);
 
 // ============================================================================
 // Boot Application

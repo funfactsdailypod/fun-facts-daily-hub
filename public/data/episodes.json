@@ -1,6 +1,1395 @@
 [
   {
     "index": 0,
+    "guid": "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+    "title": "Fun Facts About Gum",
+    "topic": "Gum",
+    "pubDate": "Fri, 18 Dec 2026 08:10:00 -0000",
+    "durationSec": 917,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11/image/ff08c0817590cd1db4d2b9b0e4958301.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3161101551.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Food",
+    "categories": [
+      "Food",
+      "Everyday Objects"
+    ],
+    "legacyCategory": "Foods",
+    "cueSeconds": 240,
+    "factoid": "When Fleer accountant Walter Diemer perfected Dubble Bubble in 1928, pink became the iconic color of bubble gum simply because it was the only food coloring on hand in large enough quantity at the factory! Chewing gum also made retail history in 1974 when a 10-pack of Wrigley's Juicy Fruit became the first item ever scanned with a UPC barcode.",
+    "shortFact": "Swallowed gum passes through in a few days—and bubble gum is pink only because it was the sole dye left at the factory!",
+    "location": null,
+    "keywords": [
+      "gum",
+      "bubble",
+      "food",
+      "walter",
+      "diemer",
+      "dubble",
+      "pink",
+      "became",
+      "first",
+      "foods",
+      "everyday",
+      "objects",
+      "fleer",
+      "accountant",
+      "perfected",
+      "iconic",
+      "color",
+      "simply"
+    ],
+    "trivia": {
+      "question": "Why did Dubble Bubble inventor Walter Diemer make the first bubble gum pink in 1928?",
+      "options": [
+        "Pink was the only food coloring available in large enough quantity at the factory",
+        "It was named after his favorite strawberry milkshake stand in Philadelphia",
+        "Market research showed kids preferred pink over blue and yellow",
+        "Natural chicle sap turns bright pink when boiled with sugar"
+      ],
+      "correctIndex": 0,
+      "explanation": "When Fleer accountant Walter Diemer perfected Dubble Bubble in 1928, pink became the iconic color of bubble gum simply because it was the only food coloring on hand in large enough quantity at the factory! Chewing gum also made retail history in 1974 when a 10-pack of Wrigley's Juicy Fruit became the first item ever scanned with a UPC barcode.",
+      "cueSeconds": 240
+    },
+    "vaultBonus": {
+      "cueSeconds": 390,
+      "question": "What product made retail history on June 26, 1974 as the very first item ever scanned with a UPC barcode?",
+      "options": [
+        "A 10-pack of Wrigley's Juicy Fruit gum",
+        "A box of Kellogg's Corn Flakes",
+        "A can of Campbell's Tomato Soup",
+        "A 6-pack of Coca-Cola bottles"
+      ],
+      "correctIndex": 0,
+      "explanation": "On June 26, 1974, at a supermarket in Troy, Ohio, a 10-pack of Wrigley's Juicy Fruit became the first item ever scanned with a UPC barcode!"
+    },
+    "relatedGuids": [
+      "bf971a76-4828-11f1-8728-a30ae855506d",
+      "22e96352-a807-11f1-9588-5fc8a06a32cd",
+      "86a5b27e-95ec-11f1-9972-f736d6b68af7",
+      "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5"
+    ]
+  },
+  {
+    "index": 1,
+    "guid": "4f89d0a8-f9c0-11f1-adc9-97160734297f",
+    "title": "Fun Facts About Arctic Foxes",
+    "topic": "Arctic Foxes",
+    "pubDate": "Thu, 17 Dec 2026 08:10:00 -0000",
+    "durationSec": 943,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f89d0a8-f9c0-11f1-adc9-97160734297f/image/5c7518e9f566aa7cd42c23e08191daaa.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2664446647.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Animals",
+    "categories": [
+      "Animals"
+    ],
+    "legacyCategory": "Animals",
+    "cueSeconds": 180,
+    "factoid": "Weighing just 7 to 11 pounds, Arctic foxes don't even begin to shiver until temperatures plunge below -40°F! Researchers in the 1950s even observed one sitting comfortably in -112°F air for a full hour without its core body temperature dropping.",
+    "shortFact": "Arctic foxes don't even shiver until -40°F, and their centuries-old dens create green tundra gardens visible from space!",
+    "location": {
+      "name": "Westfjords, Iceland",
+      "region": "Europe & Arctic",
+      "lat": 65.8,
+      "lng": -22.8
+    },
+    "keywords": [
+      "arctic",
+      "foxes",
+      "animals",
+      "even",
+      "shiver",
+      "temperature",
+      "weighing",
+      "just",
+      "pounds",
+      "don",
+      "begin",
+      "until",
+      "temperatures",
+      "plunge",
+      "below",
+      "researchers",
+      "observed",
+      "sitting"
+    ],
+    "trivia": {
+      "question": "At what temperature does an Arctic fox finally start to shiver?",
+      "options": [
+        "Right at 32°F (0°C)",
+        "Around 0°F (-18°C)",
+        "Below -40°F (-40°C)",
+        "Only below -100°F (-73°C)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Weighing just 7 to 11 pounds, Arctic foxes don't even begin to shiver until temperatures plunge below -40°F! Researchers in the 1950s even observed one sitting comfortably in -112°F air for a full hour without its core body temperature dropping.",
+      "cueSeconds": 180
+    },
+    "vaultBonus": {
+      "cueSeconds": 540,
+      "question": "How far did a tracked young female Arctic fox walk in just 76 days from Norway's Svalbard archipelago to Canada's Ellesmere Island?",
+      "options": [
+        "412 miles",
+        "980 miles",
+        "2,178 miles",
+        "4,500 miles"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a jaw-dropping endurance feat, a tracked young female Arctic fox walked 2,178 miles across sea ice and the Greenland ice sheet in just 76 days!"
+    },
+    "relatedGuids": [
+      "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
+      "d50cdbd0-8bb6-11f1-a5bb-d318d5006bee",
+      "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
+      "31173c0a-fbfb-11f0-b084-dbe663a7cb89"
+    ]
+  },
+  {
+    "index": 2,
+    "guid": "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
+    "title": "Fun Facts About Menstruation",
+    "topic": "Menstruation",
+    "pubDate": "Wed, 16 Dec 2026 08:10:00 -0000",
+    "durationSec": 907,
+    "artworkUrl": "https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2648502901.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "The Human Body",
+    "categories": [
+      "The Human Body",
+      "Science"
+    ],
+    "legacyCategory": "Science",
+    "cueSeconds": 260,
+    "factoid": "NASA engineers infamously asked Sally Ride if 100 tampons would be the right number for a six-day spaceflight—and missions proved periods work normally in microgravity because uterine contractions move fluid rather than gravity!",
+    "shortFact": "Fewer than 2% of mammal species menstruate—and the uterine lining heals itself ~450 times without leaving a single scar!",
+    "location": null,
+    "keywords": [
+      "menstruation",
+      "science",
+      "nasa",
+      "engineers",
+      "sally",
+      "ride",
+      "tampons",
+      "would",
+      "six",
+      "day",
+      "human",
+      "body",
+      "infamously",
+      "asked",
+      "right",
+      "number",
+      "spaceflight",
+      "missions"
+    ],
+    "trivia": {
+      "question": "Before Sally Ride's six-day 1983 Space Shuttle flight, how many tampons did NASA engineers famously ask if she would need?",
+      "options": [
+        "10",
+        "25",
+        "100",
+        "500"
+      ],
+      "correctIndex": 2,
+      "explanation": "NASA engineers infamously asked Sally Ride if 100 tampons would be the right number for a six-day spaceflight—and missions proved periods work normally in microgravity because uterine contractions move fluid rather than gravity!",
+      "cueSeconds": 260
+    },
+    "vaultBonus": {
+      "cueSeconds": 420,
+      "question": "Roughly what percentage of mammal species on Earth actually menstruate?",
+      "options": [
+        "Fewer than 2 percent",
+        "About 25 percent",
+        "Roughly half of all mammals",
+        "Nearly 90 percent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Menstruation is remarkably rare in nature—fewer than 2 percent of mammal species menstruate, including humans, primates, certain bats, the elephant shrew, and the Cairo spiny mouse."
+    },
+    "relatedGuids": [
+      "04eadf74-9c23-11f1-8986-277dee4dbbe4",
+      "089d280e-f70d-11f0-a612-2ff2120958fd",
+      "2dbdf010-e3b0-11f1-9667-57e19642bd55",
+      "bbb2aa96-cc27-11f1-b92e-a3b70506d84d"
+    ]
+  },
+  {
+    "index": 3,
+    "guid": "5ce8f816-f829-11f1-923e-4b955165ae2e",
+    "title": "Fun Facts About Ice",
+    "topic": "Ice",
+    "pubDate": "Tue, 15 Dec 2026 08:10:00 -0000",
+    "durationSec": 968,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ce8f816-f829-11f1-923e-4b955165ae2e/image/8912b9894045b5f5ec84a85384a901c6.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2740402532.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Science",
+    "categories": [
+      "Science"
+    ],
+    "legacyCategory": "Science",
+    "cueSeconds": 210,
+    "factoid": "Unlike almost every other substance, water expands by about 9% when freezing into a six-sided crystal lattice—making ice float on lakes to insulate winter aquatic life while exerting enough force to burst pipes!",
+    "shortFact": "Water expands ~9% when freezing—and 19th-century 'Ice King' Frederic Tudor shipped New England pond ice in sawdust all the way to India!",
+    "location": null,
+    "keywords": [
+      "ice",
+      "science",
+      "water",
+      "six",
+      "sided",
+      "crystal",
+      "lattice",
+      "unlike",
+      "almost",
+      "every",
+      "other",
+      "substance",
+      "expands",
+      "freezing",
+      "making",
+      "float",
+      "lakes",
+      "insulate"
+    ],
+    "trivia": {
+      "question": "By roughly how much does water expand when it freezes into an open six-sided ice crystal lattice?",
+      "options": [
+        "About 1%",
+        "About 9%",
+        "About 25%",
+        "About 40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unlike almost every other substance, water expands by about 9% when freezing into a six-sided crystal lattice—making ice float on lakes to insulate winter aquatic life while exerting enough force to burst pipes!",
+      "cueSeconds": 210
+    },
+    "vaultBonus": {
+      "cueSeconds": 470,
+      "question": "How did 19th-century Boston 'Ice King' Frederic Tudor keep New England pond ice frozen on ships sailing all the way to India?",
+      "options": [
+        "By packing the blocks in free sawmill sawdust",
+        "By wrapping each block in salted whale blubber",
+        "By lining ship hulls with volcanic pumice",
+        "By spraying liquid nitrogen from iron tanks"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frederic Tudor insulated massive blocks of frozen New England pond water in free sawmill sawdust and shipped them thousands of miles to tropical ports and as far as Calcutta, India!"
+    },
+    "relatedGuids": [
+      "2a105efa-ded7-11f0-89e1-ef73a157c2e1",
+      "10a4d264-c1d2-11f1-a045-3b95281b58f8",
+      "8df8bbf6-8865-11f0-904f-0f2e63928419",
+      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158"
+    ]
+  },
+  {
+    "index": 4,
+    "guid": "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
+    "title": "Fun Facts About Elf",
+    "topic": "Elf",
+    "pubDate": "Mon, 14 Dec 2026 08:10:00 -0000",
+    "durationSec": 956,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/35d6aa70-f761-11f1-bbfa-e3bf516dda63/image/66a5205655f877a45f381e1d1d2f8603.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7440814878.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "Pop Culture",
+    "cueSeconds": 280,
+    "factoid": "Macy's objected to portraying a fake Santa because of their historic ties to 'Miracle on 34th Street,' so director Jon Favreau revived classic Manhattan rival Gimbels instead!",
+    "shortFact": "Macy's turned down 'Elf' over the fake Santa—and Buddy's cotton balls were actually undyed cotton candy!",
+    "location": null,
+    "keywords": [
+      "elf",
+      "macy",
+      "pop",
+      "culture",
+      "history",
+      "objected",
+      "portraying",
+      "fake",
+      "santa",
+      "because",
+      "historic",
+      "ties",
+      "miracle",
+      "street",
+      "director",
+      "jon",
+      "favreau",
+      "revived"
+    ],
+    "trivia": {
+      "question": "Why did Macy's decline to let the holiday movie 'Elf' feature Buddy working at their department store?",
+      "options": [
+        "They objected to an imposter Santa because of their ties to 'Miracle on 34th Street'",
+        "They were remodeling their flagship New York store during filming",
+        "They wanted Will Ferrell to wear red instead of a green costume",
+        "They already had an exclusive movie deal with 'Home Alone'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Macy's objected to portraying a fake Santa because of their historic ties to 'Miracle on 34th Street,' so director Jon Favreau revived classic Manhattan rival Gimbels instead!",
+      "cueSeconds": 280
+    },
+    "vaultBonus": {
+      "cueSeconds": 560,
+      "question": "What did Will Ferrell actually eat in the doctor's office scene where Buddy munches on 'cotton balls'?",
+      "options": [
+        "Real sterile cotton dipped in vanilla",
+        "Undyed cotton candy",
+        "Shredded white marshmallows",
+        "Whipped egg whites"
+      ],
+      "correctIndex": 1,
+      "explanation": "The prop team swapped in undyed cotton candy for the cotton balls—though Ferrell really DID eat the maple-syrup spaghetti topped with candy!"
+    },
+    "relatedGuids": [
+      "d1de1de8-aa51-11f1-b482-f7ec74515305",
+      "c4b9032c-0ba9-11f1-9737-e33a70fc7e4c",
+      "9caaed34-ffc2-11f0-8470-7fd73bd641f5",
+      "f562178a-c750-11f1-92f6-e3bc88082cf2"
+    ]
+  },
+  {
+    "index": 5,
+    "guid": "6bb7244e-f509-11f1-a64c-77e677779478",
+    "title": "Fun Facts About the Word \"Cool\"",
+    "topic": "The Word \"Cool\"",
+    "pubDate": "Fri, 11 Dec 2026 08:10:00 -0000",
+    "durationSec": 1110,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bb7244e-f509-11f1-a64c-77e677779478/image/70d69f66559e2311e937648760a8a863.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9635630278.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 250,
+    "factoid": "Appearing in print in a 1933 Zora Neale Hurston story and linked to the West African Yoruba concept of 'itutu' (poise and grace), 'cool' exploded into global slang through jazz legends like Lester Young, Charlie Parker, and Miles Davis!",
+    "shortFact": "'Cool' shares roots with 'gelato,' surged through jazz culture, and has outlasted every rival slang word from 'groovy' to 'rad'!",
+    "location": null,
+    "keywords": [
+      "cool",
+      "word",
+      "history",
+      "slang",
+      "appearing",
+      "print",
+      "zora",
+      "neale",
+      "hurston",
+      "story",
+      "linked",
+      "west",
+      "african",
+      "yoruba",
+      "concept",
+      "itutu",
+      "poise",
+      "grace"
+    ],
+    "trivia": {
+      "question": "Which mid-century musical culture popularized the modern slang meaning of the word 'cool'?",
+      "options": [
+        "1950s surf rock in California",
+        "Mid-century jazz culture with icons like Lester Young and Miles Davis",
+        "1960s British Invasion bands in Liverpool",
+        "1920s Broadway musical theater"
+      ],
+      "correctIndex": 1,
+      "explanation": "Appearing in print in a 1933 Zora Neale Hurston story and linked to the West African Yoruba concept of 'itutu' (poise and grace), 'cool' exploded into global slang through jazz legends like Lester Young, Charlie Parker, and Miles Davis!",
+      "cueSeconds": 250
+    },
+    "vaultBonus": {
+      "cueSeconds": 510,
+      "question": "Why does peppermint make your mouth feel cold even though it doesn't lower your body temperature?",
+      "options": [
+        "Menthol evaporates saliva instantaneously",
+        "Menthol triggers TRPM8 nerve receptors that send a cold signal to your brain",
+        "Peppermint leaves absorb infrared heat from your tongue",
+        "Menthol temporarily slows blood flow to taste buds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Menthol chemically tricks the TRPM8 protein receptor on sensory nerves into firing a 'cold' signal to your brain without dropping your temperature by a single degree!"
+    },
+    "relatedGuids": [
+      "6c8b7fb6-d33d-11f1-8a05-a340c407d946",
+      "513874fa-5a2d-11f1-a419-875714c07ec5",
+      "8b3c51d2-f5a4-11f0-9a01-a32935b8e796",
+      "1d48464c-b5fb-11f0-8467-536a62447e77"
+    ]
+  },
+  {
+    "index": 6,
+    "guid": "f9a47a00-f445-11f1-b641-2f5d7da3261e",
+    "title": "Fun Facts About Human Rights Day",
+    "topic": "Human Rights Day",
+    "pubDate": "Thu, 10 Dec 2026 08:10:00 -0000",
+    "durationSec": 864,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/f9a47a00-f445-11f1-b641-2f5d7da3261e/image/b491dec8f5df0ce118c90c09b568a225.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9742433633.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 220,
+    "factoid": "Chaired by Eleanor Roosevelt and revised by Indian advocate Hansa Mehta to begin 'All human beings are born free and equal,' the 1948 declaration is the most translated document on Earth—available in 578 languages and dialects!",
+    "shortFact": "The 1948 Universal Declaration of Human Rights is the most translated document on Earth (578 languages) and even includes paid vacation in Article 24!",
+    "location": {
+      "name": "Paris, France (1948 UN)",
+      "region": "Europe & Arctic",
+      "lat": 48.862,
+      "lng": 2.288
+    },
+    "keywords": [
+      "human",
+      "rights",
+      "day",
+      "history",
+      "declaration",
+      "chaired",
+      "eleanor",
+      "roosevelt",
+      "revised",
+      "indian",
+      "advocate",
+      "hansa",
+      "mehta",
+      "begin",
+      "beings",
+      "born",
+      "free",
+      "equal"
+    ],
+    "trivia": {
+      "question": "What Guinness World Record is held by the 1948 Universal Declaration of Human Rights?",
+      "options": [
+        "The longest treaty ever ratified by the United Nations",
+        "The most translated document on Earth (578 languages and dialects)",
+        "The fastest international agreement ever drafted in a single day",
+        "The document signed by the most monarchs in history"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaired by Eleanor Roosevelt and revised by Indian advocate Hansa Mehta to begin 'All human beings are born free and equal,' the 1948 declaration is the most translated document on Earth—available in 578 languages and dialects!",
+      "cueSeconds": 220
+    },
+    "vaultBonus": {
+      "cueSeconds": 380,
+      "question": "Which surprisingly modern everyday benefit is explicitly recognized as a basic human right in Article 24 of the Universal Declaration of Human Rights?",
+      "options": [
+        "Free high-speed public libraries",
+        "Rest, leisure, and paid vacation",
+        "Access to a personal musical instrument",
+        "Subsidized public rail travel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 24 explicitly recognizes rest, leisure, reasonable limits on working hours, and periodic holidays with pay as basic human rights!"
+    },
+    "relatedGuids": [
+      "d151e30e-4a85-11f1-988c-e7d4b327db2a",
+      "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
+      "2586cf7c-0498-11f1-93c9-4791e6339ddd",
+      "b2db3826-d0be-11f0-bde5-bf66439e7cf8"
+    ]
+  },
+  {
+    "index": 7,
+    "guid": "441c77e2-f381-11f1-a267-93679e603a32",
+    "title": "Fun Facts About Narwhals",
+    "topic": "Narwhals",
+    "pubDate": "Wed, 09 Dec 2026 08:10:00 -0000",
+    "durationSec": 844,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/441c77e2-f381-11f1-a267-93679e603a32/image/c568cb9121db3bb0a7632df000490d1e.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9162801126.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Animals",
+    "categories": [
+      "Animals",
+      "Science"
+    ],
+    "legacyCategory": "Animals",
+    "cueSeconds": 195,
+    "factoid": "A narwhal's spiraling tusk is actually an oversized upper left canine tooth packed with millions of microscopic nerve endings that sense water temperature, pressure, and salinity—and medieval Norse traders sold them as unicorn horns for up to 10× their weight in gold!",
+    "shortFact": "A narwhal's 'horn' is actually a 10-foot left canine tooth packed with millions of sensory nerves—and medieval traders sold them as unicorn horns!",
+    "location": {
+      "name": "Baffin Bay, Arctic",
+      "region": "North America",
+      "lat": 72.5,
+      "lng": -67.0
+    },
+    "keywords": [
+      "narwhals",
+      "animals",
+      "narwhal",
+      "spiraling",
+      "actually",
+      "science",
+      "tusk",
+      "oversized",
+      "upper",
+      "left",
+      "canine",
+      "tooth",
+      "packed",
+      "millions",
+      "microscopic",
+      "nerve",
+      "endings",
+      "sense"
+    ],
+    "trivia": {
+      "question": "What actually IS a narwhal's famous spiraling 10-foot 'horn'?",
+      "options": [
+        "A hardened ridge of nasal cartilage",
+        "An oversized upper left canine tooth packed with nerve endings",
+        "A hollow bone used to amplify sonar clicks",
+        "A fused keratin spike similar to a rhino horn"
+      ],
+      "correctIndex": 1,
+      "explanation": "A narwhal's spiraling tusk is actually an oversized upper left canine tooth packed with millions of microscopic nerve endings that sense water temperature, pressure, and salinity—and medieval Norse traders sold them as unicorn horns for up to 10× their weight in gold!",
+      "cueSeconds": 195
+    },
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What do scientists call the rare hybrid offspring of a narwhal and a beluga whale?",
+      "options": [
+        "A beluwhal",
+        "A narluga",
+        "A unicuga",
+        "An arctica"
+      ],
+      "correctIndex": 1,
+      "explanation": "Narwhals and their closest relatives, beluga whales, have occasionally interbred in Arctic waters, producing a rare hybrid called a narluga!"
+    },
+    "relatedGuids": [
+      "9e797492-4f3f-11f1-b247-cbb1f48372f3",
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+      "983d2770-7ffc-11f1-9b3d-77f286a3381c"
+    ]
+  },
+  {
+    "index": 8,
+    "guid": "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
+    "title": "Fun Facts About Andy Warhol",
+    "topic": "Andy Warhol",
+    "pubDate": "Tue, 08 Dec 2026 08:10:00 -0000",
+    "durationSec": 997,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ad7aa730-f2a6-11f1-a0bb-239e5a04174f/image/3f5976970abd8ba3d0f6b4e9ee3e8580.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3202748564.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "People",
+    "categories": [
+      "People",
+      "Art"
+    ],
+    "legacyCategory": "Art",
+    "cueSeconds": 230,
+    "factoid": "After moving to New York City, a 1949 print typo in Glamour magazine accidentally credited him as 'Andy Warhol'—and he loved the sleek new spelling so much he kept it forever!",
+    "shortFact": "Andy Warhol got his name from a 1949 magazine typo—and one of his 610 cardboard Time Capsules held an ancient Egyptian mummified foot!",
+    "location": null,
+    "keywords": [
+      "andy",
+      "warhol",
+      "art",
+      "new",
+      "people",
+      "after",
+      "moving",
+      "york",
+      "city",
+      "print",
+      "typo",
+      "glamour",
+      "magazine",
+      "accidentally",
+      "credited",
+      "him",
+      "loved",
+      "sleek"
+    ],
+    "trivia": {
+      "question": "How did Pittsburgh-born Andrew Warhola end up dropping the final 'a' from his last name to become Andy Warhol?",
+      "options": [
+        "A 1949 print typo in Glamour magazine accidentally dropped the last letter",
+        "A New York art dealer insisted a shorter name would fit better on posters",
+        "An immigration clerk misspelled it on his university diploma",
+        "He shortened it after winning a Campbell's Soup design contest"
+      ],
+      "correctIndex": 0,
+      "explanation": "After moving to New York City, a 1949 print typo in Glamour magazine accidentally credited him as 'Andy Warhol'—and he loved the sleek new spelling so much he kept it forever!",
+      "cueSeconds": 230
+    },
+    "vaultBonus": {
+      "cueSeconds": 540,
+      "question": "What jaw-dropping object did archivists discover inside one of Andy Warhol's 610 sealed cardboard 'Time Capsules'?",
+      "options": [
+        "An uncashed $1 million check from Elvis Presley",
+        "A wrapped, mummified human foot from ancient Egypt",
+        "The original stolen frame of the Mona Lisa",
+        "A gold bar hidden inside a Campbell's Soup can"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alongside daily mail, receipts, and souvenirs in his 610 cardboard Time Capsules, archivists found a wrapped, mummified ancient Egyptian foot he likely picked up at a New York flea market!"
+    },
+    "relatedGuids": [
+      "d8b1bc54-a89c-11f0-8a4d-6fe249ae1549",
+      "79630a70-6696-11f0-ba7c-9bee2abc2749",
+      "b5871838-5229-11f0-8d83-cb9b23fb98f1",
+      "d0da341c-294d-11f0-a869-b721e85326b2"
+    ]
+  },
+  {
+    "index": 9,
+    "guid": "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+    "title": "Fun Facts About Vikings",
+    "topic": "Vikings",
+    "pubDate": "Mon, 07 Dec 2026 08:10:00 -0000",
+    "durationSec": 1011,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/7f7fc998-f1eb-11f1-b814-5345eec3d5ff/image/778c931ee1a3bbfb9c088f6aaeea8ee1.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4674632830.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 175,
+    "factoid": "Real Vikings wore practical rounded iron caps like Norway's Gjermundbu helmet—the horned-helmet myth wasn't invented until 1876 by costume designer Carl Emil Doepler for Richard Wagner's Ring opera cycle!",
+    "shortFact": "Vikings never wore horned helmets (thank an 1876 opera costume designer!)—and Bluetooth is literally named after a 10th-century Viking king!",
+    "location": {
+      "name": "L'Anse aux Meadows, Canada",
+      "region": "North America",
+      "lat": 51.596,
+      "lng": -55.533
+    },
+    "keywords": [
+      "vikings",
+      "history",
+      "helmet",
+      "horned",
+      "real",
+      "wore",
+      "practical",
+      "rounded",
+      "iron",
+      "caps",
+      "like",
+      "norway",
+      "gjermundbu",
+      "myth",
+      "wasn",
+      "invented",
+      "until",
+      "costume"
+    ],
+    "trivia": {
+      "question": "Who actually popularized the famous (but historically inaccurate) image of Vikings wearing horned helmets?",
+      "options": [
+        "10th-century Norwegian blacksmiths in Oslo",
+        "Costume designer Carl Emil Doepler for Richard Wagner's 1876 opera cycle",
+        "Hollywood silent-film directors in the 1920s",
+        "Medieval English monks sketching coastal raids"
+      ],
+      "correctIndex": 1,
+      "explanation": "Real Vikings wore practical rounded iron caps like Norway's Gjermundbu helmet—the horned-helmet myth wasn't invented until 1876 by costume designer Carl Emil Doepler for Richard Wagner's Ring opera cycle!",
+      "cueSeconds": 175
+    },
+    "vaultBonus": {
+      "cueSeconds": 430,
+      "question": "Which everyday wireless technology is named after a 10th-century Danish Viking king who united competing tribes?",
+      "options": [
+        "Wi-Fi",
+        "Bluetooth",
+        "GPS",
+        "NFC"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bluetooth is named after 10th-century Danish king Harald Bluetooth, and its iconic blue symbol merges his initials from the Younger Futhark runic alphabet!"
+    },
+    "relatedGuids": [
+      "07f966cc-e783-11f0-8733-97351ba2e06b",
+      "ad437f9a-d569-11f0-9085-83870c220c09",
+      "f2feec38-4282-11f0-b1b9-7bc6395bfe25",
+      "0ba69122-377b-11f0-9675-ef2db9740acf"
+    ]
+  },
+  {
+    "index": 10,
+    "guid": "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+    "title": "Fun Facts About Fiona the Hippo",
+    "topic": "Fiona the Hippo",
+    "pubDate": "Fri, 04 Dec 2026 08:10:00 -0000",
+    "durationSec": 946,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/755b8ad6-ef86-11f1-b4cb-b712e4557c18/image/4a0c36054ff8c949bce724b3a911f2bb.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8000515665.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Animals",
+    "categories": [
+      "Animals"
+    ],
+    "legacyCategory": "Animals",
+    "cueSeconds": 210,
+    "factoid": "Because of their ultra-dense bones and heavy muscles, hippos cannot actually swim or float—instead, they sink straight to the bottom and push off the river floor in slow, bouncy underwater leaps!",
+    "shortFact": "Fiona survived being born at just 29 pounds—and despite living in water 16 hours a day, hippos can't actually swim or float!",
+    "location": {
+      "name": "Cincinnati, Ohio",
+      "region": "North America",
+      "lat": 39.144,
+      "lng": -84.508
+    },
+    "keywords": [
+      "fiona",
+      "hippos",
+      "hippo",
+      "animals",
+      "actually",
+      "because",
+      "ultra",
+      "dense",
+      "bones",
+      "heavy",
+      "muscles",
+      "cannot",
+      "swim",
+      "float",
+      "instead",
+      "sink",
+      "straight",
+      "bottom"
+    ],
+    "trivia": {
+      "question": "Even though hippos like Fiona spend up to 16 hours a day in the water, what surprising thing can hippos NOT actually do?",
+      "options": [
+        "Hold their breath for more than 30 seconds",
+        "Swim or float",
+        "Close their nostrils underwater",
+        "Open their eyes beneath the surface"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because of their ultra-dense bones and heavy muscles, hippos cannot actually swim or float—instead, they sink straight to the bottom and push off the river floor in slow, bouncy underwater leaps!",
+      "cueSeconds": 210
+    },
+    "vaultBonus": {
+      "cueSeconds": 410,
+      "question": "How much did Cincinnati Zoo celebrity Fiona the hippo weigh when she was born six weeks prematurely in 2017?",
+      "options": [
+        "Just 29 pounds",
+        "62 pounds",
+        "95 pounds",
+        "140 pounds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Born six weeks early at just 29 pounds (compared to 55–120 pounds for a full-term calf), Fiona became the smallest Nile hippopotamus ever to survive, aided by pediatric nurses from Cincinnati Children's Hospital!"
+    },
+    "relatedGuids": [
+      "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+      "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
+      "dae6d6da-8af5-11f1-93a0-fb7eb6766a41",
+      "6c4891a4-7683-11f1-b812-936d17271caf"
+    ]
+  },
+  {
+    "index": 11,
+    "guid": "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+    "title": "Fun Facts About JELL-O",
+    "topic": "JELL-O",
+    "pubDate": "Thu, 03 Dec 2026 08:10:00 -0000",
+    "durationSec": 802,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/bdb07d72-eeba-11f1-b1ac-6f972c43d5bf/image/b66ff8bd86ddd28dc679540b91576c70.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3016096766.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Food",
+    "categories": [
+      "Food"
+    ],
+    "legacyCategory": "Foods",
+    "cueSeconds": 240,
+    "factoid": "Raw pineapple, kiwi, and papaya contain protein-digesting enzymes that literally snip JELL-O's delicate collagen web to pieces—so using canned fruit or briefly heating fresh fruit deactivates those enzymes!",
+    "shortFact": "JELL-O sold for just $450 in 1899, tinted the horses in 'The Wizard of Oz,' and melts right below body temperature!",
+    "location": {
+      "name": "LeRoy, New York",
+      "region": "North America",
+      "lat": 42.978,
+      "lng": -77.987
+    },
+    "keywords": [
+      "jell",
+      "pineapple",
+      "kiwi",
+      "papaya",
+      "enzymes",
+      "fruit",
+      "fresh",
+      "foods",
+      "food",
+      "raw",
+      "contain",
+      "protein",
+      "digesting",
+      "literally",
+      "snip",
+      "delicate",
+      "collagen",
+      "web"
+    ],
+    "trivia": {
+      "question": "Why do fresh pineapple, kiwi, and papaya prevent JELL-O from ever setting properly?",
+      "options": [
+        "Their citric acid boils away the water",
+        "They contain protein-digesting enzymes that chop gelatin's collagen web into fragments",
+        "Their natural sugars block refrigeration from cooling the bowl",
+        "They float to the top and trap air bubbles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raw pineapple, kiwi, and papaya contain protein-digesting enzymes that literally snip JELL-O's delicate collagen web to pieces—so using canned fruit or briefly heating fresh fruit deactivates those enzymes!",
+      "cueSeconds": 240
+    },
+    "vaultBonus": {
+      "cueSeconds": 160,
+      "question": "How much did carpenter Pearl Wait sell the JELL-O formula and trademark for in 1899 before sales skyrocketed to nearly $1 million by 1906?",
+      "options": [
+        "$50",
+        "$450",
+        "$15,000",
+        "$100,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wait sold the JELL-O formula and trademark (named by his wife May) to his neighbor Orator Francis Woodward for just $450 in 1899!"
+    },
+    "relatedGuids": [
+      "e3a69db0-2f97-11f0-b04c-1b55f5831e19",
+      "22e96352-a807-11f1-9588-5fc8a06a32cd",
+      "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
+      "e7752f38-7424-11f1-87da-03485dda1738"
+    ]
+  },
+  {
+    "index": 12,
+    "guid": "940b54be-edfd-11f1-a148-53027a699e14",
+    "title": "Fun Facts About Trains",
+    "topic": "Trains",
+    "pubDate": "Wed, 02 Dec 2026 08:10:00 -0000",
+    "durationSec": 1344,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/940b54be-edfd-11f1-a148-53027a699e14/image/14cb98e1702e5157dbc1f7b58195849b.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3825178505.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Everyday Objects",
+    "categories": [
+      "Everyday Objects",
+      "History",
+      "Science"
+    ],
+    "legacyCategory": "Science",
+    "cueSeconds": 300,
+    "factoid": "Engineers modeled the Shinkansen's nose on a kingfisher's beak to eliminate tunnel sonic booms, added owl-feather serrations to quiet the overhead pantograph, and shaped its support strut like an Adélie penguin to slash wind drag!",
+    "shortFact": "Railroads invented modern time zones in 1883, and Japan's bullet train borrowed biomimicry from kingfishers, owls, and penguins!",
+    "location": null,
+    "keywords": [
+      "trains",
+      "science",
+      "engineers",
+      "shinkansen",
+      "everyday",
+      "objects",
+      "history",
+      "modeled",
+      "nose",
+      "kingfisher",
+      "beak",
+      "eliminate",
+      "tunnel",
+      "sonic",
+      "booms",
+      "added",
+      "owl",
+      "feather"
+    ],
+    "trivia": {
+      "question": "Which three wild animals inspired Japanese engineers to redesign the 500 Series Shinkansen bullet train to be faster and quieter?",
+      "options": [
+        "Cheetah, shark, and peregrine falcon",
+        "Kingfisher, owl, and Adélie penguin",
+        "Dolphin, bat, and albatross",
+        "Sailfish, dragonfly, and snow leopard"
+      ],
+      "correctIndex": 1,
+      "explanation": "Engineers modeled the Shinkansen's nose on a kingfisher's beak to eliminate tunnel sonic booms, added owl-feather serrations to quiet the overhead pantograph, and shaped its support strut like an Adélie penguin to slash wind drag!",
+      "cueSeconds": 300
+    },
+    "vaultBonus": {
+      "cueSeconds": 190,
+      "question": "What event on November 18, 1883 became known as the 'Day of Two Noons' thanks to North American railroads?",
+      "options": [
+        "The first solar eclipse watched from a steam locomotive",
+        "The introduction of standardized modern time zones by railroads",
+        "The completion of the first double-decker transcontinental bridge",
+        "The opening of London's underground steam subway"
+      ],
+      "correctIndex": 1,
+      "explanation": "North American railroads created modern standardized time zones on November 18, 1883—35 years before Congress wrote them into federal law in 1918!"
+    },
+    "relatedGuids": [
+      "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
+      "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
+      "2663de16-df09-11f1-8635-9ff15a42c34c",
+      "c83a09dc-de31-11f1-935a-8b7369e0b947"
+    ]
+  },
+  {
+    "index": 13,
+    "guid": "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+    "title": "Fun Facts About Greek Mythology",
+    "topic": "Greek Mythology",
+    "pubDate": "Tue, 01 Dec 2026 08:10:00 -0000",
+    "durationSec": 920,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9b592d82-ed34-11f1-9a27-cb5ef2b68cc1/image/16488cce5a6e9d8219682a0e5716e2cb.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9358068759.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 270,
+    "factoid": "Ancient Greek accounts actually described Pandora opening a giant ceramic storage jar called a pithos—until Dutch scholar Erasmus accidentally translated it into the Latin word for 'box' in 1508!",
+    "shortFact": "Pandora's 'box' was actually a giant ceramic jar (mistranslated in 1508), and Spartans worshipped Aphrodite as an armored warrior!",
+    "location": {
+      "name": "Mount Olympus, Greece",
+      "region": "Europe & Arctic",
+      "lat": 40.085,
+      "lng": 22.358
+    },
+    "keywords": [
+      "greek",
+      "mythology",
+      "history",
+      "ancient",
+      "actually",
+      "pandora",
+      "latin",
+      "box",
+      "accounts",
+      "described",
+      "opening",
+      "giant",
+      "ceramic",
+      "storage",
+      "jar",
+      "called",
+      "pithos",
+      "until"
+    ],
+    "trivia": {
+      "question": "In the original ancient Greek myth, what container did Pandora actually open before a 1508 Latin translation turned it into a 'box'?",
+      "options": [
+        "A woven reed basket",
+        "A large ceramic storage jar called a pithos",
+        "A carved bronze treasure chest",
+        "A sealed ivory amphora"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ancient Greek accounts actually described Pandora opening a giant ceramic storage jar called a pithos—until Dutch scholar Erasmus accidentally translated it into the Latin word for 'box' in 1508!",
+      "cueSeconds": 270
+    },
+    "vaultBonus": {
+      "cueSeconds": 430,
+      "question": "Which Greek god's winged, two-snake staff (the caduceus) is frequently mixed up on American medical logos with the true single-snake Rod of Asclepius?",
+      "options": [
+        "Apollo",
+        "Hermes (god of trade, travel, and diplomacy)",
+        "Poseidon",
+        "Hephaestus"
+      ],
+      "correctIndex": 1,
+      "explanation": "The true medical emblem is the single-snake Rod of Asclepius—Hermes's winged, two-snake caduceus got mixed into medicine after an 1844 publisher's mark and a 1902 U.S. Army Medical Corps uniform decision!"
+    },
+    "relatedGuids": [
+      "b67dc146-bce1-11f1-8474-3369f27944d2",
+      "513874fa-5a2d-11f1-a419-875714c07ec5",
+      "cda6d9d2-ee94-11f0-a07c-ebf11f96dc76",
+      "a9499c2e-815b-11f0-91e6-e716cad4ed15"
+    ]
+  },
+  {
+    "index": 14,
+    "guid": "5ea1182a-ec60-11f1-bdea-4faf27402df4",
+    "title": "Fun Facts About Rapa Nui/Easter Island",
+    "topic": "Rapa Nui / Easter Island",
+    "pubDate": "Mon, 30 Nov 2026 08:10:00 -0000",
+    "durationSec": 1011,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ea1182a-ec60-11f1-bdea-4faf27402df4/image/669e8be9ea5064c5ec0abdab3bc70f81.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4415279839.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Geography",
+    "categories": [
+      "Geography"
+    ],
+    "legacyCategory": "Geography",
+    "cueSeconds": 310,
+    "factoid": "From 1964 Rapa Nui soil samples, scientist Suren Sehgal isolated rapamycin—even hiding the bacteria cultures in his home freezer when his lab closed in 1982—saving countless organ-transplant patients worldwide!",
+    "shortFact": "Rapa Nui soil gave the world the life-saving transplant drug rapamycin—and astronauts on the ISS are often closer to the island than any other humans!",
+    "location": {
+      "name": "Rapa Nui, Chile",
+      "region": "South America",
+      "lat": -27.125,
+      "lng": -109.349
+    },
+    "keywords": [
+      "rapa",
+      "nui",
+      "easter",
+      "island",
+      "geography",
+      "soil",
+      "samples",
+      "his",
+      "saving",
+      "organ",
+      "transplant",
+      "scientist",
+      "suren",
+      "sehgal",
+      "isolated",
+      "rapamycin",
+      "even",
+      "hiding"
+    ],
+    "trivia": {
+      "question": "What life-saving FDA-approved medication used to prevent organ transplant rejection was discovered in soil samples from Rapa Nui (Easter Island)?",
+      "options": [
+        "Penicillin",
+        "Rapamycin",
+        "Quinine",
+        "Paclitaxel"
+      ],
+      "correctIndex": 1,
+      "explanation": "From 1964 Rapa Nui soil samples, scientist Suren Sehgal isolated rapamycin—even hiding the bacteria cultures in his home freezer when his lab closed in 1982—saving countless organ-transplant patients worldwide!",
+      "cueSeconds": 310
+    },
+    "vaultBonus": {
+      "cueSeconds": 180,
+      "question": "Because Rapa Nui is over 1,200 miles from its nearest inhabited neighbor, who are sometimes the closest humans on Earth to the island?",
+      "options": [
+        "Astronauts passing overhead on the International Space Station",
+        "Researchers at McMurdo Station in Antarctica",
+        "Cruise passengers docked in Tahiti",
+        "Sailors passing through the Panama Canal"
+      ],
+      "correctIndex": 0,
+      "explanation": "At just ~250 miles above Earth, astronauts orbiting aboard the International Space Station are frequently closer to Rapa Nui than any other humans on the planet!"
+    },
+    "relatedGuids": [
+      "e28074ca-5ae3-11f0-b309-7f18a9825456",
+      "040b927e-6861-11f1-a913-e7d53aa26b43",
+      "6a4536ba-2e76-11f0-a959-174f941cf1b5",
+      "89a8b538-e156-11f1-b956-7b98132a01bb"
+    ]
+  },
+  {
+    "index": 15,
+    "guid": "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+    "title": "Fun Facts About Jimothy",
+    "topic": "Jimothy",
+    "pubDate": "Fri, 27 Nov 2026 08:10:00 -0000",
+    "durationSec": 865,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ae0eab16-e9b8-11f1-96ef-471dd5d6f840/image/4b4491d08be83e6c34f3b9e30df50fad.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6404358547.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Animals",
+    "categories": [
+      "Animals",
+      "Food"
+    ],
+    "legacyCategory": "Animals",
+    "cueSeconds": 260,
+    "factoid": "Raccoons aren't actually washing their food! Dunking ('dousing') softens the outer skin on their ultra-sensitive five-toed paw pads, supercharging their sense of touch so they can inspect a snack's texture and edibility!",
+    "shortFact": "Viral Seattle raccoon Jimothy helped raise over $250,000 for the Ballard Food Bank—and raccoons dunk food to boost their paw touch, not wash it!",
+    "location": {
+      "name": "Ballard, Seattle, USA",
+      "region": "North America",
+      "lat": 47.669,
+      "lng": -122.385
+    },
+    "keywords": [
+      "jimothy",
+      "food",
+      "animals",
+      "raccoons",
+      "actually",
+      "dousing",
+      "aren",
+      "washing",
+      "dunking",
+      "softens",
+      "outer",
+      "skin",
+      "ultra",
+      "sensitive",
+      "five",
+      "toed",
+      "paw",
+      "pads"
+    ],
+    "trivia": {
+      "question": "Why do raccoons like viral Seattle celebrity Jimothy actually dunk their food in water ('dousing')?",
+      "options": [
+        "To wash dirt and bacteria off before eating",
+        "To soften their paw pads and heighten their sense of touch",
+        "Because they lack salivary glands to swallow dry food",
+        "To cool down hot trash from restaurant dumpsters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raccoons aren't actually washing their food! Dunking ('dousing') softens the outer skin on their ultra-sensitive five-toed paw pads, supercharging their sense of touch so they can inspect a snack's texture and edibility!",
+      "cueSeconds": 260
+    },
+    "vaultBonus": {
+      "cueSeconds": 140,
+      "question": "How much money did Seattle's 'Jimothy Summer' celebration help raise for the Ballard Food Bank after a painting of the viral raccoon sparked matching donations?",
+      "options": [
+        "About $5,000",
+        "Roughly $25,000",
+        "More than $250,000 (a quarter of a million dollars)",
+        "Exactly $10,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "After artist Ryan Henry Ward sold a painting of Jimothy for over $6,500, matching community and business donations surged past $250,000 for the Ballard Food Bank!"
+    },
+    "relatedGuids": [
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "441c77e2-f381-11f1-a267-93679e603a32",
+      "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
+      "891b6bfe-702e-11f1-b4a8-f3f3d67d9466"
+    ]
+  },
+  {
+    "index": 16,
+    "guid": "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
+    "title": "Fun Facts to Share at the Thanksgiving Table",
+    "topic": "Thanksgiving Table Fun Facts",
+    "pubDate": "Thu, 26 Nov 2026 08:10:00 -0000",
+    "durationSec": 1062,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/bf8e1f52-e94f-11f1-b2be-03fc0e780d57/image/ccf95787f5cc68e7b990105810470432.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1797471852.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Food",
+    "categories": [
+      "Food",
+      "History",
+      "People"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 220,
+    "factoid": "Although George Washington issued a 1789 proclamation and Abraham Lincoln set a regular November date in 1863 after Sarah Josepha Hale's campaign, Thanksgiving didn't become federal law until 1941 after public uproar over a date change!",
+    "shortFact": "American Thanksgiving wasn't federal law until 1941—and Harvard research shows asking open-ended follow-up questions makes any dinner table warmer!",
+    "location": null,
+    "keywords": [
+      "thanksgiving",
+      "table",
+      "history",
+      "date",
+      "after",
+      "become",
+      "federal",
+      "law",
+      "share",
+      "food",
+      "people",
+      "although",
+      "george",
+      "washington",
+      "issued",
+      "proclamation",
+      "abraham",
+      "lincoln"
+    ],
+    "trivia": {
+      "question": "In what year did American Thanksgiving finally become an official federal holiday written into law?",
+      "options": [
+        "1621",
+        "1789",
+        "1863",
+        "1941"
+      ],
+      "correctIndex": 3,
+      "explanation": "Although George Washington issued a 1789 proclamation and Abraham Lincoln set a regular November date in 1863 after Sarah Josepha Hale's campaign, Thanksgiving didn't become federal law until 1941 after public uproar over a date change!",
+      "cueSeconds": 220
+    },
+    "vaultBonus": {
+      "cueSeconds": 430,
+      "question": "How much did Rhode Island gardener Ron Wallace's world-record giant pumpkin weigh in October 2026?",
+      "options": [
+        "1,450 pounds",
+        "2,210 pounds",
+        "3,156 pounds",
+        "4,020 pounds"
+      ],
+      "correctIndex": 2,
+      "explanation": "In October 2026, Ron Wallace shattered the world record with a colossal 3,156-pound pumpkin—beating a record set just one week earlier by nearly 300 pounds!"
+    },
+    "relatedGuids": [
+      "9581b5d6-cb3f-11f0-8310-53189d42368b",
+      "16e03892-6036-11f1-bd81-83447fbd4925",
+      "c4056798-4a4f-11f0-b461-ff6e59c30f75",
+      "d8bbef5e-39dd-11f0-933f-6f49fa2e8f10"
+    ]
+  },
+  {
+    "index": 17,
+    "guid": "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
+    "title": "Fun Facts About Stuffing",
+    "topic": "Stuffing",
+    "pubDate": "Wed, 25 Nov 2026 08:10:00 -0000",
+    "durationSec": 891,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ec67bea-e870-11f1-817c-a3fd9dfb8ac6/image/0ea1b705898d65f50a5c3f4d272702ad.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8148371549.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "Food",
+    "categories": [
+      "Food"
+    ],
+    "legacyCategory": "Foods",
+    "cueSeconds": 190,
+    "factoid": "In the 1880s, Victorian etiquette books deemed the word 'stuffing' too coarse and impolite for polite dinner conversation—though today the USDA defines stuffing as cooked inside the bird and dressing as baked in a pan!",
+    "shortFact": "Victorian etiquette guides invented 'dressing' because 'stuffing' sounded impolite—and oven-drying bread cubes at 250°F makes homemade stuffing unbeatable!",
+    "location": null,
+    "keywords": [
+      "stuffing",
+      "victorian",
+      "etiquette",
+      "dinner",
+      "dressing",
+      "foods",
+      "food",
+      "books",
+      "deemed",
+      "word",
+      "too",
+      "coarse",
+      "impolite",
+      "polite",
+      "conversation",
+      "though",
+      "today",
+      "usda"
+    ],
+    "trivia": {
+      "question": "Why did 1880s Victorian etiquette guides push Americans to say 'dressing' instead of 'stuffing' at the dinner table?",
+      "options": [
+        "Because 'stuffing' sounded too impolite for refined dining",
+        "Because 'dressing' meant it contained olive oil and vinegar",
+        "Because 'stuffing' was trademarked by a New York bakery",
+        "Because British royal chefs banned the word 'stuffing'"
+      ],
+      "correctIndex": 0,
+      "explanation": "In the 1880s, Victorian etiquette books deemed the word 'stuffing' too coarse and impolite for polite dinner conversation—though today the USDA defines stuffing as cooked inside the bird and dressing as baked in a pan!",
+      "cueSeconds": 190
+    },
+    "vaultBonus": {
+      "cueSeconds": 390,
+      "question": "How many different birds did an extravagant 1807 French cookbook recipe stuff inside one another—foreshadowing the modern turducken?",
+      "options": [
+        "5 birds",
+        "9 birds",
+        "17 birds",
+        "24 birds"
+      ],
+      "correctIndex": 2,
+      "explanation": "An 1807 French gastronomic recipe packed 17 different birds inside one another, inspiring today's turducken! Later, home economist Ruth Siems engineered Stove Top mix in 1972."
+    },
+    "relatedGuids": [
+      "9581b5d6-cb3f-11f0-8310-53189d42368b",
+      "a5450514-a027-11f1-8660-7b01244e7579",
+      "86a5b27e-95ec-11f1-9972-f736d6b68af7",
+      "fdad519c-80c0-11f1-b83d-2b81ce9f80ac"
+    ]
+  },
+  {
+    "index": 18,
+    "guid": "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
+    "title": "Fun Facts About the Wampanoag People",
+    "topic": "The Wampanoag People",
+    "pubDate": "Tue, 24 Nov 2026 08:10:00 -0000",
+    "durationSec": 876,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/d9471340-e7a1-11f1-83b4-7789c2b9fc75/image/3091263cf349a2edcac63df716a00122.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8439879079.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "primaryCategory": "History",
+    "categories": [
+      "History"
+    ],
+    "legacyCategory": "History",
+    "cueSeconds": 265,
+    "factoid": "Printed in Cambridge, Massachusetts in 1663, the very first Bible printed in North America was in the Wôpanâak language—more than a century before an English Bible was printed on the continent—and it later helped revive native Wôpanâak speakers starting in 1993!",
+    "shortFact": "The very first Bible printed in North America (1663) was in Wôpanâak—and helped the Wampanoag Nation revive fluent native speakers after 150 years!",
+    "location": {
+      "name": "Mashpee, Massachusetts",
+      "region": "North America",
+      "lat": 41.649,
+      "lng": -70.481
+    },
+    "keywords": [
+      "printed",
+      "bible",
+      "wampanoag",
+      "people",
+      "history",
+      "very",
+      "first",
+      "north",
+      "america",
+      "pan",
+      "language",
+      "cambridge",
+      "massachusetts",
+      "century",
+      "before",
+      "english",
+      "continent",
+      "later"
+    ],
+    "trivia": {
+      "question": "In what language was the very first Bible ever printed in North America published in 1663?",
+      "options": [
+        "English",
+        "Latin",
+        "Wôpanâak (the Wampanoag language)",
+        "Spanish"
+      ],
+      "correctIndex": 2,
+      "explanation": "Printed in Cambridge, Massachusetts in 1663, the very first Bible printed in North America was in the Wôpanâak language—more than a century before an English Bible was printed on the continent—and it later helped revive native Wôpanâak speakers starting in 1993!",
+      "cueSeconds": 265
+    },
+    "vaultBonus": {
+      "cueSeconds": 140,
+      "question": "What does the name 'Wampanoag' translate to in English?",
+      "options": [
+        "Keepers of the Bay",
+        "People of the First Light",
+        "Builders of the Cedar",
+        "Guardians of the Harvest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wampanoag means 'People of the First Light,' reflecting their homeland of over 12,000 years along southeastern Massachusetts, Cape Cod, and eastern Rhode Island!"
+    },
+    "relatedGuids": [
+      "ea1caeca-6abd-11f1-b2fd-e3f37912a52d",
+      "70de6810-7354-11f1-bfa6-635e93d60922",
+      "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+      "ab34b6d0-a4e2-11f1-a69b-bf73b421537a"
+    ]
+  },
+  {
+    "index": 19,
     "guid": "8d9d274c-e6d2-11f1-92c2-2fc2ecfb3020",
     "title": "Fun Facts About the Mayflower",
     "topic": "The Mayflower",
@@ -68,14 +1457,14 @@
       "explanation": "None of the Mayflower passengers ever mentioned Plymouth Rock in their journals! The claim didn't surface until 1741—121 years after arrival—when 94-year-old elder Thomas Faunce identified the boulder based on stories from his father."
     },
     "relatedGuids": [
+      "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
       "b821c28e-7f30-11f1-b96c-9341ff407996",
-      "fdde9b9c-2bdb-11f1-ba30-5bba9ae2a7e1",
-      "837f1d48-ffcd-11f0-ac97-2b07d60b3636",
-      "b2db3826-d0be-11f0-bde5-bf66439e7cf8"
+      "fdde9b9c-2bdb-11f1-ba30-5bba9ae2a7e1"
     ]
   },
   {
-    "index": 1,
+    "index": 20,
     "guid": "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
     "title": "Fun Facts About Clocks",
     "topic": "Clocks",
@@ -146,7 +1535,7 @@
     ]
   },
   {
-    "index": 2,
+    "index": 21,
     "guid": "2dbdf010-e3b0-11f1-9667-57e19642bd55",
     "title": "Fun Facts About Your Nervous System",
     "topic": "Your Nervous System",
@@ -217,7 +1606,7 @@
     ]
   },
   {
-    "index": 3,
+    "index": 22,
     "guid": "5e6aa858-e2f1-11f1-906d-a3f092fe795d",
     "title": "Fun Facts About Zebras",
     "topic": "Zebras",
@@ -285,14 +1674,14 @@
       "explanation": "Underneath both their unpigmented white hair and pigmented black hair, zebras actually have solid jet-black skin!"
     },
     "relatedGuids": [
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
       "cd7bacde-68ed-11f1-a7eb-177d2305e400",
       "d1f99504-eb76-11f0-8a3e-fb0aecc0b7ea",
-      "aef02754-b613-11f1-b473-23d80fe7004c",
-      "7de42778-8c79-11f1-888d-eb2f93f461d2"
+      "4f89d0a8-f9c0-11f1-adc9-97160734297f"
     ]
   },
   {
-    "index": 4,
+    "index": 23,
     "guid": "19d9d5ae-e23a-11f1-bcbd-9701b6f4f8c0",
     "title": "Fun Facts About Impressionism",
     "topic": "Impressionism",
@@ -362,7 +1751,7 @@
     ]
   },
   {
-    "index": 5,
+    "index": 24,
     "guid": "89a8b538-e156-11f1-b956-7b98132a01bb",
     "title": "Fun Facts About the Svalbard Global Seed Vault",
     "topic": "Svalbard Global Seed Vault",
@@ -433,12 +1822,12 @@
     "relatedGuids": [
       "2934ec64-7e62-11f1-8f83-1f058129a137",
       "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
-      "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
-      "2e77812a-9f58-11f1-903f-6f01672637a0"
+      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158",
+      "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099"
     ]
   },
   {
-    "index": 6,
+    "index": 25,
     "guid": "2663de16-df09-11f1-8635-9ff15a42c34c",
     "title": "Fun Facts About Batteries",
     "topic": "Batteries",
@@ -504,12 +1893,12 @@
     "relatedGuids": [
       "91729c9a-262f-11f0-bbf2-5fc4bc7766c9",
       "c83a09dc-de31-11f1-935a-8b7369e0b947",
-      "cb5f6abc-7112-11f1-85cd-93ac618dc6e2",
-      "b89d3dc6-1831-11f1-90b7-7b218b1b880b"
+      "940b54be-edfd-11f1-a148-53027a699e14",
+      "cb5f6abc-7112-11f1-85cd-93ac618dc6e2"
     ]
   },
   {
-    "index": 7,
+    "index": 26,
     "guid": "c83a09dc-de31-11f1-935a-8b7369e0b947",
     "title": "Fun Facts About Email",
     "topic": "Email",
@@ -575,12 +1964,12 @@
     "relatedGuids": [
       "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
       "2663de16-df09-11f1-8635-9ff15a42c34c",
-      "cb5f6abc-7112-11f1-85cd-93ac618dc6e2",
-      "bfa3a058-6902-11f0-b323-bb12ed76c136"
+      "940b54be-edfd-11f1-a148-53027a699e14",
+      "cb5f6abc-7112-11f1-85cd-93ac618dc6e2"
     ]
   },
   {
-    "index": 8,
+    "index": 27,
     "guid": "f0489d16-dd74-11f1-a3d7-17365336b88f",
     "title": "Fun Facts About Robert Smalls",
     "topic": "Robert Smalls",
@@ -650,7 +2039,7 @@
     ]
   },
   {
-    "index": 9,
+    "index": 28,
     "guid": "60e6d496-dcb4-11f1-a6ef-a339681d88a8",
     "title": "Fun Facts About Toast",
     "topic": "Toast",
@@ -715,12 +2104,12 @@
     "relatedGuids": [
       "8fac6e20-589e-11f1-9952-e732207440bf",
       "25557710-47d3-11f0-8664-dfe632a6f57a",
-      "c2b60e18-cdb3-11f1-9688-e3715929d78c",
-      "5aec29c2-c299-11f1-ba3a-0f22bccaaf51"
+      "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
+      "c2b60e18-cdb3-11f1-9688-e3715929d78c"
     ]
   },
   {
-    "index": 10,
+    "index": 29,
     "guid": "8ba0d37c-dbe6-11f1-aa26-0fea8a87be53",
     "title": "Fun Facts About Squid",
     "topic": "Squid",
@@ -791,7 +2180,7 @@
     ]
   },
   {
-    "index": 11,
+    "index": 30,
     "guid": "798bc976-d989-11f1-8ebc-13f919e63447",
     "title": "Fun Facts About Kid Inventors",
     "topic": "Kid Inventors",
@@ -862,7 +2251,7 @@
     ]
   },
   {
-    "index": 12,
+    "index": 31,
     "guid": "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
     "title": "Fun Facts About Horses",
     "topic": "Horses",
@@ -926,13 +2315,13 @@
     },
     "relatedGuids": [
       "2178a9f0-7ca8-11f0-a87b-27351ff8ef39",
-      "12c92fd2-b06f-11f1-b0c4-1332140ea84c",
-      "c41c0b9c-4431-11f1-aa54-6335646db2a0",
-      "6458ef0a-3229-11f1-9a52-7f1ecb094194"
+      "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "441c77e2-f381-11f1-a267-93679e603a32"
     ]
   },
   {
-    "index": 13,
+    "index": 32,
     "guid": "c7def6d2-d7ec-11f1-b11c-5f5f1eab11a3",
     "title": "Fun Facts About Bioluminescence",
     "topic": "Bioluminescence",
@@ -1002,7 +2391,7 @@
     ]
   },
   {
-    "index": 14,
+    "index": 33,
     "guid": "39088456-d732-11f1-bf42-33e81abb265a",
     "title": "Fun Facts About Elections",
     "topic": "Elections",
@@ -1065,14 +2454,14 @@
       "explanation": "Because NASA's Johnson Space Center is headquartered in Houston, Texas lawmakers established encrypted digital ballot procedures in 1997 for orbiting crew members. Mission Control beams a secure electronic ballot up to the station so astronauts never have to miss Election Day!"
     },
     "relatedGuids": [
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
       "d1de1de8-aa51-11f1-b482-f7ec74515305",
       "2d4c53dc-a0c7-11f1-b0ed-ebe9ab6b5166",
-      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "8b3c51d2-f5a4-11f0-9a01-a32935b8e796"
+      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af"
     ]
   },
   {
-    "index": 15,
+    "index": 34,
     "guid": "9de3b214-d657-11f1-bd9f-f7b9da4252e0",
     "title": "Fun Facts About the Puerto Princesa Subterranean River",
     "topic": "Puerto Princesa Subterranean River",
@@ -1147,7 +2536,7 @@
     ]
   },
   {
-    "index": 16,
+    "index": 35,
     "guid": "9200809a-d403-11f1-a745-f7702dbbc8db",
     "title": "Fun Facts About Ghosts",
     "topic": "Ghosts",
@@ -1217,7 +2606,7 @@
     ]
   },
   {
-    "index": 17,
+    "index": 36,
     "guid": "6c8b7fb6-d33d-11f1-8a05-a340c407d946",
     "title": "Fun Facts About Witches",
     "topic": "Witches",
@@ -1282,12 +2671,12 @@
     "relatedGuids": [
       "513874fa-5a2d-11f1-a419-875714c07ec5",
       "b67dc146-bce1-11f1-8474-3369f27944d2",
-      "d1de1de8-aa51-11f1-b482-f7ec74515305",
-      "6bb80b84-8c86-11f1-84bb-2f42c61be35b"
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+      "6bb7244e-f509-11f1-a64c-77e677779478"
     ]
   },
   {
-    "index": 18,
+    "index": 37,
     "guid": "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
     "title": "Fun Facts About Salem, Massachusetts",
     "topic": "Salem, Massachusetts",
@@ -1363,7 +2752,7 @@
     ]
   },
   {
-    "index": 19,
+    "index": 38,
     "guid": "bc8eeb36-d19b-11f1-af01-67502c6687ca",
     "title": "Fun Facts About Black Cats",
     "topic": "Black Cats",
@@ -1433,7 +2822,7 @@
     ]
   },
   {
-    "index": 20,
+    "index": 39,
     "guid": "265eef82-d0d1-11f1-9a71-8bb079202db3",
     "title": "Fun Facts About R.L. Stine and Goosebumps",
     "topic": "R.L. Stine and Goosebumps",
@@ -1498,12 +2887,12 @@
     "relatedGuids": [
       "d1ee0382-2f01-11f1-be9a-dfe988e442f3",
       "f0489d16-dd74-11f1-a3d7-17365336b88f",
-      "f904e664-892c-11f0-a881-6b6a5297af5e",
-      "b5871838-5229-11f0-8d83-cb9b23fb98f1"
+      "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
+      "f904e664-892c-11f0-a881-6b6a5297af5e"
     ]
   },
   {
-    "index": 21,
+    "index": 40,
     "guid": "e8db10fc-ce7b-11f1-8130-03edb0c28355",
     "title": "Fun Facts About Your Gustatory System",
     "topic": "Your Gustatory System",
@@ -1573,7 +2962,7 @@
     ]
   },
   {
-    "index": 22,
+    "index": 41,
     "guid": "c2b60e18-cdb3-11f1-9688-e3715929d78c",
     "title": "Fun Facts About Avocados",
     "topic": "Avocados",
@@ -1643,7 +3032,7 @@
     ]
   },
   {
-    "index": 23,
+    "index": 42,
     "guid": "2fe85290-ccf4-11f1-aa8e-d7c684392d27",
     "title": "Fun Facts About Shrimp",
     "topic": "Shrimp",
@@ -1695,13 +3084,13 @@
     },
     "relatedGuids": [
       "099db5da-ad60-11f0-8c08-4722978a5935",
-      "4692e158-a5a9-11f1-a312-dfb0baeb8978",
-      "bd4b620c-a1b2-11f1-a300-47f8b2f17eb7",
-      "dae6d6da-8af5-11f1-93a0-fb7eb6766a41"
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "441c77e2-f381-11f1-a267-93679e603a32",
+      "4692e158-a5a9-11f1-a312-dfb0baeb8978"
     ]
   },
   {
-    "index": 24,
+    "index": 43,
     "guid": "bbb2aa96-cc27-11f1-b92e-a3b70506d84d",
     "title": "Fun Facts About Blood Cells",
     "topic": "Blood Cells",
@@ -1760,7 +3149,7 @@
     ]
   },
   {
-    "index": 25,
+    "index": 44,
     "guid": "c574345a-cb5a-11f1-b6ea-73aba040875c",
     "title": "Fun Facts About Lake Hillier",
     "topic": "Lake Hillier",
@@ -1823,7 +3212,7 @@
     ]
   },
   {
-    "index": 26,
+    "index": 45,
     "guid": "b8171c6e-c907-11f1-9bcc-03414622bda1",
     "title": "Fun Facts About Thomas Edison",
     "topic": "Thomas Edison",
@@ -1881,7 +3270,7 @@
     ]
   },
   {
-    "index": 27,
+    "index": 46,
     "guid": "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539",
     "title": "Fun Facts About the Ancient Kingdom of Kush",
     "topic": "The Ancient Kingdom of Kush",
@@ -1944,7 +3333,7 @@
     ]
   },
   {
-    "index": 28,
+    "index": 47,
     "guid": "f562178a-c750-11f1-92f6-e3bc88082cf2",
     "title": "Fun Facts About The Legend of Zelda",
     "topic": "The Legend of Zelda",
@@ -2002,7 +3391,7 @@
     ]
   },
   {
-    "index": 29,
+    "index": 48,
     "guid": "54281bfc-c670-11f1-b55d-33b14c4f7f86",
     "title": "Fun Facts About Hedgehogs",
     "topic": "Hedgehogs",
@@ -2060,7 +3449,7 @@
     ]
   },
   {
-    "index": 30,
+    "index": 49,
     "guid": "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
     "title": "Fun Facts About Arenal Volcano",
     "topic": "Arenal Volcano",
@@ -2118,13 +3507,13 @@
     },
     "relatedGuids": [
       "e1938252-5d56-11f1-a1ff-6f60f899cb21",
+      "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
       "70de6810-7354-11f1-bfa6-635e93d60922",
-      "05bbefae-5c6b-11f0-8e97-cf302222e757",
-      "89a8b538-e156-11f1-b956-7b98132a01bb"
+      "05bbefae-5c6b-11f0-8e97-cf302222e757"
     ]
   },
   {
-    "index": 31,
+    "index": 50,
     "guid": "6d110aac-c37d-11f1-ad5a-4beb3cee15ea",
     "title": "Fun Facts About Five Nights at Freddy's",
     "topic": "Five Nights at Freddy's",
@@ -2182,7 +3571,7 @@
     ]
   },
   {
-    "index": 32,
+    "index": 51,
     "guid": "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
     "title": "Fun Facts About Root Beer",
     "topic": "Root Beer",
@@ -2240,7 +3629,7 @@
     ]
   },
   {
-    "index": 33,
+    "index": 52,
     "guid": "10a4d264-c1d2-11f1-a045-3b95281b58f8",
     "title": "Fun Facts About Floods",
     "topic": "Floods",
@@ -2291,14 +3680,14 @@
       "cueSeconds": 595
     },
     "relatedGuids": [
+      "5ce8f816-f829-11f1-923e-4b955165ae2e",
       "50e7e672-afb8-11f0-b439-63dcd16300eb",
       "6882d194-a58a-11f0-9871-ab7ecea6bf44",
-      "a158d1ca-84ab-11f1-b021-cb224bbbc0ca",
-      "330dd560-595b-11f1-8e45-8ff70481616d"
+      "c6f27cea-022b-11f1-9304-8f98072752be"
     ]
   },
   {
-    "index": 34,
+    "index": 53,
     "guid": "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
     "title": "Fun Facts About DNA",
     "topic": "DNA",
@@ -2357,7 +3746,7 @@
     ]
   },
   {
-    "index": 35,
+    "index": 54,
     "guid": "23eeed72-c05c-11f1-9360-ab422cbc36b4",
     "title": "Fun Facts About the Aztecs",
     "topic": "The Aztecs",
@@ -2420,7 +3809,7 @@
     ]
   },
   {
-    "index": 36,
+    "index": 55,
     "guid": "68352e40-bdf2-11f1-9866-630ee53ef1a1",
     "title": "Fun Facts About Corgis",
     "topic": "Corgis",
@@ -2478,7 +3867,7 @@
     ]
   },
   {
-    "index": 37,
+    "index": 56,
     "guid": "b67dc146-bce1-11f1-8474-3369f27944d2",
     "title": "Fun Facts About the Rosetta Stone",
     "topic": "The Rosetta Stone",
@@ -2535,13 +3924,13 @@
     },
     "relatedGuids": [
       "e28074ca-5ae3-11f0-b309-7f18a9825456",
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
       "513874fa-5a2d-11f1-a419-875714c07ec5",
-      "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539",
-      "c9f4acc8-1c5e-11f0-ae24-635fb96995bc"
+      "a35cd074-c83b-11f1-9e6d-2fbbc1bcd539"
     ]
   },
   {
-    "index": 38,
+    "index": 57,
     "guid": "d61ca298-bc5e-11f1-a41e-c3149b2bd967",
     "title": "Fun Facts About the James Webb Space Telescope",
     "topic": "The James Webb Space Telescope",
@@ -2600,7 +3989,7 @@
     ]
   },
   {
-    "index": 39,
+    "index": 58,
     "guid": "ae964b0e-bb71-11f1-b784-ff658f6d9dc3",
     "title": "Fun Facts About Komodo Dragons",
     "topic": "Komodo Dragons",
@@ -2663,7 +4052,7 @@
     ]
   },
   {
-    "index": 40,
+    "index": 59,
     "guid": "d7d4c9d0-badd-11f1-96e4-eb8dc3194ddc",
     "title": "Fun Facts About the Black Sox Scandal",
     "topic": "The Black Sox Scandal",
@@ -2721,7 +4110,7 @@
     ]
   },
   {
-    "index": 41,
+    "index": 60,
     "guid": "e58db2c2-b889-11f1-819a-277bc78f5c70",
     "title": "Fun Facts About Agatha Christie",
     "topic": "Agatha Christie",
@@ -2779,7 +4168,7 @@
     ]
   },
   {
-    "index": 42,
+    "index": 61,
     "guid": "dc62d816-b77c-11f1-839b-c7d330d17b7c",
     "title": "Fun Facts About Apollo 13",
     "topic": "Apollo 13",
@@ -2838,7 +4227,7 @@
     ]
   },
   {
-    "index": 43,
+    "index": 62,
     "guid": "537807b0-b6eb-11f1-befa-3f4b5fd9746d",
     "title": "Fun Facts About Oranges",
     "topic": "Oranges",
@@ -2896,7 +4285,7 @@
     ]
   },
   {
-    "index": 44,
+    "index": 63,
     "guid": "aef02754-b613-11f1-b473-23d80fe7004c",
     "title": "Fun Facts About Kangaroos",
     "topic": "Kangaroos",
@@ -2959,7 +4348,7 @@
     ]
   },
   {
-    "index": 45,
+    "index": 64,
     "guid": "c4149632-b556-11f1-aa05-d78b7047b3c3",
     "title": "Fun Facts About Alcatraz",
     "topic": "Alcatraz",
@@ -3018,12 +4407,12 @@
     "relatedGuids": [
       "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
       "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "70de6810-7354-11f1-bfa6-635e93d60922",
-      "aa438e88-0adf-11f1-bcf4-f305c952aeec"
+      "c6f27cea-022b-11f1-9304-8f98072752be",
+      "70de6810-7354-11f1-bfa6-635e93d60922"
     ]
   },
   {
-    "index": 46,
+    "index": 65,
     "guid": "dec77226-b2a2-11f1-b216-2f3c65d0ecba",
     "title": "Fun Facts About Timothy Dexter",
     "topic": "Timothy Dexter",
@@ -3081,7 +4470,7 @@
     ]
   },
   {
-    "index": 47,
+    "index": 66,
     "guid": "3cbed34c-b235-11f1-96bf-6b718be75e9c",
     "title": "Fun Facts About Washing Machines",
     "topic": "Washing Machines",
@@ -3139,7 +4528,7 @@
     ]
   },
   {
-    "index": 48,
+    "index": 67,
     "guid": "28bf72fa-b11f-11f1-b4e8-07b455f91703",
     "title": "Fun Facts About Your Sense of Vision",
     "topic": "Your Sense of Vision",
@@ -3198,7 +4587,7 @@
     ]
   },
   {
-    "index": 49,
+    "index": 68,
     "guid": "12c92fd2-b06f-11f1-b0c4-1332140ea84c",
     "title": "Fun Facts About Skunks",
     "topic": "Skunks",
@@ -3251,12 +4640,12 @@
     "relatedGuids": [
       "6458ef0a-3229-11f1-9a52-7f1ecb094194",
       "dffbf7ae-d8ac-11f1-b1e2-539421f25cc4",
-      "c41c0b9c-4431-11f1-aa54-6335646db2a0",
-      "099db5da-ad60-11f0-8c08-4722978a5935"
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "c41c0b9c-4431-11f1-aa54-6335646db2a0"
     ]
   },
   {
-    "index": 50,
+    "index": 69,
     "guid": "de17c1d2-afc3-11f1-bc17-5f68a69762ea",
     "title": "Fun Facts About Ha Long Bay",
     "topic": "Ha Long Bay",
@@ -3319,7 +4708,7 @@
     ]
   },
   {
-    "index": 51,
+    "index": 70,
     "guid": "d61e2728-ad7f-11f1-ab4a-63da8ff283f5",
     "title": "Fun Facts About DayGlo Colors",
     "topic": "DayGlo Colors",
@@ -3377,7 +4766,7 @@
     ]
   },
   {
-    "index": 52,
+    "index": 71,
     "guid": "b247b6ea-aca6-11f1-9cde-479b93ec1118",
     "title": "Fun Facts About Carrots",
     "topic": "Carrots",
@@ -3435,7 +4824,7 @@
     ]
   },
   {
-    "index": 53,
+    "index": 72,
     "guid": "561fc03a-abf0-11f1-96cc-1f244c2c7772",
     "title": "Fun Facts About the Solar System",
     "topic": "The Solar System",
@@ -3494,7 +4883,7 @@
     ]
   },
   {
-    "index": 54,
+    "index": 73,
     "guid": "9de71afa-aafe-11f1-a644-fb802f1207b5",
     "title": "Fun Facts About the Sistine Chapel",
     "topic": "The Sistine Chapel",
@@ -3557,7 +4946,7 @@
     ]
   },
   {
-    "index": 55,
+    "index": 74,
     "guid": "d1de1de8-aa51-11f1-b482-f7ec74515305",
     "title": "Fun Facts About Unusual Jobs",
     "topic": "Unusual Jobs",
@@ -3608,14 +4997,14 @@
       "cueSeconds": 730
     },
     "relatedGuids": [
+      "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
       "c4b9032c-0ba9-11f1-9737-e33a70fc7e4c",
       "9caaed34-ffc2-11f0-8470-7fd73bd641f5",
-      "c5095620-969a-11f1-a094-5f4077a0ffcd",
-      "6d110aac-c37d-11f1-ad5a-4beb3cee15ea"
+      "c5095620-969a-11f1-a094-5f4077a0ffcd"
     ]
   },
   {
-    "index": 56,
+    "index": 75,
     "guid": "22e96352-a807-11f1-9588-5fc8a06a32cd",
     "title": "Fun Facts About Pizza",
     "topic": "Pizza",
@@ -3669,11 +5058,11 @@
       "83ede016-4006-11f0-bcc7-331a7bb37788",
       "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
       "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
-      "3c14caf6-3a07-11f1-9ed8-9b8d28a07152"
+      "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf"
     ]
   },
   {
-    "index": 57,
+    "index": 76,
     "guid": "7378ce7c-a73d-11f1-8342-13205b3bd291",
     "title": "Fun Facts About Your Olfactory System (Sense of Smell)",
     "topic": "Your Olfactory System (Sense of Smell)",
@@ -3732,7 +5121,7 @@
     ]
   },
   {
-    "index": 58,
+    "index": 77,
     "guid": "6600d3de-a648-11f1-9525-17cbe42daf98",
     "title": "Fun Facts About Duct Tape",
     "topic": "Duct Tape",
@@ -3790,7 +5179,7 @@
     ]
   },
   {
-    "index": 59,
+    "index": 78,
     "guid": "4692e158-a5a9-11f1-a312-dfb0baeb8978",
     "title": "Fun Facts About Tyrannosaurus Rex",
     "topic": "Tyrannosaurus Rex",
@@ -3848,7 +5237,7 @@
     ]
   },
   {
-    "index": 60,
+    "index": 79,
     "guid": "ab34b6d0-a4e2-11f1-a69b-bf73b421537a",
     "title": "Fun Facts About Montezuma Castle",
     "topic": "Montezuma Castle",
@@ -3908,11 +5297,11 @@
       "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
       "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
       "ee5a2a2a-a7d7-11f0-b85d-77025c6d73df",
-      "12c74400-8c85-11f1-9491-ff1811553074"
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75"
     ]
   },
   {
-    "index": 61,
+    "index": 80,
     "guid": "5c195f58-a260-11f1-b99b-1f93bd69ed9a",
     "title": "Fun Facts About the Theft of the Mona Lisa",
     "topic": "The Theft of the Mona Lisa",
@@ -3975,7 +5364,7 @@
     ]
   },
   {
-    "index": 62,
+    "index": 81,
     "guid": "bd4b620c-a1b2-11f1-a300-47f8b2f17eb7",
     "title": "Fun Facts About the Japanese Spider Crab",
     "topic": "The Japanese Spider Crab",
@@ -4038,7 +5427,7 @@
     ]
   },
   {
-    "index": 63,
+    "index": 82,
     "guid": "2d4c53dc-a0c7-11f1-b0ed-ebe9ab6b5166",
     "title": "Fun Facts About the Alphabet",
     "topic": "The Alphabet",
@@ -4096,7 +5485,7 @@
     ]
   },
   {
-    "index": 64,
+    "index": 83,
     "guid": "a5450514-a027-11f1-8660-7b01244e7579",
     "title": "Fun Facts About Yogurt",
     "topic": "Yogurt",
@@ -4150,11 +5539,11 @@
       "86a5b27e-95ec-11f1-9972-f736d6b68af7",
       "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
       "fda9e578-6600-11f1-895f-9b92ce7d720f",
-      "8bda36b8-ea91-11f0-909c-439134e26a7d"
+      "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6"
     ]
   },
   {
-    "index": 65,
+    "index": 84,
     "guid": "2e77812a-9f58-11f1-903f-6f01672637a0",
     "title": "Fun Facts About the Blarney Stone",
     "topic": "The Blarney Stone",
@@ -4217,7 +5606,7 @@
     ]
   },
   {
-    "index": 66,
+    "index": 85,
     "guid": "c789ac34-9cfc-11f1-be1f-77d34c67a0be",
     "title": "Fun Facts About Mary Anning",
     "topic": "Mary Anning",
@@ -4275,7 +5664,7 @@
     ]
   },
   {
-    "index": 67,
+    "index": 86,
     "guid": "04eadf74-9c23-11f1-8986-277dee4dbbe4",
     "title": "Fun Facts About Your Auditory System",
     "topic": "Your Auditory System",
@@ -4328,13 +5717,13 @@
     },
     "relatedGuids": [
       "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e",
+      "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
       "4a3b82c4-f65e-11f0-bca2-e3ef516c63d2",
-      "7df1e8a2-ec35-11f0-b0b5-bb94266a7b63",
-      "7378ce7c-a73d-11f1-8342-13205b3bd291"
+      "7df1e8a2-ec35-11f0-b0b5-bb94266a7b63"
     ]
   },
   {
-    "index": 68,
+    "index": 87,
     "guid": "5e8e96a8-9b72-11f1-8917-3308a64a462c",
     "title": "Fun Facts About Kiwi (Birds)",
     "topic": "Kiwi (Birds)",
@@ -4397,7 +5786,7 @@
     ]
   },
   {
-    "index": 69,
+    "index": 88,
     "guid": "c1f8b2ca-9aa3-11f1-b0b1-5761eec81d67",
     "title": "Fun Facts About Kiwifruit",
     "topic": "Kiwifruit",
@@ -4451,11 +5840,11 @@
       "f5c41df8-2ca6-11f1-bf91-d34bdc0e9454",
       "7d6b46dc-9da5-11f0-a876-e775a0dda0d1",
       "22e96352-a807-11f1-9588-5fc8a06a32cd",
-      "c3a5a3b8-429b-11f1-9f56-d3e324bc8e7f"
+      "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf"
     ]
   },
   {
-    "index": 70,
+    "index": 89,
     "guid": "01f3bf72-9974-11f1-8f8f-9f1b67f82fa7",
     "title": "Fun Facts About the Magna Carta",
     "topic": "The Magna Carta",
@@ -4518,7 +5907,7 @@
     ]
   },
   {
-    "index": 71,
+    "index": 90,
     "guid": "16a11cce-9778-11f1-a232-bf7882cb9a7c",
     "title": "Fun Facts About Chalk",
     "topic": "Chalk",
@@ -4577,7 +5966,7 @@
     ]
   },
   {
-    "index": 72,
+    "index": 91,
     "guid": "c5095620-969a-11f1-a094-5f4077a0ffcd",
     "title": "Fun Facts About Walmart",
     "topic": "Walmart",
@@ -4635,7 +6024,7 @@
     ]
   },
   {
-    "index": 73,
+    "index": 92,
     "guid": "86a5b27e-95ec-11f1-9972-f736d6b68af7",
     "title": "Fun Facts About School Lunches",
     "topic": "School Lunches",
@@ -4693,7 +6082,7 @@
     ]
   },
   {
-    "index": 74,
+    "index": 93,
     "guid": "598d6966-9516-11f1-ae63-a3c4e2572093",
     "title": "Fun Facts About Ancient Schools",
     "topic": "Ancient Schools",
@@ -4751,7 +6140,7 @@
     ]
   },
   {
-    "index": 75,
+    "index": 94,
     "guid": "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
     "title": "Fun Facts About Erasers",
     "topic": "Erasers",
@@ -4763,6 +6152,7 @@
     "primaryCategory": "History",
     "categories": [
       "History",
+      "Food",
       "Everyday Objects"
     ],
     "legacyCategory": "History",
@@ -4777,6 +6167,7 @@
       "paper",
       "did",
       "rubber",
+      "food",
       "objects",
       "generations",
       "draftsmen",
@@ -4787,8 +6178,7 @@
       "free",
       "white",
       "breadcrumbs",
-      "desks",
-      "gently"
+      "desks"
     ],
     "trivia": {
       "question": "Before rubber erasers were introduced in 1770, what everyday item did artists and engineers commonly roll into balls to dab pencil marks off paper?",
@@ -4803,14 +6193,14 @@
       "cueSeconds": 210
     },
     "relatedGuids": [
+      "bf971a76-4828-11f1-8728-a30ae855506d",
       "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
       "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
-      "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
-      "d881a298-6117-11f0-a58a-079777d029ee"
+      "1a47d35a-1cd4-11f1-93ca-bf30d1132208"
     ]
   },
   {
-    "index": 76,
+    "index": 95,
     "guid": "d25998f0-9206-11f1-b216-cb5cb86a8948",
     "title": "Fun Facts About Cotton Candy",
     "topic": "Cotton Candy",
@@ -4868,7 +6258,7 @@
     ]
   },
   {
-    "index": 77,
+    "index": 96,
     "guid": "8d21d0e6-912e-11f1-b9eb-8f8041468be4",
     "title": "Fun Facts About Snails",
     "topic": "Snails",
@@ -4926,7 +6316,7 @@
     ]
   },
   {
-    "index": 78,
+    "index": 97,
     "guid": "12c74400-8c85-11f1-9491-ff1811553074",
     "title": "Fun Facts About the Ozarks",
     "topic": "The Ozarks",
@@ -4989,7 +6379,7 @@
     ]
   },
   {
-    "index": 79,
+    "index": 98,
     "guid": "d6d957c8-8c87-11f1-960f-b7bd9e6440e2",
     "title": "Fun Facts About Grote Reber",
     "topic": "Grote Reber",
@@ -5048,7 +6438,7 @@
     ]
   },
   {
-    "index": 80,
+    "index": 99,
     "guid": "6bb80b84-8c86-11f1-84bb-2f42c61be35b",
     "title": "Fun Facts About the First Road Trip Across America",
     "topic": "The First Road Trip Across America",
@@ -5100,13 +6490,13 @@
     },
     "relatedGuids": [
       "fcd9b0c4-e490-11f1-aba1-0b1c262de91f",
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
       "598d6966-9516-11f1-ae63-a3c4e2572093",
-      "d1de1de8-aa51-11f1-b482-f7ec74515305",
-      "b67dc146-bce1-11f1-8474-3369f27944d2"
+      "d1de1de8-aa51-11f1-b482-f7ec74515305"
     ]
   },
   {
-    "index": 81,
+    "index": 100,
     "guid": "7de42778-8c79-11f1-888d-eb2f93f461d2",
     "title": "Fun Facts About Whale Sharks",
     "topic": "Whale Sharks",
@@ -5165,7 +6555,7 @@
     ]
   },
   {
-    "index": 82,
+    "index": 101,
     "guid": "d50cdbd0-8bb6-11f1-a5bb-d318d5006bee",
     "title": "Fun Facts About Hammerhead Sharks",
     "topic": "Hammerhead Sharks",
@@ -5223,7 +6613,7 @@
     ]
   },
   {
-    "index": 83,
+    "index": 102,
     "guid": "dae6d6da-8af5-11f1-93a0-fb7eb6766a41",
     "title": "Fun Facts About Goblin Sharks",
     "topic": "Goblin Sharks",
@@ -5276,12 +6666,12 @@
     "relatedGuids": [
       "d50cdbd0-8bb6-11f1-a5bb-d318d5006bee",
       "7de42778-8c79-11f1-888d-eb2f93f461d2",
-      "4cdc0fe6-6c19-11f0-89d5-6b2d2b1803f8",
-      "63a34664-8a35-11f1-ae09-bf4559f258d8"
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "4cdc0fe6-6c19-11f0-89d5-6b2d2b1803f8"
     ]
   },
   {
-    "index": 84,
+    "index": 103,
     "guid": "63a34664-8a35-11f1-ae09-bf4559f258d8",
     "title": "Fun Facts About Horn Sharks",
     "topic": "Horn Sharks",
@@ -5339,7 +6729,7 @@
     ]
   },
   {
-    "index": 85,
+    "index": 104,
     "guid": "842f4780-8958-11f1-8e62-dbfc75fac45d",
     "title": "Fun Facts About Great White Sharks",
     "topic": "Great White Sharks",
@@ -5397,7 +6787,7 @@
     ]
   },
   {
-    "index": 86,
+    "index": 105,
     "guid": "782d50d8-870c-11f1-b039-4ff0556f345d",
     "title": "Fun Facts About Klipspringers",
     "topic": "Klipspringers",
@@ -5460,7 +6850,7 @@
     ]
   },
   {
-    "index": 87,
+    "index": 106,
     "guid": "a935fbe6-8642-11f1-b413-7b205d7bb972",
     "title": "Fun Facts About Coffee",
     "topic": "Coffee",
@@ -5518,7 +6908,7 @@
     ]
   },
   {
-    "index": 88,
+    "index": 107,
     "guid": "f2018db2-855d-11f1-807f-4726263adbf7",
     "title": "Fun Facts About the Odyssey",
     "topic": "The Odyssey",
@@ -5581,7 +6971,7 @@
     ]
   },
   {
-    "index": 89,
+    "index": 108,
     "guid": "a158d1ca-84ab-11f1-b021-cb224bbbc0ca",
     "title": "Fun Facts About X-Rays",
     "topic": "X-Rays",
@@ -5639,7 +7029,7 @@
     ]
   },
   {
-    "index": 90,
+    "index": 109,
     "guid": "c611ab90-83d4-11f1-8138-33d9a7eee594",
     "title": "Fun Facts About Mammoth Cave",
     "topic": "Mammoth Cave",
@@ -5702,7 +7092,7 @@
     ]
   },
   {
-    "index": 91,
+    "index": 110,
     "guid": "af9c42b8-8180-11f1-9aa3-93b95cb3f140",
     "title": "Fun Facts About Overlooked Scientists",
     "topic": "Overlooked Scientists",
@@ -5760,7 +7150,7 @@
     ]
   },
   {
-    "index": 92,
+    "index": 111,
     "guid": "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
     "title": "Fun Facts About Grilled Cheese",
     "topic": "Grilled Cheese",
@@ -5819,7 +7209,7 @@
     ]
   },
   {
-    "index": 93,
+    "index": 112,
     "guid": "983d2770-7ffc-11f1-9b3d-77f286a3381c",
     "title": "Fun Facts About Sea Pigs",
     "topic": "Sea Pigs",
@@ -5878,7 +7268,7 @@
     ]
   },
   {
-    "index": 94,
+    "index": 113,
     "guid": "b821c28e-7f30-11f1-b96c-9341ff407996",
     "title": "Fun Facts About Toothbrushes",
     "topic": "Toothbrushes",
@@ -5936,7 +7326,7 @@
     ]
   },
   {
-    "index": 95,
+    "index": 114,
     "guid": "2934ec64-7e62-11f1-8f83-1f058129a137",
     "title": "Fun Facts About Surtsey Island",
     "topic": "Surtsey Island",
@@ -5999,7 +7389,7 @@
     ]
   },
   {
-    "index": 96,
+    "index": 115,
     "guid": "0c0141d8-7c05-11f1-ac29-6b187a4bef2f",
     "title": "Fun Facts About Salvador Dalí",
     "topic": "Salvador Dalí",
@@ -6057,7 +7447,7 @@
     ]
   },
   {
-    "index": 97,
+    "index": 116,
     "guid": "b64723e0-7b3a-11f1-8bcd-13d29ced09fc",
     "title": "Fun Facts About Microwaves",
     "topic": "Microwaves",
@@ -6115,7 +7505,7 @@
     ]
   },
   {
-    "index": 98,
+    "index": 117,
     "guid": "044abc94-7a84-11f1-9b7a-f356d741f314",
     "title": "Fun Facts About Ecological Comeback Stories",
     "topic": "Ecological Comeback Stories",
@@ -6173,7 +7563,7 @@
     ]
   },
   {
-    "index": 99,
+    "index": 118,
     "guid": "01336aae-79af-11f1-bf6f-6b51ab08e795",
     "title": "Fun Facts About Garden Gnomes",
     "topic": "Garden Gnomes",
@@ -6231,7 +7621,7 @@
     ]
   },
   {
-    "index": 100,
+    "index": 119,
     "guid": "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
     "title": "Fun Facts About Neuschwanstein Castle",
     "topic": "Neuschwanstein Castle",
@@ -6295,7 +7685,7 @@
     ]
   },
   {
-    "index": 101,
+    "index": 120,
     "guid": "6c4891a4-7683-11f1-b812-936d17271caf",
     "title": "Fun Facts About Owls",
     "topic": "Owls",
@@ -6346,14 +7736,14 @@
       "cueSeconds": 305
     },
     "relatedGuids": [
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
       "30814f86-4668-11f0-8198-8b9ec6d3dceb",
       "c41c0b9c-4431-11f1-aa54-6335646db2a0",
-      "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
-      "aef02754-b613-11f1-b473-23d80fe7004c"
+      "bf6fcd96-3f80-11f1-b033-9f8516c5c273"
     ]
   },
   {
-    "index": 102,
+    "index": 121,
     "guid": "728c6bc8-75b9-11f1-871f-ef854a7daaac",
     "title": "Fun Facts About the Bass",
     "topic": "The Bass",
@@ -6411,7 +7801,7 @@
     ]
   },
   {
-    "index": 103,
+    "index": 122,
     "guid": "22fc4032-74ed-11f1-b03f-17b7946e65de",
     "title": "Fun Facts About Beetles",
     "topic": "Beetles",
@@ -6469,7 +7859,7 @@
     ]
   },
   {
-    "index": 104,
+    "index": 123,
     "guid": "e7752f38-7424-11f1-87da-03485dda1738",
     "title": "Fun Facts About Peanut Butter",
     "topic": "Peanut Butter",
@@ -6527,7 +7917,7 @@
     ]
   },
   {
-    "index": 105,
+    "index": 124,
     "guid": "70de6810-7354-11f1-bfa6-635e93d60922",
     "title": "Fun Facts About the Washington Monument",
     "topic": "The Washington Monument",
@@ -6586,12 +7976,12 @@
     "relatedGuids": [
       "aa438e88-0adf-11f1-bcf4-f305c952aeec",
       "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "55cffc9a-fed4-11f0-9580-4be1332516f5",
-      "c9f4acc8-1c5e-11f0-ae24-635fb96995bc"
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
+      "55cffc9a-fed4-11f0-9580-4be1332516f5"
     ]
   },
   {
-    "index": 106,
+    "index": 125,
     "guid": "cb5f6abc-7112-11f1-85cd-93ac618dc6e2",
     "title": "Fun Facts About NeeDoh",
     "topic": "NeeDoh",
@@ -6650,7 +8040,7 @@
     ]
   },
   {
-    "index": 107,
+    "index": 126,
     "guid": "891b6bfe-702e-11f1-b4a8-f3f3d67d9466",
     "title": "Fun Facts About Crows",
     "topic": "Crows",
@@ -6702,13 +8092,13 @@
     },
     "relatedGuids": [
       "9e797492-4f3f-11f1-b247-cbb1f48372f3",
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
       "782d50d8-870c-11f1-b039-4ff0556f345d",
-      "5e8e96a8-9b72-11f1-8917-3308a64a462c",
-      "7f86f32a-27e4-11f1-978f-832b48c7200e"
+      "5e8e96a8-9b72-11f1-8917-3308a64a462c"
     ]
   },
   {
-    "index": 108,
+    "index": 127,
     "guid": "c7bc4ca0-6f6d-11f1-a2ee-9bca4a6d87d8",
     "title": "Fun Facts About Emperor Norton",
     "topic": "Emperor Norton",
@@ -6766,7 +8156,7 @@
     ]
   },
   {
-    "index": 109,
+    "index": 128,
     "guid": "5e51172e-6ea9-11f1-b0fb-d7b20aab3a70",
     "title": "Fun Facts About Pistachios",
     "topic": "Pistachios",
@@ -6824,7 +8214,7 @@
     ]
   },
   {
-    "index": 110,
+    "index": 129,
     "guid": "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
     "title": "Fun Facts About Pitch Lake",
     "topic": "Pitch Lake",
@@ -6889,7 +8279,7 @@
     ]
   },
   {
-    "index": 111,
+    "index": 130,
     "guid": "47e8e23e-6b8c-11f1-aa54-3f59d5f226b5",
     "title": "Fun Facts About Barack Obama",
     "topic": "Barack Obama",
@@ -6947,7 +8337,7 @@
     ]
   },
   {
-    "index": 112,
+    "index": 131,
     "guid": "ea1caeca-6abd-11f1-b2fd-e3f37912a52d",
     "title": "Fun Facts About the World Cup",
     "topic": "The World Cup",
@@ -7001,11 +8391,11 @@
       "f5330c9e-5eee-11f1-99c0-5f9053a5a8b8",
       "aa438e88-0adf-11f1-bcf4-f305c952aeec",
       "3a40ac0e-0546-11f1-9ab6-db03c6e1a481",
-      "7ffb394a-b473-11f0-a998-377d51e0d977"
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75"
     ]
   },
   {
-    "index": 113,
+    "index": 132,
     "guid": "cc4f47fe-69f5-11f1-b7e2-efbafcb4abd6",
     "title": "Fun Facts About Minecraft",
     "topic": "Minecraft",
@@ -7063,7 +8453,7 @@
     ]
   },
   {
-    "index": 114,
+    "index": 133,
     "guid": "cd7bacde-68ed-11f1-a7eb-177d2305e400",
     "title": "Fun Facts About Lions",
     "topic": "Lions",
@@ -7126,7 +8516,7 @@
     ]
   },
   {
-    "index": 115,
+    "index": 134,
     "guid": "040b927e-6861-11f1-a913-e7d53aa26b43",
     "title": "Fun Facts About the Galapagos Islands",
     "topic": "The Galapagos Islands",
@@ -7183,13 +8573,13 @@
     },
     "relatedGuids": [
       "b9beff1a-1907-11f1-83bc-b39412dc19e9",
+      "5ea1182a-ec60-11f1-bdea-4faf27402df4",
       "7d4d307e-6506-11f1-a319-cfc84a33d94f",
-      "51e7815c-78e6-11f1-9e7e-f3f2eea18634",
-      "2934ec64-7e62-11f1-8f83-1f058129a137"
+      "51e7815c-78e6-11f1-9e7e-f3f2eea18634"
     ]
   },
   {
-    "index": 116,
+    "index": 135,
     "guid": "fda9e578-6600-11f1-895f-9b92ce7d720f",
     "title": "Fun Facts About Jelly Beans",
     "topic": "Jelly Beans",
@@ -7247,7 +8637,7 @@
     ]
   },
   {
-    "index": 117,
+    "index": 136,
     "guid": "7d4d307e-6506-11f1-a319-cfc84a33d94f",
     "title": "Fun Facts About Antigua",
     "topic": "Antigua",
@@ -7310,7 +8700,7 @@
     ]
   },
   {
-    "index": 118,
+    "index": 137,
     "guid": "47eb7d14-6470-11f1-9abd-37cca8687e38",
     "title": "Fun Facts About Units of Measurement",
     "topic": "Units of Measurement",
@@ -7368,7 +8758,7 @@
     ]
   },
   {
-    "index": 119,
+    "index": 138,
     "guid": "c20514c8-63aa-11f1-af68-d78cfee0c6e1",
     "title": "Fun Facts About Claude Shannon",
     "topic": "Claude Shannon",
@@ -7427,7 +8817,7 @@
     ]
   },
   {
-    "index": 120,
+    "index": 139,
     "guid": "179acbc6-6211-11f1-8c9f-ebf81f2648a6",
     "title": "Fun Facts About Manga",
     "topic": "Manga",
@@ -7485,7 +8875,7 @@
     ]
   },
   {
-    "index": 121,
+    "index": 140,
     "guid": "16e03892-6036-11f1-bd81-83447fbd4925",
     "title": "Fun Facts About Hershey",
     "topic": "Hershey",
@@ -7538,13 +8928,13 @@
     },
     "relatedGuids": [
       "cda6d9d2-ee94-11f0-a07c-ebf11f96dc76",
+      "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
       "9581b5d6-cb3f-11f0-8310-53189d42368b",
-      "c4056798-4a4f-11f0-b461-ff6e59c30f75",
-      "d8bbef5e-39dd-11f0-933f-6f49fa2e8f10"
+      "c4056798-4a4f-11f0-b461-ff6e59c30f75"
     ]
   },
   {
-    "index": 122,
+    "index": 141,
     "guid": "f5330c9e-5eee-11f1-99c0-5f9053a5a8b8",
     "title": "Fun Facts About Guinness World Records",
     "topic": "Guinness World Records",
@@ -7602,7 +8992,7 @@
     ]
   },
   {
-    "index": 123,
+    "index": 142,
     "guid": "a9648b22-5eed-11f1-bad6-9711e51c23f9",
     "title": "Fun Facts About Macaroni and Cheese",
     "topic": "Macaroni and Cheese",
@@ -7660,7 +9050,7 @@
     ]
   },
   {
-    "index": 124,
+    "index": 143,
     "guid": "c8fb967e-5e02-11f1-9795-eb2748808876",
     "title": "Fun Facts About Franz Liszt and Lisztomania",
     "topic": "Franz Liszt and Lisztomania",
@@ -7719,7 +9109,7 @@
     ]
   },
   {
-    "index": 125,
+    "index": 144,
     "guid": "e1938252-5d56-11f1-a1ff-6f60f899cb21",
     "title": "Fun Facts About Niagra Falls",
     "topic": "Niagra Falls",
@@ -7777,13 +9167,13 @@
     },
     "relatedGuids": [
       "2a105efa-ded7-11f0-89e1-ef73a157c2e1",
+      "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
       "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
-      "7d4d307e-6506-11f1-a319-cfc84a33d94f",
-      "9a42c014-6dd9-11f1-8326-3fc29ccb66c0"
+      "7d4d307e-6506-11f1-a319-cfc84a33d94f"
     ]
   },
   {
-    "index": 126,
+    "index": 145,
     "guid": "8741c7f4-5acd-11f1-be9e-ffc6c330d5e1",
     "title": "Fun Facts About Ninjas",
     "topic": "Ninjas",
@@ -7846,7 +9236,7 @@
     ]
   },
   {
-    "index": 127,
+    "index": 146,
     "guid": "513874fa-5a2d-11f1-a419-875714c07ec5",
     "title": "Fun Facts About Common Expressions",
     "topic": "Common Expressions",
@@ -7899,12 +9289,12 @@
     "relatedGuids": [
       "6c8b7fb6-d33d-11f1-8a05-a340c407d946",
       "b67dc146-bce1-11f1-8474-3369f27944d2",
-      "ea1caeca-6abd-11f1-b2fd-e3f37912a52d",
-      "6bb80b84-8c86-11f1-84bb-2f42c61be35b"
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+      "ea1caeca-6abd-11f1-b2fd-e3f37912a52d"
     ]
   },
   {
-    "index": 128,
+    "index": 147,
     "guid": "330dd560-595b-11f1-8e45-8ff70481616d",
     "title": "Fun Facts About Solar Power",
     "topic": "Solar Power",
@@ -7962,7 +9352,7 @@
     ]
   },
   {
-    "index": 129,
+    "index": 148,
     "guid": "8fac6e20-589e-11f1-9952-e732207440bf",
     "title": "Fun Facts About Pancakes",
     "topic": "Pancakes",
@@ -8021,7 +9411,7 @@
     ]
   },
   {
-    "index": 130,
+    "index": 149,
     "guid": "48ab5552-57e7-11f1-a0c3-3742e5d4b1d7",
     "title": "Fun Facts About the Marine Corps War Memorial",
     "topic": "The Marine Corps War Memorial",
@@ -8079,7 +9469,7 @@
     ]
   },
   {
-    "index": 131,
+    "index": 150,
     "guid": "c3bf78b6-5587-11f1-994b-834d0c09938c",
     "title": "Fun Facts About Donuts",
     "topic": "Donuts",
@@ -8137,7 +9527,7 @@
     ]
   },
   {
-    "index": 132,
+    "index": 151,
     "guid": "9f141580-54b5-11f1-a593-bf7f0dc19c5b",
     "title": "Fun Facts About Lord of the Flies",
     "topic": "Lord of the Flies",
@@ -8195,7 +9585,7 @@
     ]
   },
   {
-    "index": 133,
+    "index": 152,
     "guid": "bf97099c-53f8-11f1-a8f1-a769e23979a8",
     "title": "Fun Facts About the Great Stupa at Sanchi",
     "topic": "The Great Stupa at Sanchi",
@@ -8258,7 +9648,7 @@
     ]
   },
   {
-    "index": 134,
+    "index": 153,
     "guid": "b6ee08a8-5327-11f1-b718-b34545514c3d",
     "title": "Fun Facts About Ants",
     "topic": "Ants",
@@ -8316,7 +9706,7 @@
     ]
   },
   {
-    "index": 135,
+    "index": 154,
     "guid": "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
     "title": "Fun Facts About Sailing Stones of Death Valley",
     "topic": "Sailing Stones of Death Valley",
@@ -8327,7 +9717,8 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-sailing-stones-of-death-valley/id1810507693?i=1000768356689&uo=4",
     "primaryCategory": "Geography",
     "categories": [
-      "Geography"
+      "Geography",
+      "Science"
     ],
     "legacyCategory": "Geography",
     "cueSeconds": 325,
@@ -8352,12 +9743,12 @@
       "per",
       "boulders",
       "across",
+      "science",
       "using",
       "gps",
       "equipped",
       "rocks",
-      "scientists",
-      "caught"
+      "scientists"
     ],
     "trivia": {
       "question": "Researchers finally solved the century-old mystery of Death Valley's 'sailing stones' in 2014, discovering that heavy boulders glide across Racetrack Playa when light breezes push what against them?",
@@ -8372,14 +9763,14 @@
       "cueSeconds": 325
     },
     "relatedGuids": [
-      "ab34b6d0-a4e2-11f1-a69b-bf73b421537a",
-      "2934ec64-7e62-11f1-8f83-1f058129a137",
-      "a115c3ca-e9d9-11f0-a00c-e7cf082dfc19",
-      "2a105efa-ded7-11f0-89e1-ef73a157c2e1"
+      "2a105efa-ded7-11f0-89e1-ef73a157c2e1",
+      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158",
+      "e1938252-5d56-11f1-a1ff-6f60f899cb21",
+      "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099"
     ]
   },
   {
-    "index": 136,
+    "index": 155,
     "guid": "669a8018-4ff6-11f1-82a5-7bd0dff58d16",
     "title": "Fun Facts About Sushi",
     "topic": "Sushi",
@@ -8432,12 +9823,12 @@
     "relatedGuids": [
       "c3bf78b6-5587-11f1-994b-834d0c09938c",
       "a9648b22-5eed-11f1-bad6-9711e51c23f9",
-      "e3a69db0-2f97-11f0-b04c-1b55f5831e19",
-      "8fac6e20-589e-11f1-9952-e732207440bf"
+      "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+      "e3a69db0-2f97-11f0-b04c-1b55f5831e19"
     ]
   },
   {
-    "index": 137,
+    "index": 156,
     "guid": "9e797492-4f3f-11f1-b247-cbb1f48372f3",
     "title": "Fun Facts About Otters",
     "topic": "Otters",
@@ -8491,12 +9882,12 @@
     "relatedGuids": [
       "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
       "983d2770-7ffc-11f1-9b3d-77f286a3381c",
-      "891b6bfe-702e-11f1-b4a8-f3f3d67d9466",
-      "7de42778-8c79-11f1-888d-eb2f93f461d2"
+      "441c77e2-f381-11f1-a267-93679e603a32",
+      "891b6bfe-702e-11f1-b4a8-f3f3d67d9466"
     ]
   },
   {
-    "index": 138,
+    "index": 157,
     "guid": "ab6d3390-4da1-11f1-af33-5b887fa18808",
     "title": "Fun Facts About Poop",
     "topic": "Poop",
@@ -8555,7 +9946,7 @@
     ]
   },
   {
-    "index": 139,
+    "index": 158,
     "guid": "1485da7c-4d9c-11f1-a352-cfcc2a8c71c7",
     "title": "Fun Facts About Dark Matter",
     "topic": "Dark Matter",
@@ -8614,7 +10005,7 @@
     ]
   },
   {
-    "index": 140,
+    "index": 159,
     "guid": "e2832040-4ce5-11f1-a4d9-0360c2711759",
     "title": "Fun Facts About Mount Roraima",
     "topic": "Mount Roraima",
@@ -8677,7 +10068,7 @@
     ]
   },
   {
-    "index": 141,
+    "index": 160,
     "guid": "d151e30e-4a85-11f1-988c-e7d4b327db2a",
     "title": "Fun Facts About Mother's Day",
     "topic": "Mother's Day",
@@ -8729,13 +10120,13 @@
     },
     "relatedGuids": [
       "b2db3826-d0be-11f0-bde5-bf66439e7cf8",
+      "f9a47a00-f445-11f1-b641-2f5d7da3261e",
       "2e3a7d46-3eb1-11f1-8a10-8b93d4407854",
-      "80c6716c-a327-11f0-a927-bb5ece716053",
-      "f2feec38-4282-11f0-b1b9-7bc6395bfe25"
+      "80c6716c-a327-11f0-a927-bb5ece716053"
     ]
   },
   {
-    "index": 142,
+    "index": 161,
     "guid": "405f4734-49b7-11f1-8d18-5fc222e266b4",
     "title": "Fun Facts About Nikola Tesla",
     "topic": "Nikola Tesla",
@@ -8793,7 +10184,7 @@
     ]
   },
   {
-    "index": 143,
+    "index": 162,
     "guid": "e12b3e68-48e8-11f1-9541-17811d45fdbf",
     "title": "Fun Facts About Vacuums",
     "topic": "Vacuums",
@@ -8852,7 +10243,7 @@
     ]
   },
   {
-    "index": 144,
+    "index": 163,
     "guid": "bf971a76-4828-11f1-8728-a30ae855506d",
     "title": "Fun Facts About Tacos",
     "topic": "Tacos",
@@ -8905,14 +10296,14 @@
       "cueSeconds": 210
     },
     "relatedGuids": [
+      "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+      "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
       "8fac6e20-589e-11f1-9952-e732207440bf",
-      "fdad519c-80c0-11f1-b83d-2b81ce9f80ac",
-      "e3a69db0-2f97-11f0-b04c-1b55f5831e19",
-      "56106ec0-b9f0-11f0-ada6-7bac8dd38bc4"
+      "fdad519c-80c0-11f1-b83d-2b81ce9f80ac"
     ]
   },
   {
-    "index": 145,
+    "index": 164,
     "guid": "47c18cb2-475a-11f1-a6ac-8ff23ff79194",
     "title": "Fun Facts About Star Wars",
     "topic": "Star Wars",
@@ -8970,7 +10361,7 @@
     ]
   },
   {
-    "index": 146,
+    "index": 165,
     "guid": "ac0c2a1c-4500-11f1-8635-c35308afe889",
     "title": "Fun Facts About Pugs",
     "topic": "Pugs",
@@ -9028,7 +10419,7 @@
     ]
   },
   {
-    "index": 147,
+    "index": 166,
     "guid": "c41c0b9c-4431-11f1-aa54-6335646db2a0",
     "title": "Fun Facts About Manatees",
     "topic": "Manatees",
@@ -9081,12 +10472,12 @@
     "relatedGuids": [
       "983d2770-7ffc-11f1-9b3d-77f286a3381c",
       "782d50d8-870c-11f1-b039-4ff0556f345d",
-      "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
-      "9e797492-4f3f-11f1-b247-cbb1f48372f3"
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+      "bf6fcd96-3f80-11f1-b033-9f8516c5c273"
     ]
   },
   {
-    "index": 148,
+    "index": 167,
     "guid": "c3a5a3b8-429b-11f1-9f56-d3e324bc8e7f",
     "title": "Fun Facts About Potato Chips",
     "topic": "Potato Chips",
@@ -9144,7 +10535,7 @@
     ]
   },
   {
-    "index": 149,
+    "index": 168,
     "guid": "8a48b05c-429a-11f1-91da-8f09f9a3e5b3",
     "title": "Fun Facts About Anniversaries",
     "topic": "Anniversaries",
@@ -9202,7 +10593,7 @@
     ]
   },
   {
-    "index": 150,
+    "index": 169,
     "guid": "a2c71db4-41d5-11f1-81cf-5b8d2ef5c671",
     "title": "Fun Facts About the Tower of London",
     "topic": "The Tower of London",
@@ -9265,7 +10656,7 @@
     ]
   },
   {
-    "index": 151,
+    "index": 170,
     "guid": "bf6fcd96-3f80-11f1-b033-9f8516c5c273",
     "title": "Fun Facts About Sea Jellies (Jellyfish)",
     "topic": "Sea Jellies (Jellyfish)",
@@ -9325,7 +10716,7 @@
     ]
   },
   {
-    "index": 152,
+    "index": 171,
     "guid": "2e3a7d46-3eb1-11f1-8a10-8b93d4407854",
     "title": "Fun Facts About Golf",
     "topic": "Golf",
@@ -9383,7 +10774,7 @@
     ]
   },
   {
-    "index": 153,
+    "index": 172,
     "guid": "8c3e42a8-3df1-11f1-9b84-9332fd4f497a",
     "title": "Fun Facts About Diamonds",
     "topic": "Diamonds",
@@ -9441,7 +10832,7 @@
     ]
   },
   {
-    "index": 154,
+    "index": 173,
     "guid": "34d87954-3d2c-11f1-ad73-176735c7d93b",
     "title": "Fun Facts About Abraham Lincoln",
     "topic": "Abraham Lincoln",
@@ -9499,7 +10890,7 @@
     ]
   },
   {
-    "index": 155,
+    "index": 174,
     "guid": "73b0df5a-3c09-11f1-b5fd-233b566dc133",
     "title": "Fun Facts About Yellowstone",
     "topic": "Yellowstone",
@@ -9562,7 +10953,7 @@
     ]
   },
   {
-    "index": 156,
+    "index": 175,
     "guid": "3c14caf6-3a07-11f1-9ed8-9b8d28a07152",
     "title": "Fun Facts About Pretzels",
     "topic": "Pretzels",
@@ -9620,7 +11011,7 @@
     ]
   },
   {
-    "index": 157,
+    "index": 176,
     "guid": "ff273256-3933-11f1-bdfe-eb9c8c610264",
     "title": "Fun Facts About the Mona Lisa",
     "topic": "The Mona Lisa",
@@ -9678,7 +11069,7 @@
     ]
   },
   {
-    "index": 158,
+    "index": 177,
     "guid": "6cbc9c60-386d-11f1-a0d4-8710f30b6649",
     "title": "Fun Facts About Barbie",
     "topic": "Barbie",
@@ -9736,7 +11127,7 @@
     ]
   },
   {
-    "index": 159,
+    "index": 178,
     "guid": "25964cc0-37a3-11f1-b474-c36cd34e0cbc",
     "title": "Fun Facts About Your Hair",
     "topic": "Your Hair",
@@ -9794,7 +11185,7 @@
     ]
   },
   {
-    "index": 160,
+    "index": 179,
     "guid": "f45abb56-36a2-11f1-aa8c-e7a52c0442ce",
     "title": "Fun Facts About Mount Everest",
     "topic": "Mount Everest",
@@ -9857,7 +11248,7 @@
     ]
   },
   {
-    "index": 161,
+    "index": 180,
     "guid": "637447c2-3483-11f1-b8a6-8b7af457f998",
     "title": "Fun Facts About Hamburgers",
     "topic": "Hamburgers",
@@ -9915,7 +11306,7 @@
     ]
   },
   {
-    "index": 162,
+    "index": 181,
     "guid": "85d926c0-33c0-11f1-928f-a3778d5e17c2",
     "title": "Fun Facts About Gardening",
     "topic": "Gardening",
@@ -9973,7 +11364,7 @@
     ]
   },
   {
-    "index": 163,
+    "index": 182,
     "guid": "6235e1ac-32f5-11f1-a0cf-eb333711fcae",
     "title": "Fun Facts About Fire",
     "topic": "Fire",
@@ -10031,7 +11422,7 @@
     ]
   },
   {
-    "index": 164,
+    "index": 183,
     "guid": "6458ef0a-3229-11f1-9a52-7f1ecb094194",
     "title": "Fun Facts About Pandas",
     "topic": "Pandas",
@@ -10094,7 +11485,7 @@
     ]
   },
   {
-    "index": 165,
+    "index": 184,
     "guid": "40d5af30-30ff-11f1-bc00-872cbdf494b0",
     "title": "Fun Facts About Ryoan-ji",
     "topic": "Ryoan-ji",
@@ -10157,7 +11548,7 @@
     ]
   },
   {
-    "index": 166,
+    "index": 185,
     "guid": "d1ee0382-2f01-11f1-be9a-dfe988e442f3",
     "title": "Fun Facts About King Tut",
     "topic": "King Tut",
@@ -10221,7 +11612,7 @@
     ]
   },
   {
-    "index": 167,
+    "index": 186,
     "guid": "d1140aa6-2e39-11f1-938f-7fb2c7459b89",
     "title": "Fun Facts About Paper Clips",
     "topic": "Paper Clips",
@@ -10273,14 +11664,14 @@
       "cueSeconds": 520
     },
     "relatedGuids": [
+      "940b54be-edfd-11f1-a148-53027a699e14",
       "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5",
       "6600d3de-a648-11f1-9525-17cbe42daf98",
-      "3865032a-732f-11f0-8fd1-db211e4b8bc2",
-      "0ac934d4-f031-11f0-abd7-57cc11e42148"
+      "3865032a-732f-11f0-8fd1-db211e4b8bc2"
     ]
   },
   {
-    "index": 168,
+    "index": 187,
     "guid": "6ab0b728-2d6c-11f1-baaa-ab0078f4210a",
     "title": "Fun Facts About Theodore Roosevelt",
     "topic": "Theodore Roosevelt",
@@ -10338,7 +11729,7 @@
     ]
   },
   {
-    "index": 169,
+    "index": 188,
     "guid": "f5c41df8-2ca6-11f1-bf91-d34bdc0e9454",
     "title": "Fun Facts About Meatloaf",
     "topic": "Meatloaf",
@@ -10396,7 +11787,7 @@
     ]
   },
   {
-    "index": 170,
+    "index": 189,
     "guid": "fdde9b9c-2bdb-11f1-ba30-5bba9ae2a7e1",
     "title": "Fun Facts About the Palace of Versailles",
     "topic": "The Palace of Versailles",
@@ -10459,7 +11850,7 @@
     ]
   },
   {
-    "index": 171,
+    "index": 190,
     "guid": "4c861436-2980-11f1-981e-db9edf41023c",
     "title": "Fun Facts About Mushrooms",
     "topic": "Mushrooms",
@@ -10517,7 +11908,7 @@
     ]
   },
   {
-    "index": 172,
+    "index": 191,
     "guid": "7f86f32a-27e4-11f1-978f-832b48c7200e",
     "title": "Fun Facts About Butterflies",
     "topic": "Butterflies",
@@ -10576,7 +11967,7 @@
     ]
   },
   {
-    "index": 173,
+    "index": 192,
     "guid": "3912ad44-272b-11f1-b6b4-e7129716550a",
     "title": "Fun Facts About Satellites",
     "topic": "Satellites",
@@ -10634,7 +12025,7 @@
     ]
   },
   {
-    "index": 174,
+    "index": 193,
     "guid": "a248144a-2706-11f1-862c-3bbc8fc176ff",
     "title": "Fun Facts About Tikal",
     "topic": "Tikal",
@@ -10697,7 +12088,7 @@
     ]
   },
   {
-    "index": 175,
+    "index": 194,
     "guid": "dbe7bffe-2650-11f1-93a8-ff4cd090ee81",
     "title": "Fun Facts About Maracas",
     "topic": "Maracas",
@@ -10755,7 +12146,7 @@
     ]
   },
   {
-    "index": 176,
+    "index": 195,
     "guid": "7b2444d4-23ef-11f1-b34a-2b862e4f69e1",
     "title": "Fun Facts About the Dead Sea",
     "topic": "The Dead Sea",
@@ -10818,7 +12209,7 @@
     ]
   },
   {
-    "index": 177,
+    "index": 196,
     "guid": "c9eea28e-2337-11f1-af5b-a36f5fc4a71f",
     "title": "Fun Facts About Lobsters",
     "topic": "Lobsters",
@@ -10876,7 +12267,7 @@
     ]
   },
   {
-    "index": 178,
+    "index": 197,
     "guid": "b8dd92e4-225a-11f1-85a8-6b24a3e1f287",
     "title": "Fun Facts About March Madness",
     "topic": "March Madness",
@@ -10934,7 +12325,7 @@
     ]
   },
   {
-    "index": 179,
+    "index": 198,
     "guid": "79c208ac-2191-11f1-a204-7b11a9f8de61",
     "title": "Fun Facts About Shamrock Shakes",
     "topic": "Shamrock Shakes",
@@ -10992,7 +12383,7 @@
     ]
   },
   {
-    "index": 180,
+    "index": 199,
     "guid": "23a933ca-20d1-11f1-b5ce-a732bf4bf0e3",
     "title": "Fun Facts About Sabrina Gonzalez Pasterski",
     "topic": "Sabrina Gonzalez Pasterski",
@@ -11050,7 +12441,7 @@
     ]
   },
   {
-    "index": 181,
+    "index": 200,
     "guid": "4d157b14-1e8e-11f1-b5b7-8f7ee06902ed",
     "title": "Fun Facts About Pi",
     "topic": "Pi",
@@ -11109,7 +12500,7 @@
     ]
   },
   {
-    "index": 182,
+    "index": 201,
     "guid": "07baa420-1cec-11f1-b6be-7f9c5a118607",
     "title": "Fun Facts About AI",
     "topic": "AI",
@@ -11167,7 +12558,7 @@
     ]
   },
   {
-    "index": 183,
+    "index": 202,
     "guid": "1a47d35a-1cd4-11f1-93ca-bf30d1132208",
     "title": "Fun Facts About Showers",
     "topic": "Showers",
@@ -11221,13 +12612,13 @@
     },
     "relatedGuids": [
       "c4149632-b556-11f1-aa05-d78b7047b3c3",
+      "940b54be-edfd-11f1-a148-53027a699e14",
       "cb5f6abc-7112-11f1-85cd-93ac618dc6e2",
-      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "1a2eaa06-9461-11f1-91a1-7bd9a9e8d0c5"
+      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af"
     ]
   },
   {
-    "index": 184,
+    "index": 203,
     "guid": "d268dda8-1c11-11f1-a74e-5b1bd8d59267",
     "title": "Fun Facts About Mr. Rogers",
     "topic": "Mr. Rogers",
@@ -11285,7 +12676,7 @@
     ]
   },
   {
-    "index": 185,
+    "index": 204,
     "guid": "6bc854c8-1b50-11f1-bba8-df9485b901c9",
     "title": "Fun Facts About Lascaux Cave Art",
     "topic": "Lascaux Cave Art",
@@ -11349,7 +12740,7 @@
     ]
   },
   {
-    "index": 186,
+    "index": 205,
     "guid": "b9beff1a-1907-11f1-83bc-b39412dc19e9",
     "title": "Fun Facts About Stockholm, Sweden",
     "topic": "Stockholm, Sweden",
@@ -11412,7 +12803,7 @@
     ]
   },
   {
-    "index": 187,
+    "index": 206,
     "guid": "b89d3dc6-1831-11f1-90b7-7b218b1b880b",
     "title": "Fun Facts About Glitter",
     "topic": "Glitter",
@@ -11472,7 +12863,7 @@
     ]
   },
   {
-    "index": 188,
+    "index": 207,
     "guid": "ada0305a-175e-11f1-b400-ffd7fed83e4b",
     "title": "Fun Facts About History's Oddest Medical Treatments",
     "topic": "History's Oddest Medical Treatments",
@@ -11530,7 +12921,7 @@
     ]
   },
   {
-    "index": 189,
+    "index": 208,
     "guid": "5a222c92-16a2-11f1-bddf-979a75197b15",
     "title": "Fun Facts About Platypuses",
     "topic": "Platypuses",
@@ -11593,7 +12984,7 @@
     ]
   },
   {
-    "index": 190,
+    "index": 209,
     "guid": "90941bfa-15c6-11f1-a1c7-0bbd21acef0c",
     "title": "Fun Facts About The Palais Idéal",
     "topic": "The Palais Idéal",
@@ -11656,7 +13047,7 @@
     ]
   },
   {
-    "index": 191,
+    "index": 210,
     "guid": "c180efa6-1385-11f1-841c-db391ca08a64",
     "title": "Fun Facts About Dr Pepper",
     "topic": "Dr Pepper",
@@ -11709,12 +13100,12 @@
     "relatedGuids": [
       "6c6c04b2-70d6-11f0-b532-3f2feaf14411",
       "5aec29c2-c299-11f1-ba3a-0f22bccaaf51",
-      "79c208ac-2191-11f1-a204-7b11a9f8de61",
-      "4c861436-2980-11f1-981e-db9edf41023c"
+      "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+      "79c208ac-2191-11f1-a204-7b11a9f8de61"
     ]
   },
   {
-    "index": 192,
+    "index": 211,
     "guid": "8e2b1394-12b7-11f1-aeb2-67f0f9f53858",
     "title": "Fun Facts About Secret Living Spaces",
     "topic": "Secret Living Spaces",
@@ -11772,7 +13163,7 @@
     ]
   },
   {
-    "index": 193,
+    "index": 212,
     "guid": "860459be-11e0-11f1-bc10-ffff4e0abb46",
     "title": "Fun Facts About Frogs",
     "topic": "Frogs",
@@ -11823,14 +13214,14 @@
       "cueSeconds": 455
     },
     "relatedGuids": [
+      "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
       "c41c0b9c-4431-11f1-aa54-6335646db2a0",
       "176b768a-dbae-11f0-b4d4-47b49e42b363",
-      "dbe1a802-b077-11f0-8515-13ccdb4f9db2",
-      "983d2770-7ffc-11f1-9b3d-77f286a3381c"
+      "dbe1a802-b077-11f0-8515-13ccdb4f9db2"
     ]
   },
   {
-    "index": 194,
+    "index": 213,
     "guid": "e82c62c0-112d-11f1-8e16-832911096056",
     "title": "Fun Facts About Nerf",
     "topic": "Nerf",
@@ -11888,7 +13279,7 @@
     ]
   },
   {
-    "index": 195,
+    "index": 214,
     "guid": "9fa61106-1063-11f1-a413-4bf0b10d55bf",
     "title": "Fun Facts About the Australian Outback",
     "topic": "The Australian Outback",
@@ -11951,7 +13342,7 @@
     ]
   },
   {
-    "index": 196,
+    "index": 215,
     "guid": "d9848b52-0e09-11f1-b240-bf134dd2e82c",
     "title": "Fun Facts About Gold",
     "topic": "Gold",
@@ -12009,7 +13400,7 @@
     ]
   },
   {
-    "index": 197,
+    "index": 216,
     "guid": "a89d1b1a-0d43-11f1-be09-e743ddc09f50",
     "title": "Fun Facts About Silver",
     "topic": "Silver",
@@ -12067,7 +13458,7 @@
     ]
   },
   {
-    "index": 198,
+    "index": 217,
     "guid": "24f84eba-0c71-11f1-9269-d34d95bebd0b",
     "title": "Fun Facts About Bronze",
     "topic": "Bronze",
@@ -12125,7 +13516,7 @@
     ]
   },
   {
-    "index": 199,
+    "index": 218,
     "guid": "c4b9032c-0ba9-11f1-9737-e33a70fc7e4c",
     "title": "Fun Facts About Ski Mountaineering (Skimo)",
     "topic": "Ski Mountaineering (Skimo)",
@@ -12183,7 +13574,7 @@
     ]
   },
   {
-    "index": 200,
+    "index": 219,
     "guid": "aa438e88-0adf-11f1-bcf4-f305c952aeec",
     "title": "Fun Facts About Nordic Combined",
     "topic": "Nordic Combined",
@@ -12237,12 +13628,12 @@
     "relatedGuids": [
       "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
       "3a40ac0e-0546-11f1-9ab6-db03c6e1a481",
-      "e2a725a4-0a0e-11f1-938a-0f9d509db01a",
-      "c4b9032c-0ba9-11f1-9737-e33a70fc7e4c"
+      "2586cf7c-0498-11f1-93c9-4791e6339ddd",
+      "c6f27cea-022b-11f1-9304-8f98072752be"
     ]
   },
   {
-    "index": 201,
+    "index": 220,
     "guid": "e2a725a4-0a0e-11f1-938a-0f9d509db01a",
     "title": "Fun Facts About Ski Jumping",
     "topic": "Ski Jumping",
@@ -12300,7 +13691,7 @@
     ]
   },
   {
-    "index": 202,
+    "index": 221,
     "guid": "5701cec6-094d-11f1-a433-a3c4a972b9c9",
     "title": "Fun Facts About Skeleton",
     "topic": "Skeleton",
@@ -12358,7 +13749,7 @@
     ]
   },
   {
-    "index": 203,
+    "index": 222,
     "guid": "809286b6-0887-11f1-9e7f-9383e1257cbb",
     "title": "Fun Facts About Olympic Snowboarding",
     "topic": "Olympic Snowboarding",
@@ -12409,14 +13800,14 @@
       "cueSeconds": 600
     },
     "relatedGuids": [
-      "2586cf7c-0498-11f1-93c9-4791e6339ddd",
       "3148c4b2-daf1-11f0-b5ef-c74298f5ad03",
       "f2feec38-4282-11f0-b1b9-7bc6395bfe25",
-      "5701cec6-094d-11f1-a433-a3c4a972b9c9"
+      "5701cec6-094d-11f1-a433-a3c4a972b9c9",
+      "427176a8-07ba-11f1-bffe-7ba58b902272"
     ]
   },
   {
-    "index": 204,
+    "index": 223,
     "guid": "427176a8-07ba-11f1-bffe-7ba58b902272",
     "title": "Fun Facts About Freestyle Skiing",
     "topic": "Freestyle Skiing",
@@ -12474,7 +13865,7 @@
     ]
   },
   {
-    "index": 205,
+    "index": 224,
     "guid": "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
     "title": "Fun Facts About Alpine Skiing",
     "topic": "Alpine Skiing",
@@ -12527,13 +13918,13 @@
     },
     "relatedGuids": [
       "aa438e88-0adf-11f1-bcf4-f305c952aeec",
+      "c6f27cea-022b-11f1-9304-8f98072752be",
       "427176a8-07ba-11f1-bffe-7ba58b902272",
-      "3a40ac0e-0546-11f1-9ab6-db03c6e1a481",
-      "5701cec6-094d-11f1-a433-a3c4a972b9c9"
+      "3a40ac0e-0546-11f1-9ab6-db03c6e1a481"
     ]
   },
   {
-    "index": 206,
+    "index": 225,
     "guid": "85ba7740-0628-11f1-88ca-37f2afd9ae3e",
     "title": "Fun Facts About Luge",
     "topic": "Luge",
@@ -12591,7 +13982,7 @@
     ]
   },
   {
-    "index": 207,
+    "index": 226,
     "guid": "3a40ac0e-0546-11f1-9ab6-db03c6e1a481",
     "title": "Fun Facts About Cross Country Skiing",
     "topic": "Cross Country Skiing",
@@ -12649,7 +14040,7 @@
     ]
   },
   {
-    "index": 208,
+    "index": 227,
     "guid": "2586cf7c-0498-11f1-93c9-4791e6339ddd",
     "title": "Fun Facts About Speed Skating",
     "topic": "Speed Skating",
@@ -12660,7 +14051,8 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-speed-skating/id1810507693?i=1000748742951&uo=4",
     "primaryCategory": "History",
     "categories": [
-      "History"
+      "History",
+      "Science"
     ],
     "legacyCategory": "Pop Culture",
     "cueSeconds": 595,
@@ -12678,14 +14070,14 @@
       "pop",
       "culture",
       "history",
+      "science",
       "fastest",
       "human",
       "powered",
       "sport",
       "rink",
       "temperature",
-      "tuned",
-      "like"
+      "tuned"
     ],
     "trivia": {
       "question": "Why do Olympic speed skating technicians freeze the oval to a colder -9°C for long-distance races while keeping it warmer around -5°C for short sprints?",
@@ -12700,14 +14092,14 @@
       "cueSeconds": 595
     },
     "relatedGuids": [
-      "c786a7d6-03c9-11f1-a3c7-1f33f0e386d0",
-      "cceb0c90-0300-11f1-ad9f-23d022fbde11",
-      "9caaed34-ffc2-11f0-8470-7fd73bd641f5",
-      "809286b6-0887-11f1-9e7f-9383e1257cbb"
+      "c6f27cea-022b-11f1-9304-8f98072752be",
+      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
+      "aa438e88-0adf-11f1-bcf4-f305c952aeec",
+      "c786a7d6-03c9-11f1-a3c7-1f33f0e386d0"
     ]
   },
   {
-    "index": 209,
+    "index": 228,
     "guid": "c786a7d6-03c9-11f1-a3c7-1f33f0e386d0",
     "title": "Fun Facts About Biathlon",
     "topic": "Biathlon",
@@ -12765,7 +14157,7 @@
     ]
   },
   {
-    "index": 210,
+    "index": 229,
     "guid": "cceb0c90-0300-11f1-ad9f-23d022fbde11",
     "title": "Fun Facts About Hockey",
     "topic": "Hockey",
@@ -12823,7 +14215,7 @@
     ]
   },
   {
-    "index": 211,
+    "index": 230,
     "guid": "c6f27cea-022b-11f1-9304-8f98072752be",
     "title": "Fun Facts About Curling",
     "topic": "Curling",
@@ -12834,7 +14226,8 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
     "primaryCategory": "History",
     "categories": [
-      "History"
+      "History",
+      "Science"
     ],
     "legacyCategory": "Pop Culture",
     "cueSeconds": 310,
@@ -12855,11 +14248,11 @@
       "pop",
       "culture",
       "history",
+      "science",
       "nicknamed",
       "roarin",
       "game",
-      "rumble",
-      "pebbled"
+      "rumble"
     ],
     "trivia": {
       "question": "Nearly all competitive 44-pound curling stones are crafted from dense, water-resistant granite quarried on Ailsa Craig, an uninhabited island off the coast of which country?",
@@ -12874,14 +14267,14 @@
       "cueSeconds": 310
     },
     "relatedGuids": [
-      "85ba7740-0628-11f1-88ca-37f2afd9ae3e",
       "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "2e3a7d46-3eb1-11f1-8a10-8b93d4407854",
-      "43a00422-637d-11f0-8bda-674777cf3d49"
+      "2586cf7c-0498-11f1-93c9-4791e6339ddd",
+      "aa438e88-0adf-11f1-bcf4-f305c952aeec",
+      "85ba7740-0628-11f1-88ca-37f2afd9ae3e"
     ]
   },
   {
-    "index": 212,
+    "index": 231,
     "guid": "837f1d48-ffcd-11f0-ac97-2b07d60b3636",
     "title": "Fun Facts About Bobsleigh/Bobsled",
     "topic": "Bobsleigh/Bobsled",
@@ -12939,7 +14332,7 @@
     ]
   },
   {
-    "index": 213,
+    "index": 232,
     "guid": "9caaed34-ffc2-11f0-8470-7fd73bd641f5",
     "title": "Fun Facts About Figure Skating",
     "topic": "Figure Skating",
@@ -12997,7 +14390,7 @@
     ]
   },
   {
-    "index": 214,
+    "index": 233,
     "guid": "55cffc9a-fed4-11f0-9580-4be1332516f5",
     "title": "Fun Facts About the Winter Olympics",
     "topic": "The Winter Olympics",
@@ -13056,7 +14449,7 @@
     ]
   },
   {
-    "index": 215,
+    "index": 234,
     "guid": "327693a8-fd6c-11f0-a8e0-870b9f16f9d9",
     "title": "Fun Facts About Cookies",
     "topic": "Cookies",
@@ -13114,7 +14507,7 @@
     ]
   },
   {
-    "index": 216,
+    "index": 235,
     "guid": "405da45e-fc93-11f0-b892-97c5e15902ac",
     "title": "Fun Facts About Your Senses",
     "topic": "Your Senses",
@@ -13173,7 +14566,7 @@
     ]
   },
   {
-    "index": 217,
+    "index": 236,
     "guid": "31173c0a-fbfb-11f0-b084-dbe663a7cb89",
     "title": "Fun Facts About Chameleons",
     "topic": "Chameleons",
@@ -13231,7 +14624,7 @@
     ]
   },
   {
-    "index": 218,
+    "index": 237,
     "guid": "5dce0f78-fb22-11f0-a932-7bae3b86d1ee",
     "title": "Fun Facts About Paint",
     "topic": "Paint",
@@ -13289,7 +14682,7 @@
     ]
   },
   {
-    "index": 219,
+    "index": 238,
     "guid": "9b9242ea-fa5d-11f0-8b7e-27cf0edc92ba",
     "title": "Fun Facts About Asteroids",
     "topic": "Asteroids",
@@ -13348,7 +14741,7 @@
     ]
   },
   {
-    "index": 220,
+    "index": 239,
     "guid": "b66678a8-f804-11f0-96e9-c743ae888187",
     "title": "Fun Facts About Rhinoceroses",
     "topic": "Rhinoceroses",
@@ -13406,7 +14799,7 @@
     ]
   },
   {
-    "index": 221,
+    "index": 240,
     "guid": "089d280e-f70d-11f0-a612-2ff2120958fd",
     "title": "Fun Facts About Kindness",
     "topic": "Kindness",
@@ -13465,7 +14858,7 @@
     ]
   },
   {
-    "index": 222,
+    "index": 241,
     "guid": "4a3b82c4-f65e-11f0-bca2-e3ef516c63d2",
     "title": "Fun Facts About the Circulatory System",
     "topic": "The Circulatory System",
@@ -13524,7 +14917,7 @@
     ]
   },
   {
-    "index": 223,
+    "index": 242,
     "guid": "8b3c51d2-f5a4-11f0-9a01-a32935b8e796",
     "title": "Fun Facts About Stonehenge",
     "topic": "Stonehenge",
@@ -13587,7 +14980,7 @@
     ]
   },
   {
-    "index": 224,
+    "index": 243,
     "guid": "505a3aa6-f4ce-11f0-ae53-8bfa5c5dce84",
     "title": "Fun Facts About Martin Luther King Jr.",
     "topic": "Martin Luther King Jr.",
@@ -13645,7 +15038,7 @@
     ]
   },
   {
-    "index": 225,
+    "index": 244,
     "guid": "dc1517ba-f28e-11f0-93dc-532cf5e5454b",
     "title": "Fun Facts About the Chicago Bears",
     "topic": "The Chicago Bears",
@@ -13708,7 +15101,7 @@
     ]
   },
   {
-    "index": 226,
+    "index": 245,
     "guid": "f120bfca-f1a7-11f0-a1cf-571c78271b64",
     "title": "Fun Facts About Probability",
     "topic": "Probability",
@@ -13766,7 +15159,7 @@
     ]
   },
   {
-    "index": 227,
+    "index": 246,
     "guid": "6269fd54-f0ea-11f0-8632-3fbc2c8187e8",
     "title": "Fun Facts About Spiders",
     "topic": "Spiders",
@@ -13824,7 +15217,7 @@
     ]
   },
   {
-    "index": 228,
+    "index": 247,
     "guid": "0ac934d4-f031-11f0-abd7-57cc11e42148",
     "title": "Fun Facts About Radio",
     "topic": "Radio",
@@ -13883,7 +15276,7 @@
     ]
   },
   {
-    "index": 229,
+    "index": 248,
     "guid": "cda6d9d2-ee94-11f0-a07c-ebf11f96dc76",
     "title": "Fun Facts About Pompeii",
     "topic": "Pompeii",
@@ -13947,7 +15340,7 @@
     ]
   },
   {
-    "index": 230,
+    "index": 249,
     "guid": "58de95e0-ecfa-11f0-9280-cbf75fcdf67b",
     "title": "Fun Facts About Casio",
     "topic": "Casio",
@@ -14005,7 +15398,7 @@
     ]
   },
   {
-    "index": 231,
+    "index": 250,
     "guid": "7df1e8a2-ec35-11f0-b0b5-bb94266a7b63",
     "title": "Fun Facts About Your Digestive System",
     "topic": "Your Digestive System",
@@ -14064,7 +15457,7 @@
     ]
   },
   {
-    "index": 232,
+    "index": 251,
     "guid": "d1f99504-eb76-11f0-8a3e-fb0aecc0b7ea",
     "title": "Fun Facts About Giraffes",
     "topic": "Giraffes",
@@ -14127,7 +15520,7 @@
     ]
   },
   {
-    "index": 233,
+    "index": 252,
     "guid": "8bda36b8-ea91-11f0-909c-439134e26a7d",
     "title": "Fun Facts About Eggs",
     "topic": "Eggs",
@@ -14185,7 +15578,7 @@
     ]
   },
   {
-    "index": 234,
+    "index": 253,
     "guid": "a115c3ca-e9d9-11f0-a00c-e7cf082dfc19",
     "title": "Fun Facts About Mont Saint-Michel",
     "topic": "Mont Saint-Michel",
@@ -14248,7 +15641,7 @@
     ]
   },
   {
-    "index": 235,
+    "index": 254,
     "guid": "07f966cc-e783-11f0-8733-97351ba2e06b",
     "title": "Fun Facts About Mythology",
     "topic": "Mythology",
@@ -14299,14 +15692,14 @@
       "cueSeconds": 735
     },
     "relatedGuids": [
+      "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
       "ad437f9a-d569-11f0-9085-83870c220c09",
       "513874fa-5a2d-11f1-a419-875714c07ec5",
-      "49383732-6e82-11f0-8a27-2710733b8f63",
-      "f2feec38-4282-11f0-b1b9-7bc6395bfe25"
+      "49383732-6e82-11f0-8a27-2710733b8f63"
     ]
   },
   {
-    "index": 236,
+    "index": 255,
     "guid": "1b8cda0e-e6b9-11f0-aba6-17a8b3d90e05",
     "title": "Fun Facts About Dishwashers",
     "topic": "Dishwashers",
@@ -14364,7 +15757,7 @@
     ]
   },
   {
-    "index": 237,
+    "index": 256,
     "guid": "526cce6c-e5e7-11f0-a28d-3b509566a8ff",
     "title": "Fun Facts About Auld Lang Syne",
     "topic": "Auld Lang Syne",
@@ -14422,7 +15815,7 @@
     ]
   },
   {
-    "index": 238,
+    "index": 257,
     "guid": "ea22b52a-e51d-11f0-8598-ef472cd3f4cf",
     "title": "Fun Facts About Volcanoes",
     "topic": "Volcanoes",
@@ -14480,7 +15873,7 @@
     ]
   },
   {
-    "index": 239,
+    "index": 258,
     "guid": "457b417a-e457-11f0-a695-87fec92ca137",
     "title": "Fun Facts About the Alhambra",
     "topic": "The Alhambra",
@@ -14543,7 +15936,7 @@
     ]
   },
   {
-    "index": 240,
+    "index": 259,
     "guid": "620aeb68-e210-11f0-96c4-87d87f7623c1",
     "title": "Fun Facts About The Beatles",
     "topic": "The Beatles",
@@ -14601,7 +15994,7 @@
     ]
   },
   {
-    "index": 241,
+    "index": 260,
     "guid": "39b677fe-e13e-11f0-a0bd-17450c8c70af",
     "title": "Fun Facts About Christmas",
     "topic": "Christmas",
@@ -14660,7 +16053,7 @@
     ]
   },
   {
-    "index": 242,
+    "index": 261,
     "guid": "c11ab108-e06f-11f0-8241-072a9a8e55c7",
     "title": "Fun Facts About the Aurora Borealis/Northern Lights",
     "topic": "The Aurora Borealis/Northern Lights",
@@ -14724,7 +16117,7 @@
     ]
   },
   {
-    "index": 243,
+    "index": 262,
     "guid": "8c68fd80-dfb5-11f0-9987-f36b2375fe48",
     "title": "Fun Facts About Seinfeld",
     "topic": "Seinfeld",
@@ -14783,7 +16176,7 @@
     ]
   },
   {
-    "index": 244,
+    "index": 263,
     "guid": "2a105efa-ded7-11f0-89e1-ef73a157c2e1",
     "title": "Fun Facts About the Harbin International Ice and Snow Festival",
     "topic": "The Harbin International Ice and Snow Festival",
@@ -14840,14 +16233,14 @@
       "cueSeconds": 465
     },
     "relatedGuids": [
+      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158",
+      "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
       "e1938252-5d56-11f1-a1ff-6f60f899cb21",
-      "9a42c014-6dd9-11f1-8326-3fc29ccb66c0",
-      "e5f98e6c-c5da-11f1-a34a-4bdfd08d2099",
-      "9de3b214-d657-11f1-bd9f-f7b9da4252e0"
+      "5ce8f816-f829-11f1-923e-4b955165ae2e"
     ]
   },
   {
-    "index": 245,
+    "index": 264,
     "guid": "9a65ecd2-dbb8-11f0-9af8-2b2cde053158",
     "title": "Fun Facts About the North Pole",
     "topic": "The North Pole",
@@ -14858,7 +16251,8 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
     "primaryCategory": "Geography",
     "categories": [
-      "Geography"
+      "Geography",
+      "Science"
     ],
     "legacyCategory": "Geography",
     "cueSeconds": 615,
@@ -14880,6 +16274,7 @@
       "ocean",
       "warmer",
       "south",
+      "science",
       "unlike",
       "antarctica",
       "high",
@@ -14887,8 +16282,7 @@
       "consists",
       "drifting",
       "sea",
-      "floating",
-      "atop"
+      "floating"
     ],
     "trivia": {
       "question": "Why is the North Pole significantly warmer on average than the South Pole despite brutal -40°F winter temperatures?",
@@ -14905,12 +16299,12 @@
     "relatedGuids": [
       "de39e8ca-7bc6-11f0-a0f3-33f8563a147a",
       "2a105efa-ded7-11f0-89e1-ef73a157c2e1",
-      "d6d69c22-d701-11f0-bd6e-af4618a905f5",
-      "7b2444d4-23ef-11f1-b34a-2b862e4f69e1"
+      "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
+      "89a8b538-e156-11f1-b956-7b98132a01bb"
     ]
   },
   {
-    "index": 246,
+    "index": 265,
     "guid": "176b768a-dbae-11f0-b4d4-47b49e42b363",
     "title": "Fun Facts About Foxes",
     "topic": "Foxes",
@@ -14968,7 +16362,7 @@
     ]
   },
   {
-    "index": 247,
+    "index": 266,
     "guid": "3148c4b2-daf1-11f0-b5ef-c74298f5ad03",
     "title": "Fun Facts About Snowboarding",
     "topic": "Snowboarding",
@@ -15026,7 +16420,7 @@
     ]
   },
   {
-    "index": 248,
+    "index": 267,
     "guid": "385e0fc2-da20-11f0-904c-9f9c8f72d6ed",
     "title": "Fun Facts About Rocks",
     "topic": "Rocks",
@@ -15078,13 +16472,13 @@
     },
     "relatedGuids": [
       "d61e2728-ad7f-11f1-ab4a-63da8ff283f5",
+      "1ef9ccee-525a-11f1-bcbc-d73474ae8b0c",
       "029116a8-cbf4-11f0-883b-5b9ecc3613b3",
-      "bf245de8-b92f-11f0-84b4-c3e951dc94d4",
-      "85d926c0-33c0-11f1-928f-a3778d5e17c2"
+      "bf245de8-b92f-11f0-84b4-c3e951dc94d4"
     ]
   },
   {
-    "index": 249,
+    "index": 268,
     "guid": "9bb34596-d963-11f0-98f5-8bba58fbe42f",
     "title": "Fun Facts About Hanukkah",
     "topic": "Hanukkah",
@@ -15142,7 +16536,7 @@
     ]
   },
   {
-    "index": 250,
+    "index": 269,
     "guid": "d6d69c22-d701-11f0-bd6e-af4618a905f5",
     "title": "Fun Facts About the Oceans",
     "topic": "The Oceans",
@@ -15200,7 +16594,7 @@
     ]
   },
   {
-    "index": 251,
+    "index": 270,
     "guid": "03670392-d641-11f0-9260-377ae5e1c6bd",
     "title": "Fun Facts About Reindeer",
     "topic": "Reindeer",
@@ -15258,7 +16652,7 @@
     ]
   },
   {
-    "index": 252,
+    "index": 271,
     "guid": "ad437f9a-d569-11f0-9085-83870c220c09",
     "title": "Fun Facts About Mysterious History",
     "topic": "Mysterious History",
@@ -15311,13 +16705,13 @@
     },
     "relatedGuids": [
       "f2feec38-4282-11f0-b1b9-7bc6395bfe25",
+      "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
       "55cffc9a-fed4-11f0-9580-4be1332516f5",
-      "05e15fa4-06e9-11f1-b287-c70ea8d3d0af",
-      "aa438e88-0adf-11f1-bcf4-f305c952aeec"
+      "c6f27cea-022b-11f1-9304-8f98072752be"
     ]
   },
   {
-    "index": 253,
+    "index": 272,
     "guid": "1ba2360a-d4a9-11f0-981a-c34986ce68af",
     "title": "Fun Facts About Gingerbread",
     "topic": "Gingerbread",
@@ -15375,7 +16769,7 @@
     ]
   },
   {
-    "index": 254,
+    "index": 273,
     "guid": "31caaada-d3e5-11f0-9c24-8fa5be15c520",
     "title": "Fun Facts About the Nazca Lines",
     "topic": "The Nazca Lines",
@@ -15438,7 +16832,7 @@
     ]
   },
   {
-    "index": 255,
+    "index": 274,
     "guid": "0039b168-d18e-11f0-ab3e-c3ec4b79d3f3",
     "title": "Fun Facts About Home Alone",
     "topic": "Home Alone",
@@ -15496,7 +16890,7 @@
     ]
   },
   {
-    "index": 256,
+    "index": 275,
     "guid": "b2db3826-d0be-11f0-bde5-bf66439e7cf8",
     "title": "Fun Facts About Football",
     "topic": "Football",
@@ -15554,7 +16948,7 @@
     ]
   },
   {
-    "index": 257,
+    "index": 276,
     "guid": "fdc72846-cfe6-11f0-98d4-c79910a4256a",
     "title": "Fun Facts About Snow",
     "topic": "Snow",
@@ -15612,7 +17006,7 @@
     ]
   },
   {
-    "index": 258,
+    "index": 277,
     "guid": "ddce4a08-cf26-11f0-a587-1b897cae3ca7",
     "title": "Fun Facts About The Buddha (Sidhartha Gautama)",
     "topic": "The Buddha (Sidhartha Gautama)",
@@ -15670,7 +17064,7 @@
     ]
   },
   {
-    "index": 259,
+    "index": 278,
     "guid": "fcd04478-ce50-11f0-b023-f3e93e40766e",
     "title": "Fun Facts About Hot Cocoa",
     "topic": "Hot Cocoa",
@@ -15728,7 +17122,7 @@
     ]
   },
   {
-    "index": 260,
+    "index": 279,
     "guid": "029116a8-cbf4-11f0-883b-5b9ecc3613b3",
     "title": "Fun Facts About Coniferous Trees",
     "topic": "Coniferous Trees",
@@ -15786,7 +17180,7 @@
     ]
   },
   {
-    "index": 261,
+    "index": 280,
     "guid": "9581b5d6-cb3f-11f0-8310-53189d42368b",
     "title": "Fun Facts About Thanksgiving",
     "topic": "Thanksgiving",
@@ -15840,13 +17234,13 @@
     },
     "relatedGuids": [
       "d8bbef5e-39dd-11f0-933f-6f49fa2e8f10",
+      "5ec67bea-e870-11f1-817c-a3fd9dfb8ac6",
       "c4056798-4a4f-11f0-b461-ff6e59c30f75",
-      "303e66be-c046-11f0-b3ea-a7eb9637efd9",
-      "3183c142-a4b0-11f0-b809-277a55785ba6"
+      "bf8e1f52-e94f-11f1-b2be-03fc0e780d57"
     ]
   },
   {
-    "index": 262,
+    "index": 281,
     "guid": "9dbb4504-ca82-11f0-a644-c78dee8cf13e",
     "title": "Fun Facts About Parade Floats",
     "topic": "Parade Floats",
@@ -15904,7 +17298,7 @@
     ]
   },
   {
-    "index": 263,
+    "index": 282,
     "guid": "10db2da6-c9b6-11f0-8039-4fde61675f02",
     "title": "Fun Facts About Pies",
     "topic": "Pies",
@@ -15962,7 +17356,7 @@
     ]
   },
   {
-    "index": 264,
+    "index": 283,
     "guid": "45312a88-c8d5-11f0-91da-539fd3e95fb6",
     "title": "Fun Facts About Mountains",
     "topic": "Mountains",
@@ -16020,7 +17414,7 @@
     ]
   },
   {
-    "index": 265,
+    "index": 284,
     "guid": "20fcc486-c684-11f0-bcc7-23a545e439b4",
     "title": "Fun Facts About Archimedes",
     "topic": "Archimedes",
@@ -16078,7 +17472,7 @@
     ]
   },
   {
-    "index": 266,
+    "index": 285,
     "guid": "3ff91222-c5b2-11f0-b024-3b900b0ff67e",
     "title": "Fun Facts About Turtles",
     "topic": "Turtles",
@@ -16136,7 +17530,7 @@
     ]
   },
   {
-    "index": 267,
+    "index": 286,
     "guid": "392cf04e-c4ef-11f0-b632-578d9af7c361",
     "title": "Fun Facts About the International Space Station",
     "topic": "The International Space Station",
@@ -16194,7 +17588,7 @@
     ]
   },
   {
-    "index": 268,
+    "index": 287,
     "guid": "3dee0268-c426-11f0-9654-eb3ac3e6d2ad",
     "title": "Fun Facts About Chess",
     "topic": "Chess",
@@ -16252,7 +17646,7 @@
     ]
   },
   {
-    "index": 269,
+    "index": 288,
     "guid": "dce8dad0-c351-11f0-a850-13ef56b1dc16",
     "title": "Fun Facts About Dishes and Utensils",
     "topic": "Dishes and Utensils",
@@ -16310,7 +17704,7 @@
     ]
   },
   {
-    "index": 270,
+    "index": 289,
     "guid": "be86abce-c10f-11f0-ab80-4769a88270fa",
     "title": "Fun Facts About Venice, Italy",
     "topic": "Venice, Italy",
@@ -16373,7 +17767,7 @@
     ]
   },
   {
-    "index": 271,
+    "index": 290,
     "guid": "303e66be-c046-11f0-b3ea-a7eb9637efd9",
     "title": "Fun Facts About Pickles",
     "topic": "Pickles",
@@ -16431,7 +17825,7 @@
     ]
   },
   {
-    "index": 272,
+    "index": 291,
     "guid": "c4d8f5d0-bf76-11f0-b9ee-2b805a832f88",
     "title": "Fun Facts About Tardigrades",
     "topic": "Tardigrades",
@@ -16489,7 +17883,7 @@
     ]
   },
   {
-    "index": 273,
+    "index": 292,
     "guid": "c03d1524-beb3-11f0-b6c1-6b4bb550531d",
     "title": "Fun Facts About Military History",
     "topic": "Military History",
@@ -16547,7 +17941,7 @@
     ]
   },
   {
-    "index": 274,
+    "index": 293,
     "guid": "08fb3f7e-bde3-11f0-857a-3f4b2134ef08",
     "title": "Fun Facts About the Edmund Fitzgerald",
     "topic": "The Edmund Fitzgerald",
@@ -16610,7 +18004,7 @@
     ]
   },
   {
-    "index": 275,
+    "index": 294,
     "guid": "ab946720-bb8f-11f0-87dc-03e153c9de0e",
     "title": "Fun Facts About LEGO",
     "topic": "LEGO",
@@ -16668,7 +18062,7 @@
     ]
   },
   {
-    "index": 276,
+    "index": 295,
     "guid": "e97e0490-baba-11f0-9bd3-e7aabfa6637a",
     "title": "Fun Facts About Turkeys",
     "topic": "Turkeys",
@@ -16726,7 +18120,7 @@
     ]
   },
   {
-    "index": 277,
+    "index": 296,
     "guid": "56106ec0-b9f0-11f0-ada6-7bac8dd38bc4",
     "title": "Fun Facts About Neptune",
     "topic": "Neptune",
@@ -16785,7 +18179,7 @@
     ]
   },
   {
-    "index": 278,
+    "index": 297,
     "guid": "bf245de8-b92f-11f0-84b4-c3e951dc94d4",
     "title": "Fun Facts About Deciduous Trees",
     "topic": "Deciduous Trees",
@@ -16843,7 +18237,7 @@
     ]
   },
   {
-    "index": 279,
+    "index": 298,
     "guid": "fc5da7d8-b85c-11f0-a8dd-eb3603faad7d",
     "title": "Fun Facts About the Longmen Grottoes",
     "topic": "The Longmen Grottoes",
@@ -16906,7 +18300,7 @@
     ]
   },
   {
-    "index": 280,
+    "index": 299,
     "guid": "1d48464c-b5fb-11f0-8467-536a62447e77",
     "title": "Fun Facts About Halloween",
     "topic": "Halloween",
@@ -16964,7 +18358,7 @@
     ]
   },
   {
-    "index": 281,
+    "index": 300,
     "guid": "a175aa60-b540-11f0-8712-3f909ffba767",
     "title": "Fun Facts About Spirit Photography",
     "topic": "Spirit Photography",
@@ -17022,7 +18416,7 @@
     ]
   },
   {
-    "index": 282,
+    "index": 301,
     "guid": "7ffb394a-b473-11f0-a998-377d51e0d977",
     "title": "Fun Facts About Vampires",
     "topic": "Vampires",
@@ -17080,7 +18474,7 @@
     ]
   },
   {
-    "index": 283,
+    "index": 302,
     "guid": "80a01922-b39e-11f0-96fe-27270a6ebdad",
     "title": "Fun Facts About the Ouija Board",
     "topic": "The Ouija Board",
@@ -17138,7 +18532,7 @@
     ]
   },
   {
-    "index": 284,
+    "index": 303,
     "guid": "a318e2ec-b2d9-11f0-90b8-2303e75df81c",
     "title": "Fun Facts About Transylvania",
     "topic": "Transylvania",
@@ -17196,12 +18590,12 @@
     "relatedGuids": [
       "e35934d6-6b5f-11f0-8e13-6b754ed02c0b",
       "65e06426-975f-11f0-a46b-6b4efb1ccfef",
-      "9fa61106-1063-11f1-a413-4bf0b10d55bf",
-      "7b2444d4-23ef-11f1-b34a-2b862e4f69e1"
+      "e28074ca-5ae3-11f0-b309-7f18a9825456",
+      "9fa61106-1063-11f1-a413-4bf0b10d55bf"
     ]
   },
   {
-    "index": 285,
+    "index": 304,
     "guid": "dbe1a802-b077-11f0-8515-13ccdb4f9db2",
     "title": "Fun Facts About Squirrels",
     "topic": "Squirrels",
@@ -17259,7 +18653,7 @@
     ]
   },
   {
-    "index": 286,
+    "index": 305,
     "guid": "50e7e672-afb8-11f0-b439-63dcd16300eb",
     "title": "Fun Facts About Electricity",
     "topic": "Electricity",
@@ -17317,7 +18711,7 @@
     ]
   },
   {
-    "index": 287,
+    "index": 306,
     "guid": "9c1d9ec8-aee8-11f0-9916-3fe43595c63e",
     "title": "Fun Facts About Chili",
     "topic": "Chili",
@@ -17375,7 +18769,7 @@
     ]
   },
   {
-    "index": 288,
+    "index": 307,
     "guid": "a93a036c-ae2a-11f0-bd7d-cbf1720a17ca",
     "title": "Fun Facts About Sand",
     "topic": "Sand",
@@ -17433,7 +18827,7 @@
     ]
   },
   {
-    "index": 289,
+    "index": 308,
     "guid": "099db5da-ad60-11f0-8c08-4722978a5935",
     "title": "Fun Facts About The Great Barrier Reef",
     "topic": "The Great Barrier Reef",
@@ -17497,7 +18891,7 @@
     ]
   },
   {
-    "index": 290,
+    "index": 309,
     "guid": "df79ca30-ab04-11f0-897f-379a582666bb",
     "title": "Fun Facts About the Piano",
     "topic": "The Piano",
@@ -17555,7 +18949,7 @@
     ]
   },
   {
-    "index": 291,
+    "index": 310,
     "guid": "91053862-aa2d-11f0-80c2-bba1bc36e8a9",
     "title": "Fun Facts About Cells",
     "topic": "Cells",
@@ -17613,7 +19007,7 @@
     ]
   },
   {
-    "index": 292,
+    "index": 311,
     "guid": "4f353f42-a968-11f0-9e31-83da4fb62285",
     "title": "Fun Facts About Uranus",
     "topic": "Uranus",
@@ -17672,7 +19066,7 @@
     ]
   },
   {
-    "index": 293,
+    "index": 312,
     "guid": "d8b1bc54-a89c-11f0-8a4d-6fe249ae1549",
     "title": "Fun Facts About Bob Ross",
     "topic": "Bob Ross",
@@ -17731,7 +19125,7 @@
     ]
   },
   {
-    "index": 294,
+    "index": 313,
     "guid": "ee5a2a2a-a7d7-11f0-b85d-77025c6d73df",
     "title": "Fun Facts About Oak Island",
     "topic": "Oak Island",
@@ -17795,7 +19189,7 @@
     ]
   },
   {
-    "index": 295,
+    "index": 314,
     "guid": "6882d194-a58a-11f0-9871-ab7ecea6bf44",
     "title": "Fun Facts About Time",
     "topic": "Time",
@@ -17853,7 +19247,7 @@
     ]
   },
   {
-    "index": 296,
+    "index": 315,
     "guid": "3183c142-a4b0-11f0-b809-277a55785ba6",
     "title": "Fun Facts About Pumpkins",
     "topic": "Pumpkins",
@@ -17911,7 +19305,7 @@
     ]
   },
   {
-    "index": 297,
+    "index": 316,
     "guid": "a6dc86da-a3f3-11f0-a94c-db3c91e45e07",
     "title": "Fun Facts About Aristotle",
     "topic": "Aristotle",
@@ -17974,7 +19368,7 @@
     ]
   },
   {
-    "index": 298,
+    "index": 317,
     "guid": "80c6716c-a327-11f0-a927-bb5ece716053",
     "title": "Fun Facts About the Olmecs",
     "topic": "The Olmecs",
@@ -18037,7 +19431,7 @@
     ]
   },
   {
-    "index": 299,
+    "index": 318,
     "guid": "d8f4d9fc-a25d-11f0-9a71-4f7fbcbc5924",
     "title": "Fun Facts About Toilets",
     "topic": "Toilets",
@@ -18089,13 +19483,13 @@
     },
     "relatedGuids": [
       "1d48464c-b5fb-11f0-8467-536a62447e77",
+      "bf8e1f52-e94f-11f1-b2be-03fc0e780d57",
       "1e9a96a8-91d9-11f0-8c8d-e3a8e5777302",
-      "c7ab0516-4fd0-11f0-8fad-6febe60db8fb",
-      "fdea4492-41ad-11f0-a47c-a38dba339336"
+      "c7ab0516-4fd0-11f0-8fad-6febe60db8fb"
     ]
   },
   {
-    "index": 300,
+    "index": 319,
     "guid": "5e7e1986-a005-11f0-9fd5-c315195e6860",
     "title": "Fun Facts About Wild Crimes",
     "topic": "Wild Crimes",
@@ -18153,7 +19547,7 @@
     ]
   },
   {
-    "index": 301,
+    "index": 320,
     "guid": "7d7a5690-9f35-11f0-965a-3faa06737e65",
     "title": "Fun Facts About Koalas",
     "topic": "Koalas",
@@ -18216,7 +19610,7 @@
     ]
   },
   {
-    "index": 302,
+    "index": 321,
     "guid": "c743a530-9e70-11f0-82c1-43e28f2a1620",
     "title": "Fun Facts About Saturn",
     "topic": "Saturn",
@@ -18274,7 +19668,7 @@
     ]
   },
   {
-    "index": 303,
+    "index": 322,
     "guid": "7d6b46dc-9da5-11f0-a876-e775a0dda0d1",
     "title": "Fun Facts About Cake",
     "topic": "Cake",
@@ -18332,7 +19726,7 @@
     ]
   },
   {
-    "index": 304,
+    "index": 323,
     "guid": "760f2e96-9cd6-11f0-a09c-4b802c372db5",
     "title": "Fun Facts About The Great Wall of China",
     "topic": "The Great Wall of China",
@@ -18395,7 +19789,7 @@
     ]
   },
   {
-    "index": 305,
+    "index": 324,
     "guid": "54e743f4-9a86-11f0-b6e1-1b94cbdb9b6d",
     "title": "Fun Facts About Drums",
     "topic": "Drums",
@@ -18453,7 +19847,7 @@
     ]
   },
   {
-    "index": 306,
+    "index": 325,
     "guid": "2b7df176-99b8-11f0-816f-6ffc31c0fc77",
     "title": "Fun Facts About TV",
     "topic": "TV",
@@ -18511,7 +19905,7 @@
     ]
   },
   {
-    "index": 307,
+    "index": 326,
     "guid": "89e4cfde-98da-11f0-8d2f-2f3c854f1965",
     "title": "Fun Facts About Art in Unexpected Locations",
     "topic": "Art in Unexpected Locations",
@@ -18569,7 +19963,7 @@
     ]
   },
   {
-    "index": 308,
+    "index": 327,
     "guid": "c178b632-9825-11f0-a547-ab5ca272be6e",
     "title": "Fun Facts About Cats",
     "topic": "Cats",
@@ -18628,7 +20022,7 @@
     ]
   },
   {
-    "index": 309,
+    "index": 328,
     "guid": "65e06426-975f-11f0-a46b-6b4efb1ccfef",
     "title": "Fun Facts About Tokyo, Japan",
     "topic": "Tokyo, Japan",
@@ -18691,7 +20085,7 @@
     ]
   },
   {
-    "index": 310,
+    "index": 329,
     "guid": "310ec2de-94f7-11f0-b961-c3233d62e50d",
     "title": "Fun Facts About Soccer",
     "topic": "Soccer",
@@ -18749,7 +20143,7 @@
     ]
   },
   {
-    "index": 311,
+    "index": 330,
     "guid": "147bd93a-9430-11f0-844d-37f28ba18a5a",
     "title": "Fun Facts About Jupiter",
     "topic": "Jupiter",
@@ -18808,7 +20202,7 @@
     ]
   },
   {
-    "index": 312,
+    "index": 331,
     "guid": "fd0649ec-9363-11f0-835d-07342a0bf984",
     "title": "Fun Facts About Bananas",
     "topic": "Bananas",
@@ -18862,11 +20256,11 @@
       "4c861436-2980-11f1-981e-db9edf41023c",
       "e7752f38-7424-11f1-87da-03485dda1738",
       "d25998f0-9206-11f1-b216-cb5cb86a8948",
-      "7d6b46dc-9da5-11f0-a876-e775a0dda0d1"
+      "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf"
     ]
   },
   {
-    "index": 313,
+    "index": 332,
     "guid": "0697c34a-929d-11f0-92af-2328c239588c",
     "title": "Fun Facts About Dolly Parton",
     "topic": "Dolly Parton",
@@ -18925,7 +20319,7 @@
     ]
   },
   {
-    "index": 314,
+    "index": 333,
     "guid": "1e9a96a8-91d9-11f0-8c8d-e3a8e5777302",
     "title": "Fun Facts About Castles",
     "topic": "Castles",
@@ -18983,7 +20377,7 @@
     ]
   },
   {
-    "index": 315,
+    "index": 334,
     "guid": "7bfd7be8-8f78-11f0-a4ef-676c7558bcc9",
     "title": "100th Episode! Fun Facts About 100",
     "topic": "100th Episode! Fun Facts About 100",
@@ -19041,7 +20435,7 @@
     ]
   },
   {
-    "index": 316,
+    "index": 335,
     "guid": "7998fcf0-8eb1-11f0-93ac-a3c88a95519d",
     "title": "Fun Facts About Your Eyes",
     "topic": "Your Eyes",
@@ -19099,7 +20493,7 @@
     ]
   },
   {
-    "index": 317,
+    "index": 336,
     "guid": "4e7dac14-8dd0-11f0-a17b-bf8eef563aeb",
     "title": "Fun Facts About Mice",
     "topic": "Mice",
@@ -19157,7 +20551,7 @@
     ]
   },
   {
-    "index": 318,
+    "index": 337,
     "guid": "10457cce-8d2b-11f0-8905-0fc40aec80ab",
     "title": "Fun Facts About the Cello",
     "topic": "The Cello",
@@ -19215,7 +20609,7 @@
     ]
   },
   {
-    "index": 319,
+    "index": 338,
     "guid": "458bfa40-8c57-11f0-9d39-2305edf3a493",
     "title": "Fun Facts About the Grand Canyon",
     "topic": "The Grand Canyon",
@@ -19274,11 +20668,11 @@
       "6a4536ba-2e76-11f0-a959-174f941cf1b5",
       "c611ab90-83d4-11f1-8138-33d9a7eee594",
       "a452ccfe-6059-11f0-ba43-5b7d413cc1df",
-      "2a105efa-ded7-11f0-89e1-ef73a157c2e1"
+      "e28074ca-5ae3-11f0-b309-7f18a9825456"
     ]
   },
   {
-    "index": 320,
+    "index": 339,
     "guid": "ea39bac2-89f6-11f0-bb39-cbb12f7e3000",
     "title": "Fun Facts About Dolphins",
     "topic": "Dolphins",
@@ -19336,7 +20730,7 @@
     ]
   },
   {
-    "index": 321,
+    "index": 340,
     "guid": "f904e664-892c-11f0-a881-6b6a5297af5e",
     "title": "Fun Facts About Buster Keaton",
     "topic": "Buster Keaton",
@@ -19394,7 +20788,7 @@
     ]
   },
   {
-    "index": 322,
+    "index": 341,
     "guid": "8df8bbf6-8865-11f0-904f-0f2e63928419",
     "title": "Fun Facts About Water",
     "topic": "Water",
@@ -19448,11 +20842,11 @@
       "e3a69db0-2f97-11f0-b04c-1b55f5831e19",
       "029116a8-cbf4-11f0-883b-5b9ecc3613b3",
       "330dd560-595b-11f1-8e45-8ff70481616d",
-      "5aff1346-c11f-11f1-ae3b-9be9c93d1b1e"
+      "5ce8f816-f829-11f1-923e-4b955165ae2e"
     ]
   },
   {
-    "index": 323,
+    "index": 342,
     "guid": "8b3d4ab4-8796-11f0-b2c2-db3b9a5ced62",
     "title": "Fun Facts About Cars",
     "topic": "Cars",
@@ -19511,7 +20905,7 @@
     ]
   },
   {
-    "index": 324,
+    "index": 343,
     "guid": "892b90b4-86e2-11f0-9ee8-0bfbf7430feb",
     "title": "Fun Facts About Labor Unions",
     "topic": "Labor Unions",
@@ -19569,7 +20963,7 @@
     ]
   },
   {
-    "index": 325,
+    "index": 344,
     "guid": "6117753e-8485-11f0-a873-57f06b01d103",
     "title": "Fun Facts About Math",
     "topic": "Math",
@@ -19627,7 +21021,7 @@
     ]
   },
   {
-    "index": 326,
+    "index": 345,
     "guid": "c3c27b18-83b6-11f0-a8f6-e7d3564a9305",
     "title": "Fun Facts About Mercury",
     "topic": "Mercury",
@@ -19685,7 +21079,7 @@
     ]
   },
   {
-    "index": 327,
+    "index": 346,
     "guid": "d6faa044-82f2-11f0-bc92-8f422e4ea6ea",
     "title": "Fun Facts About Hippos",
     "topic": "Hippos",
@@ -19748,7 +21142,7 @@
     ]
   },
   {
-    "index": 328,
+    "index": 347,
     "guid": "300d5afe-8213-11f0-82fc-efcf042c90e7",
     "title": "Fun Facts About Your Skin",
     "topic": "Your Skin",
@@ -19806,7 +21200,7 @@
     ]
   },
   {
-    "index": 329,
+    "index": 348,
     "guid": "a9499c2e-815b-11f0-91e6-e716cad4ed15",
     "title": "Fun Facts About Ancient Rome",
     "topic": "Ancient Rome",
@@ -19864,12 +21258,12 @@
     "relatedGuids": [
       "2e3a7d46-3eb1-11f1-8a10-8b93d4407854",
       "cda6d9d2-ee94-11f0-a07c-ebf11f96dc76",
-      "7bfd7be8-8f78-11f0-a4ef-676c7558bcc9",
-      "67247f28-5dfa-11f0-b984-b346846eeab8"
+      "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+      "7bfd7be8-8f78-11f0-a4ef-676c7558bcc9"
     ]
   },
   {
-    "index": 330,
+    "index": 349,
     "guid": "ddcaf8dc-7f01-11f0-9fd4-27c56f51a5b0",
     "title": "Fun Facts About Clay and Ceramics",
     "topic": "Clay and Ceramics",
@@ -19927,7 +21321,7 @@
     ]
   },
   {
-    "index": 331,
+    "index": 350,
     "guid": "5ebf6f30-7e3b-11f0-911f-03dbe62f14b2",
     "title": "Fun Facts About Cheese",
     "topic": "Cheese",
@@ -19985,7 +21379,7 @@
     ]
   },
   {
-    "index": 332,
+    "index": 351,
     "guid": "093836de-7d58-11f0-81ba-dbaf534095dc",
     "title": "Fun Facts About Lightning",
     "topic": "Lightning",
@@ -20043,7 +21437,7 @@
     ]
   },
   {
-    "index": 333,
+    "index": 352,
     "guid": "2178a9f0-7ca8-11f0-a87b-27351ff8ef39",
     "title": "Fun Facts About Honey Bees",
     "topic": "Honey Bees",
@@ -20101,7 +21495,7 @@
     ]
   },
   {
-    "index": 334,
+    "index": 353,
     "guid": "de39e8ca-7bc6-11f0-a0f3-33f8563a147a",
     "title": "Fun Facts About Antarctica",
     "topic": "Antarctica",
@@ -20164,7 +21558,7 @@
     ]
   },
   {
-    "index": 335,
+    "index": 354,
     "guid": "490f14ee-797f-11f0-95ac-07a21c273528",
     "title": "Fun Facts About Sleep",
     "topic": "Sleep",
@@ -20223,7 +21617,7 @@
     ]
   },
   {
-    "index": 336,
+    "index": 355,
     "guid": "8f1c472a-78aa-11f0-8540-9793e41cb9d7",
     "title": "Fun Facts About Whales",
     "topic": "Whales",
@@ -20281,7 +21675,7 @@
     ]
   },
   {
-    "index": 337,
+    "index": 356,
     "guid": "379f9fc4-77e2-11f0-ab8e-83268a0146bd",
     "title": "Fun Facts About People Who Defied Expectations",
     "topic": "People Who Defied Expectations",
@@ -20339,7 +21733,7 @@
     ]
   },
   {
-    "index": 338,
+    "index": 357,
     "guid": "a80c3f38-7710-11f0-ba5f-cf692fa4a564",
     "title": "Fun Facts About Venus",
     "topic": "Venus",
@@ -20397,7 +21791,7 @@
     ]
   },
   {
-    "index": 339,
+    "index": 358,
     "guid": "faa97d20-7655-11f0-bcde-63fb9a7e71b1",
     "title": "Fun Facts About Petra",
     "topic": "Petra",
@@ -20460,7 +21854,7 @@
     ]
   },
   {
-    "index": 340,
+    "index": 359,
     "guid": "8aadc148-7330-11f0-8e21-1b3fe976e9ee",
     "title": "Fun Facts About Albert Einstein",
     "topic": "Albert Einstein",
@@ -20518,7 +21912,7 @@
     ]
   },
   {
-    "index": 341,
+    "index": 360,
     "guid": "3865032a-732f-11f0-8fd1-db211e4b8bc2",
     "title": "Fun Facts About Paper",
     "topic": "Paper",
@@ -20576,7 +21970,7 @@
     ]
   },
   {
-    "index": 342,
+    "index": 361,
     "guid": "c382a82a-7269-11f0-9545-574fb2de87c5",
     "title": "Fun Facts About STEAM (Science, Technology, Engineering, Art & Math)",
     "topic": "STEAM (Science, Technology, Engineering, Art & Math)",
@@ -20635,7 +22029,7 @@
     ]
   },
   {
-    "index": 343,
+    "index": 362,
     "guid": "7fd41c12-719c-11f0-a50b-3720fe68ca88",
     "title": "Fun Facts About Public Schools",
     "topic": "Public Schools",
@@ -20687,13 +22081,13 @@
     },
     "relatedGuids": [
       "71db53f4-1c61-11f0-948b-77e28d7e803e",
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
       "2d1f2248-d1a7-11f1-94be-371063d2f2dd",
-      "49383732-6e82-11f0-8a27-2710733b8f63",
-      "fe3b4dd2-585b-11f0-bbd8-274b3d4528e7"
+      "49383732-6e82-11f0-8a27-2710733b8f63"
     ]
   },
   {
-    "index": 344,
+    "index": 363,
     "guid": "6c6c04b2-70d6-11f0-b532-3f2feaf14411",
     "title": "Fun Facts About Apples",
     "topic": "Apples",
@@ -20751,7 +22145,7 @@
     ]
   },
   {
-    "index": 345,
+    "index": 364,
     "guid": "49383732-6e82-11f0-8a27-2710733b8f63",
     "title": "Fun Facts About Phineas and Ferb",
     "topic": "Phineas and Ferb",
@@ -20809,7 +22203,7 @@
     ]
   },
   {
-    "index": 346,
+    "index": 365,
     "guid": "2736faa4-6dc1-11f0-a7d2-6f13cdf580af",
     "title": "Fun Facts About Money",
     "topic": "Money",
@@ -20867,7 +22261,7 @@
     ]
   },
   {
-    "index": 347,
+    "index": 366,
     "guid": "18a77a9c-6ce8-11f0-a694-234a3df22b0a",
     "title": "Fun Facts About Magnets",
     "topic": "Magnets",
@@ -20878,7 +22272,8 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
     "primaryCategory": "Science",
     "categories": [
-      "Science"
+      "Science",
+      "History"
     ],
     "legacyCategory": "Science",
     "cueSeconds": 215,
@@ -20894,6 +22289,7 @@
       "strongly",
       "classic",
       "ferromagnetic",
+      "history",
       "cobalt",
       "possess",
       "special",
@@ -20902,8 +22298,7 @@
       "domains",
       "align",
       "field",
-      "making",
-      "them"
+      "making"
     ],
     "trivia": {
       "question": "Along with iron and nickel, which metal is strongly attracted to magnets as a classic ferromagnetic material?",
@@ -20919,13 +22314,13 @@
     },
     "relatedGuids": [
       "093836de-7d58-11f0-81ba-dbaf534095dc",
-      "d61e2728-ad7f-11f1-ab4a-63da8ff283f5",
       "c9f4acc8-1c5e-11f0-ae24-635fb96995bc",
-      "cb5f6abc-7112-11f1-85cd-93ac618dc6e2"
+      "ad437f9a-d569-11f0-9085-83870c220c09",
+      "55cffc9a-fed4-11f0-9580-4be1332516f5"
     ]
   },
   {
-    "index": 348,
+    "index": 367,
     "guid": "4cdc0fe6-6c19-11f0-89d5-6b2d2b1803f8",
     "title": "Fun Facts About Sharks",
     "topic": "Sharks",
@@ -20983,7 +22378,7 @@
     ]
   },
   {
-    "index": 349,
+    "index": 368,
     "guid": "e35934d6-6b5f-11f0-8e13-6b754ed02c0b",
     "title": "Fun Facts About Chicago",
     "topic": "Chicago",
@@ -21046,7 +22441,7 @@
     ]
   },
   {
-    "index": 350,
+    "index": 369,
     "guid": "bfa3a058-6902-11f0-b323-bb12ed76c136",
     "title": "Fun Facts About Soap",
     "topic": "Soap",
@@ -21105,7 +22500,7 @@
     ]
   },
   {
-    "index": 351,
+    "index": 370,
     "guid": "5fa768c0-683e-11f0-8753-2f937b9e9007",
     "title": "Fun Facts About Bread",
     "topic": "Bread",
@@ -21163,7 +22558,7 @@
     ]
   },
   {
-    "index": 352,
+    "index": 371,
     "guid": "1ad146fe-6770-11f0-b365-174080e288e7",
     "title": "Fun Facts About Wombats",
     "topic": "Wombats",
@@ -21226,7 +22621,7 @@
     ]
   },
   {
-    "index": 353,
+    "index": 372,
     "guid": "79630a70-6696-11f0-ba7c-9bee2abc2749",
     "title": "Fun Facts About William Shakespeare",
     "topic": "William Shakespeare",
@@ -21281,11 +22676,11 @@
       "b5871838-5229-11f0-8d83-cb9b23fb98f1",
       "d0da341c-294d-11f0-a869-b721e85326b2",
       "d8b1bc54-a89c-11f0-8a4d-6fe249ae1549",
-      "a175aa60-b540-11f0-8712-3f909ffba767"
+      "ad7aa730-f2a6-11f1-a0bb-239e5a04174f"
     ]
   },
   {
-    "index": 354,
+    "index": 373,
     "guid": "247be410-65cd-11f0-880d-434808ac063a",
     "title": "Fun Facts About The Taj Mahal",
     "topic": "The Taj Mahal",
@@ -21348,7 +22743,7 @@
     ]
   },
   {
-    "index": 355,
+    "index": 374,
     "guid": "43a00422-637d-11f0-8bda-674777cf3d49",
     "title": "Fun Facts About Nintendo",
     "topic": "Nintendo",
@@ -21406,7 +22801,7 @@
     ]
   },
   {
-    "index": 356,
+    "index": 375,
     "guid": "afca4620-62b1-11f0-96b0-d347199e756a",
     "title": "Fun Facts About Clouds",
     "topic": "Clouds",
@@ -21464,7 +22859,7 @@
     ]
   },
   {
-    "index": 357,
+    "index": 376,
     "guid": "7b5ae63c-61ef-11f0-952b-3f071952f3a7",
     "title": "Fun Facts About Dogs",
     "topic": "Dogs",
@@ -21522,7 +22917,7 @@
     ]
   },
   {
-    "index": 358,
+    "index": 377,
     "guid": "d881a298-6117-11f0-a58a-079777d029ee",
     "title": "Fun Facts About Pencils",
     "topic": "Pencils",
@@ -21581,7 +22976,7 @@
     ]
   },
   {
-    "index": 359,
+    "index": 378,
     "guid": "a452ccfe-6059-11f0-ba43-5b7d413cc1df",
     "title": "Fun Facts About the Amazon Rainforest",
     "topic": "The Amazon Rainforest",
@@ -21644,7 +23039,7 @@
     ]
   },
   {
-    "index": 360,
+    "index": 379,
     "guid": "67247f28-5dfa-11f0-b984-b346846eeab8",
     "title": "Fun Facts About Columbo",
     "topic": "Columbo",
@@ -21702,7 +23097,7 @@
     ]
   },
   {
-    "index": 361,
+    "index": 380,
     "guid": "30947b2e-5d33-11f0-98d1-f7be4b6da915",
     "title": "Fun Facts About Sloths",
     "topic": "Sloths",
@@ -21760,7 +23155,7 @@
     ]
   },
   {
-    "index": 362,
+    "index": 381,
     "guid": "05bbefae-5c6b-11f0-8e97-cf302222e757",
     "title": "Fun Facts About Mars",
     "topic": "Mars",
@@ -21820,7 +23215,7 @@
     ]
   },
   {
-    "index": 363,
+    "index": 382,
     "guid": "513f7f46-5b9d-11f0-8b2c-e7ed58c1a8c8",
     "title": "Fun Facts About Barbecue",
     "topic": "Barbecue",
@@ -21878,7 +23273,7 @@
     ]
   },
   {
-    "index": 364,
+    "index": 383,
     "guid": "e28074ca-5ae3-11f0-b309-7f18a9825456",
     "title": "Fun Facts About the Moai of Rapa Nui",
     "topic": "The Moai of Rapa Nui",
@@ -21887,8 +23282,9 @@
     "artworkUrl": "https://megaphone.imgix.net/podcasts/e28074ca-5ae3-11f0-b309-7f18a9825456/image/38ccddedb47e0f72498a2d838d277875.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
     "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3807743658.mp3?updated=1751859826",
     "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
-    "primaryCategory": "History",
+    "primaryCategory": "Geography",
     "categories": [
+      "Geography",
       "History"
     ],
     "legacyCategory": "History",
@@ -21911,6 +23307,7 @@
       "stone",
       "platforms",
       "watch",
+      "geography",
       "ancient",
       "people",
       "placed",
@@ -21918,8 +23315,7 @@
       "atop",
       "called",
       "ahu",
-      "typically",
-      "facing"
+      "typically"
     ],
     "trivia": {
       "question": "What are the sacred stone ceremonial platforms on which Rapa Nui's Moai statues were erected to watch over villages?",
@@ -21934,14 +23330,14 @@
       "cueSeconds": 585
     },
     "relatedGuids": [
+      "5ea1182a-ec60-11f1-bdea-4faf27402df4",
       "b67dc146-bce1-11f1-8474-3369f27944d2",
-      "1d48464c-b5fb-11f0-8467-536a62447e77",
-      "fe3b4dd2-585b-11f0-bbd8-274b3d4528e7",
-      "a9499c2e-815b-11f0-91e6-e716cad4ed15"
+      "6a4536ba-2e76-11f0-a959-174f941cf1b5",
+      "ee5a2a2a-a7d7-11f0-b85d-77025c6d73df"
     ]
   },
   {
-    "index": 365,
+    "index": 384,
     "guid": "fe3b4dd2-585b-11f0-bbd8-274b3d4528e7",
     "title": "Fun Facts About Fireworks",
     "topic": "Fireworks",
@@ -21999,7 +23395,7 @@
     ]
   },
   {
-    "index": 366,
+    "index": 385,
     "guid": "d3406a0e-57a2-11f0-a963-efcc85d4a0a3",
     "title": "Fun Facts About Baseball",
     "topic": "Baseball",
@@ -22057,7 +23453,7 @@
     ]
   },
   {
-    "index": 367,
+    "index": 386,
     "guid": "0277b118-56f1-11f0-8657-5fb1a5fcbb9b",
     "title": "Fun Facts About George Washington",
     "topic": "George Washington",
@@ -22115,7 +23511,7 @@
     ]
   },
   {
-    "index": 368,
+    "index": 387,
     "guid": "a610dd66-5617-11f0-acbb-ab13d02285b9",
     "title": "Fun Facts About Bald Eagles",
     "topic": "Bald Eagles",
@@ -22173,7 +23569,7 @@
     ]
   },
   {
-    "index": 369,
+    "index": 388,
     "guid": "faca1ae6-555b-11f0-b256-8777c4e270e0",
     "title": "Fun Facts About The Statue of Liberty",
     "topic": "The Statue of Liberty",
@@ -22231,12 +23627,12 @@
     "relatedGuids": [
       "0ac934d4-f031-11f0-abd7-57cc11e42148",
       "70de6810-7354-11f1-bfa6-635e93d60922",
-      "d1ee0382-2f01-11f1-be9a-dfe988e442f3",
-      "fe3b4dd2-585b-11f0-bbd8-274b3d4528e7"
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75",
+      "7f7fc998-f1eb-11f1-b814-5345eec3d5ff"
     ]
   },
   {
-    "index": 370,
+    "index": 389,
     "guid": "a13a47ee-529f-11f0-91ce-4371159eca50",
     "title": "Fun Facts About Bats",
     "topic": "Bats",
@@ -22294,7 +23690,7 @@
     ]
   },
   {
-    "index": 371,
+    "index": 390,
     "guid": "b5871838-5229-11f0-8d83-cb9b23fb98f1",
     "title": "Fun Facts About Katsushika Hokusai",
     "topic": "Katsushika Hokusai",
@@ -22353,7 +23749,7 @@
     ]
   },
   {
-    "index": 372,
+    "index": 391,
     "guid": "30363434-5166-11f0-95e1-5b9d4f3d468b",
     "title": "Fun Facts About Your Bones",
     "topic": "Your Bones",
@@ -22411,7 +23807,7 @@
     ]
   },
   {
-    "index": 373,
+    "index": 392,
     "guid": "291e2e0a-50a7-11f0-bb62-2ff8dff603ea",
     "title": "Fun Facts About Pickleball",
     "topic": "Pickleball",
@@ -22469,7 +23865,7 @@
     ]
   },
   {
-    "index": 374,
+    "index": 393,
     "guid": "c7ab0516-4fd0-11f0-8fad-6febe60db8fb",
     "title": "Fun Facts About Bicycles",
     "topic": "Bicycles",
@@ -22527,7 +23923,7 @@
     ]
   },
   {
-    "index": 375,
+    "index": 394,
     "guid": "33fc9dbc-4d4f-11f0-80cc-575784942c6a",
     "title": "Fun Facts About Angkor Wat",
     "topic": "Angkor Wat",
@@ -22590,7 +23986,7 @@
     ]
   },
   {
-    "index": 376,
+    "index": 395,
     "guid": "9a9269ca-4c3d-11f0-b01f-27e1932e41f8",
     "title": "Fun Facts About Guitars",
     "topic": "Guitars",
@@ -22648,7 +24044,7 @@
     ]
   },
   {
-    "index": 377,
+    "index": 396,
     "guid": "c4056798-4a4f-11f0-b461-ff6e59c30f75",
     "title": "Fun Facts About Chocolate",
     "topic": "Chocolate",
@@ -22707,7 +24103,7 @@
     ]
   },
   {
-    "index": 378,
+    "index": 397,
     "guid": "d72f1d74-4a4e-11f0-bd0c-8ba418d2b157",
     "title": "Fun Facts About Mesopotamia",
     "topic": "Mesopotamia",
@@ -22770,7 +24166,7 @@
     ]
   },
   {
-    "index": 379,
+    "index": 398,
     "guid": "3eaae8c8-44ca-11f0-83a2-7b2ce8c195dd",
     "title": "Fun Facts About Crayons",
     "topic": "Crayons",
@@ -22828,7 +24224,7 @@
     ]
   },
   {
-    "index": 380,
+    "index": 399,
     "guid": "25557710-47d3-11f0-8664-dfe632a6f57a",
     "title": "Fun Facts About Hot Dogs",
     "topic": "Hot Dogs",
@@ -22886,7 +24282,7 @@
     ]
   },
   {
-    "index": 381,
+    "index": 400,
     "guid": "8bf61122-4739-11f0-b6d6-a3214a7f35aa",
     "title": "Fun Facts About The Beach Boys",
     "topic": "The Beach Boys",
@@ -22944,7 +24340,7 @@
     ]
   },
   {
-    "index": 382,
+    "index": 401,
     "guid": "30814f86-4668-11f0-8198-8b9ec6d3dceb",
     "title": "Fun Facts About Octopuses",
     "topic": "Octopuses",
@@ -23002,7 +24398,7 @@
     ]
   },
   {
-    "index": 383,
+    "index": 402,
     "guid": "18b0c8b6-4594-11f0-a2fb-a7900b6b46bd",
     "title": "Fun Facts About the Moon",
     "topic": "The Moon",
@@ -23060,7 +24456,7 @@
     ]
   },
   {
-    "index": 384,
+    "index": 403,
     "guid": "1b04188a-44df-11f0-8c85-3bd77b4824ee",
     "title": "Fun Facts About The Sydney Opera House",
     "topic": "The Sydney Opera House",
@@ -23123,7 +24519,7 @@
     ]
   },
   {
-    "index": 385,
+    "index": 404,
     "guid": "f2feec38-4282-11f0-b1b9-7bc6395bfe25",
     "title": "Family Fun Friday | Monopoly",
     "topic": "Family Fun Friday | Monopoly",
@@ -23177,11 +24573,11 @@
       "d7f7ebbc-26f1-11f0-9f55-b7864a0cfd76",
       "71db53f4-1c61-11f0-948b-77e28d7e803e",
       "49383732-6e82-11f0-8a27-2710733b8f63",
-      "2586cf7c-0498-11f1-93c9-4791e6339ddd"
+      "809286b6-0887-11f1-9e7f-9383e1257cbb"
     ]
   },
   {
-    "index": 386,
+    "index": 405,
     "guid": "fdea4492-41ad-11f0-a47c-a38dba339336",
     "title": "Fun Facts About The Simpsons",
     "topic": "The Simpsons",
@@ -23239,7 +24635,7 @@
     ]
   },
   {
-    "index": 387,
+    "index": 406,
     "guid": "5567582a-407a-11f0-9872-979382034b9a",
     "title": "Fun Facts About Coral Reefs",
     "topic": "Coral Reefs",
@@ -23297,7 +24693,7 @@
     ]
   },
   {
-    "index": 388,
+    "index": 407,
     "guid": "83ede016-4006-11f0-bcc7-331a7bb37788",
     "title": "Fun Facts About Ketchup",
     "topic": "Ketchup",
@@ -23355,7 +24751,7 @@
     ]
   },
   {
-    "index": 389,
+    "index": 408,
     "guid": "af2c629a-3f64-11f0-a0f8-3728811452ac",
     "title": "Fun Facts About Sir Isaac Newton",
     "topic": "Sir Isaac Newton",
@@ -23413,7 +24809,7 @@
     ]
   },
   {
-    "index": 390,
+    "index": 409,
     "guid": "baee0b90-3ce1-11f0-8520-27eba1239aba",
     "title": "Fun Facts About Running",
     "topic": "Running",
@@ -23471,7 +24867,7 @@
     ]
   },
   {
-    "index": 391,
+    "index": 410,
     "guid": "0a5f7524-3c38-11f0-b54f-5f5b6ea56787",
     "title": "Fun Facts About Bears",
     "topic": "Bears",
@@ -23529,7 +24925,7 @@
     ]
   },
   {
-    "index": 392,
+    "index": 411,
     "guid": "91026296-3b6e-11f0-b515-63b3a41d4182",
     "title": "Fun Facts About the Sun",
     "topic": "The Sun",
@@ -23588,7 +24984,7 @@
     ]
   },
   {
-    "index": 393,
+    "index": 412,
     "guid": "1f591c3e-3a8d-11f0-bfab-1f06833bde4f",
     "title": "Fun Facts About Cleopatra",
     "topic": "Cleopatra",
@@ -23651,7 +25047,7 @@
     ]
   },
   {
-    "index": 394,
+    "index": 413,
     "guid": "d8bbef5e-39dd-11f0-933f-6f49fa2e8f10",
     "title": "Fun Facts About Candy",
     "topic": "Candy",
@@ -23710,7 +25106,7 @@
     ]
   },
   {
-    "index": 395,
+    "index": 414,
     "guid": "0ba69122-377b-11f0-9675-ef2db9740acf",
     "title": "Fun Facts About Graduations",
     "topic": "Graduations",
@@ -23763,12 +25159,12 @@
     "relatedGuids": [
       "1e9a96a8-91d9-11f0-8c8d-e3a8e5777302",
       "3a40ac0e-0546-11f1-9ab6-db03c6e1a481",
-      "c4056798-4a4f-11f0-b461-ff6e59c30f75",
-      "f2feec38-4282-11f0-b1b9-7bc6395bfe25"
+      "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+      "c4056798-4a4f-11f0-b461-ff6e59c30f75"
     ]
   },
   {
-    "index": 396,
+    "index": 415,
     "guid": "4170ed8c-36b5-11f0-8e59-cf2f24ab8655",
     "title": "Fun Facts About Shoes",
     "topic": "Shoes",
@@ -23826,7 +25222,7 @@
     ]
   },
   {
-    "index": 397,
+    "index": 416,
     "guid": "c01a805e-35d8-11f0-b4e1-074294984ee4",
     "title": "Fun Facts About Dr. Mae Jemison",
     "topic": "Dr. Mae Jemison",
@@ -23885,7 +25281,7 @@
     ]
   },
   {
-    "index": 398,
+    "index": 417,
     "guid": "14df0940-3523-11f0-a1be-6f044574756f",
     "title": "The Terracotta Army of Qin Shi Huang",
     "topic": "The Terracotta Army of Qin Shi Huang",
@@ -23948,7 +25344,7 @@
     ]
   },
   {
-    "index": 399,
+    "index": 418,
     "guid": "49d9ca6e-345a-11f0-9c07-ef51f4b84373",
     "title": "Fun Facts About Axolotls",
     "topic": "Axolotls",
@@ -24011,7 +25407,7 @@
     ]
   },
   {
-    "index": 400,
+    "index": 419,
     "guid": "2a1ade48-31fd-11f0-a795-efed1e6a42b0",
     "title": "Heroes",
     "topic": "Heroes",
@@ -24069,7 +25465,7 @@
     ]
   },
   {
-    "index": 401,
+    "index": 420,
     "guid": "c635f2bc-3131-11f0-a6a0-e788ee83b20b",
     "title": "Fun Facts About the Eiffel Tower",
     "topic": "The Eiffel Tower",
@@ -24132,7 +25528,7 @@
     ]
   },
   {
-    "index": 402,
+    "index": 421,
     "guid": "bf498634-306f-11f0-8185-8ff037ddd8cd",
     "title": "Benjamin Franklin",
     "topic": "Benjamin Franklin",
@@ -24186,11 +25582,11 @@
       "47e8e23e-6b8c-11f1-aa54-3f59d5f226b5",
       "d268dda8-1c11-11f1-a74e-5b1bd8d59267",
       "c789ac34-9cfc-11f1-be1f-77d34c67a0be",
-      "c01a805e-35d8-11f0-b4e1-074294984ee4"
+      "d9471340-e7a1-11f1-83b4-7789c2b9fc75"
     ]
   },
   {
-    "index": 403,
+    "index": 422,
     "guid": "e3a69db0-2f97-11f0-b04c-1b55f5831e19",
     "title": "Fun Facts About Maple Syrup",
     "topic": "Maple Syrup",
@@ -24254,7 +25650,7 @@
     ]
   },
   {
-    "index": 404,
+    "index": 423,
     "guid": "6a4536ba-2e76-11f0-a959-174f941cf1b5",
     "title": "Machu Picchu",
     "topic": "Machu Picchu",
@@ -24311,13 +25707,13 @@
     },
     "relatedGuids": [
       "458bfa40-8c57-11f0-9d39-2305edf3a493",
-      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158",
-      "c611ab90-83d4-11f1-8138-33d9a7eee594",
-      "2e77812a-9f58-11f1-903f-6f01672637a0"
+      "e28074ca-5ae3-11f0-b309-7f18a9825456",
+      "5ea1182a-ec60-11f1-bdea-4faf27402df4",
+      "9a65ecd2-dbb8-11f0-9af8-2b2cde053158"
     ]
   },
   {
-    "index": 405,
+    "index": 424,
     "guid": "d0da341c-294d-11f0-a869-b721e85326b2",
     "title": "Leonardo da Vinci",
     "topic": "Leonardo da Vinci",
@@ -24376,7 +25772,7 @@
     ]
   },
   {
-    "index": 406,
+    "index": 425,
     "guid": "f850ee52-294b-11f0-bbbe-7b27babd97ac",
     "title": "Flamingos",
     "topic": "Flamingos",
@@ -24434,7 +25830,7 @@
     ]
   },
   {
-    "index": 407,
+    "index": 426,
     "guid": "09b51960-2aec-11f0-bac1-a3bc5cb51816",
     "title": "Fun Facts About the Papacy (the Pope)",
     "topic": "The Papacy (the Pope)",
@@ -24493,7 +25889,7 @@
     ]
   },
   {
-    "index": 408,
+    "index": 427,
     "guid": "634aaf8a-1dea-11f0-8a51-db90bfdae2e3",
     "title": "NASA Innovations that Improved Life on Earth",
     "topic": "NASA Innovations that Improved Life on Earth",
@@ -24552,7 +25948,7 @@
     ]
   },
   {
-    "index": 409,
+    "index": 428,
     "guid": "fff66430-249f-11f0-a8d8-9f8e12d0b867",
     "title": "Cinco de Mayo",
     "topic": "Cinco de Mayo",
@@ -24610,7 +26006,7 @@
     ]
   },
   {
-    "index": 410,
+    "index": 429,
     "guid": "d7f7ebbc-26f1-11f0-9f55-b7864a0cfd76",
     "title": "Family Fun Friday | Disney",
     "topic": "Family Fun Friday | Disney",
@@ -24668,7 +26064,7 @@
     ]
   },
   {
-    "index": 411,
+    "index": 430,
     "guid": "91729c9a-262f-11f0-bbf2-5fc4bc7766c9",
     "title": "Accidental Inventions",
     "topic": "Accidental Inventions",
@@ -24727,7 +26123,7 @@
     ]
   },
   {
-    "index": 412,
+    "index": 431,
     "guid": "e9254fa2-1dea-11f0-b4e5-87762bb19f84",
     "title": "The Human Brain",
     "topic": "The Human Brain",
@@ -24786,7 +26182,7 @@
     ]
   },
   {
-    "index": 413,
+    "index": 432,
     "guid": "c9f4acc8-1c5e-11f0-ae24-635fb96995bc",
     "title": "The Egyptian Pyramids",
     "topic": "The Egyptian Pyramids",
@@ -24850,7 +26246,7 @@
     ]
   },
   {
-    "index": 414,
+    "index": 433,
     "guid": "71db53f4-1c61-11f0-948b-77e28d7e803e",
     "title": "Birthdays",
     "topic": "Birthdays",
