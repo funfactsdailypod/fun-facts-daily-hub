@@ -24,7 +24,7 @@ revoke all on public.ffd_admin_secrets from anon, authenticated;
 insert into public.ffd_admin_secrets (key, password_hash, updated_at)
 values (
   'review_admin',
-  crypt('FunFactsReview2026!', gen_salt('bf')),
+  crypt('THI5isTH3P455a2hlandcat2', gen_salt('bf')),
   now()
 )
 on conflict (key) do update set
