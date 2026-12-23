@@ -110,19 +110,35 @@ Return ONLY a valid JSON object (no markdown fences) with ALL of these keys:
   "tip": { "tip": "1-2 sentence genuinely useful News You Can Use tip from the episode", "keywords": ["..."] }
 }`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: { temperature: 0.7, responseMimeType: 'application/json' }
-    })
-  });
-  if (!res.ok) throw new Error(`Gemini error (${res.status}): ${await res.text()}`);
-  const data = await res.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-  return JSON.parse(rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim());
+  const models = [
+    ...(process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : []),
+    'gemini-3.5-flash-lite',
+    'gemini-3.0-flash',
+    'gemini-2.5-flash-lite',
+    'gemini-2.5-flash'
+  ];
+
+  let lastErr = '';
+  for (const model of models) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.7, responseMimeType: 'application/json' }
+      })
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      return JSON.parse(rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim());
+    }
+    const errText = await res.text();
+    lastErr = `Gemini error (${res.status} on ${model}): ${errText.slice(0, 220)}`;
+    if (res.status !== 404) throw new Error(lastErr);
+  }
+  throw new Error(lastErr || 'No supported Gemini model available.');
 }
 
 async function main() {

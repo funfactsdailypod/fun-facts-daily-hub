@@ -531,7 +531,7 @@ async function verifyAdminPassword(password) {
   return result === true;
 }
 
-async function generateGeminiDraft({ apiKey, episode, section = 'all', feedback = '' }) {
+async function generateGeminiDraft({ apiKey, envModel = '', episode, section = 'all', feedback = '' }) {
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY secret is not configured in Cloudflare Worker Settings.');
   }
@@ -578,28 +578,44 @@ ${sectionInstructions}
 
 Respond with pure JSON only (no markdown fences, no commentary).`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.7,
-        responseMimeType: 'application/json'
-      }
-    })
-  });
+  const models = [
+    ...(envModel ? [envModel] : []),
+    'gemini-3.5-flash-lite',
+    'gemini-3.0-flash',
+    'gemini-2.5-flash-lite',
+    'gemini-2.5-flash'
+  ];
 
-  if (!res.ok) {
+  let lastErr = '';
+  for (const model of models) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.7,
+          responseMimeType: 'application/json'
+        }
+      })
+    });
+
+    if (res.ok) {
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
+      return JSON.parse(cleaned);
+    }
+
     const errText = await res.text();
-    throw new Error(`Gemini API error (${res.status}): ${errText.slice(0, 200)}`);
+    lastErr = `Gemini API error (${res.status} on ${model}): ${errText.slice(0, 220)}`;
+    if (res.status !== 404) {
+      throw new Error(lastErr);
+    }
   }
 
-  const data = await res.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-  const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
-  return JSON.parse(cleaned);
+  throw new Error(lastErr || 'No supported Gemini model available.');
 }
 
 // ============================================================================
@@ -696,6 +712,7 @@ export default {
         if (!ok) return Response.json({ error: 'Invalid admin password' }, { status: 401 });
         const generated = await generateGeminiDraft({
           apiKey: env.GEMINI_API_KEY,
+          envModel: env.GEMINI_MODEL || '',
           episode: body.episode,
           section: body.section || 'all',
           feedback: body.feedback || ''
