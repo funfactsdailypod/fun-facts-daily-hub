@@ -2,6 +2,7 @@ import {
   ACHIEVEMENT_BADGES,
   ALL_BADGES,
   AVATARS,
+  CLOUD_CONFIG,
   LISTENING_BADGES,
   SHOW_CONFIG,
   escapeHtml,
@@ -40,6 +41,8 @@ let fiveCluesPuzzles = [];
 let tips = [];
 let worldLand = null;
 let liveLatestEpisode = null;
+let isPatreonEdition = false;
+let patreonAdFreeByTitle = null;
 
 let currentView = 'home';
 let currentCleanup = null;
@@ -706,6 +709,242 @@ document.getElementById('btn-mobile-menu')?.addEventListener('click', () => {
   btn.setAttribute('aria-expanded', String(opening));
 });
 
+function normalizeEpTitle(title) {
+  return String(title || '')
+    .toLowerCase()
+    .replace(/^(?:100th episode!\s*)?(?:family fun friday\s*\|\s*)?/i, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function makeCluePattern(topic) {
+  return String(topic || '')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) =>
+      w
+        .split('')
+        .map((ch, idx) => (!/[a-z]/i.test(ch) ? ch : idx === 0 || (w.length >= 5 && idx === Math.floor(w.length / 2)) ? ch.toUpperCase() : '_'))
+        .join(' ')
+    )
+    .join('    ');
+}
+
+function applyAdFreeAudioToAllCatalogs() {
+  if (!patreonAdFreeByTitle) return;
+  const swap = (item, titleKey = 'title') => {
+    if (!item) return;
+    const match = patreonAdFreeByTitle[normalizeEpTitle(item[titleKey])];
+    if (match) item.audioUrl = match;
+  };
+  episodes.forEach((ep) => swap(ep, 'title'));
+  fiveCluesPuzzles.forEach((p) => swap(p, 'title'));
+  tips.forEach((t) => swap(t, 'episodeTitle'));
+  twoTruthsSets.forEach((set) => (set.cards || []).forEach((c) => swap(c, 'episodeTitle')));
+  if (liveLatestEpisode) swap(liveLatestEpisode, 'title');
+}
+
+async function initPatreonEdition() {
+  const previewParam = new URLSearchParams(window.location.search).get('preview_patreon') === '1';
+  let status = { patreonMode: false, authenticated: false, memberName: null };
+  try {
+    const res = await fetch('/api/patreon/status');
+    if (res.ok) status = await res.json();
+  } catch {
+    // ignore
+  }
+
+  if (previewParam && !status.patreonMode) {
+    status = { patreonMode: true, authenticated: true, memberName: 'Patreon Preview' };
+  }
+
+  if (!status.patreonMode || !status.authenticated) return;
+
+  isPatreonEdition = true;
+  document.body.classList.add('is-patreon-edition');
+
+  // Replace top Patreon support banner with classy Ad-Free Member strip
+  const topBar = document.querySelector('.patreon-top-bar');
+  if (topBar) {
+    topBar.classList.add('patreon-top-bar--member');
+    topBar.innerHTML = `
+      <div class="patreon-member-strip">
+        <span class="patreon-top-badge" style="background:var(--teal);">✨ AD-FREE MEMBER</span>
+        <span>Welcome, <strong>${escapeHtml(status.memberName || 'Supporter')}</strong> — streaming 100% ad-free!</span>
+        ${previewParam ? `<a href="./" class="patreon-signout-link">Exit Preview</a>` : `<a href="/api/patreon/logout" class="patreon-signout-link">Sign Out</a>`}
+      </div>
+    `;
+  }
+
+  // Fetch server-verified ad-free audio map and swap all episode streams seamlessly
+  try {
+    const mapRes = await fetch('/api/patreon/adfree-map');
+    if (mapRes.ok) {
+      const mapData = await mapRes.json();
+      if (mapData?.byTitle) {
+        patreonAdFreeByTitle = mapData.byTitle;
+        applyAdFreeAudioToAllCatalogs();
+      }
+    }
+  } catch {
+    // ignore in local preview without Patreon feed
+  }
+}
+
+async function mergeApprovedDrafts() {
+  let rows = [];
+  const rawUrl = String(CLOUD_CONFIG.supabaseUrl || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1\/?$/, '');
+  const key = String(CLOUD_CONFIG.supabaseAnonKey || '').trim();
+  if (rawUrl && key && !rawUrl.includes('YOUR-PROJECT')) {
+    try {
+      const res = await fetch(`${rawUrl}/rest/v1/episode_drafts?status=eq.approved&select=*&order=approved_at.desc`, {
+        headers: { apikey: key, Authorization: `Bearer ${key}` }
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data)) rows = data;
+      }
+    } catch {
+      // fallback below
+    }
+  }
+
+  if (!rows.length) {
+    try {
+      const res = await fetch('/api/approved-drafts');
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data.drafts)) rows = data.drafts;
+      }
+    } catch {
+      // ignore
+    }
+  }
+
+  if (!rows.length) return;
+
+  for (const row of rows) {
+    const p = row.draft_payload || {};
+    const cats = Array.isArray(p.categories) && p.categories.length ? p.categories : [p.primaryCategory || 'Science'];
+    const primaryCat = p.primaryCategory || cats[0];
+    const topic = p.fiveClues?.topic || String(row.title || '').replace(/^Fun Facts About (the |Your )?/i, '').trim() || row.title;
+    const kw = Array.isArray(p.keywords) && p.keywords.length ? p.keywords : topic.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
+
+    const newEp = {
+      index: -2,
+      guid: row.guid,
+      title: row.title,
+      topic,
+      pubDate: row.pub_date || '',
+      durationSec: Number(row.duration_sec) || 840,
+      artworkUrl: row.artwork_url || SHOW_CONFIG.defaultArtwork,
+      audioUrl: row.audio_url || '',
+      appleUrl: row.apple_url || SHOW_CONFIG.appleShowUrl,
+      primaryCategory: primaryCat,
+      categories: cats,
+      cueSeconds: Number(p.trivia?.cueSeconds) || 180,
+      factoid: p.factoid || row.raw_description || '',
+      shortFact: p.shortFact || p.factoid || '',
+      location: p.location || null,
+      keywords: kw,
+      relatedGuids: episodes.filter((e) => e.primaryCategory === primaryCat && e.guid !== row.guid).slice(0, 3).map((e) => e.guid),
+      trivia: p.trivia && p.trivia.question ? p.trivia : undefined
+    };
+
+    const existingIdx = episodes.findIndex((e) => e.guid === row.guid);
+    if (existingIdx >= 0) {
+      episodes[existingIdx] = { ...episodes[existingIdx], ...newEp };
+    } else {
+      episodes.unshift(newEp);
+    }
+    epByGuid.set(newEp.guid, newEp);
+
+    // Merge 5 Clues puzzle
+    if (p.fiveClues && Array.isArray(p.fiveClues.clues) && p.fiveClues.clues.filter(Boolean).length === 5) {
+      const puz = {
+        id: 10000 + fiveCluesPuzzles.length,
+        guid: row.guid,
+        topic: p.fiveClues.topic || topic,
+        aliases: p.fiveClues.aliases || [topic],
+        title: row.title,
+        pubDate: row.pub_date || '',
+        durationSec: newEp.durationSec,
+        category: primaryCat,
+        artworkUrl: newEp.artworkUrl,
+        audioUrl: newEp.audioUrl,
+        appleUrl: newEp.appleUrl,
+        cueSeconds: newEp.cueSeconds,
+        featured: true,
+        pattern: makeCluePattern(p.fiveClues.topic || topic),
+        clues: p.fiveClues.clues,
+        funTakeaway: p.fiveClues.funTakeaway || newEp.shortFact
+      };
+      const pIdx = fiveCluesPuzzles.findIndex((x) => x.guid === row.guid);
+      if (pIdx >= 0) fiveCluesPuzzles[pIdx] = puz;
+      else fiveCluesPuzzles.unshift(puz);
+    }
+
+    // Merge Two Truths & a Lie set
+    if (p.twoTruths && Array.isArray(p.twoTruths.cards) && p.twoTruths.cards.length === 3 && p.twoTruths.cards.every((c) => c.statement)) {
+      const setObj = {
+        id: `draft-tt-${row.guid}`,
+        title: p.twoTruths.title || topic,
+        cards: p.twoTruths.cards.map((c, idx) => ({
+          id: `draft-tt-${row.guid}-${idx + 1}`,
+          guid: row.guid,
+          episodeTitle: row.title,
+          artworkUrl: newEp.artworkUrl,
+          audioUrl: newEp.audioUrl,
+          appleUrl: newEp.appleUrl,
+          durationSec: newEp.durationSec,
+          cueSeconds: newEp.cueSeconds,
+          category: primaryCat,
+          statement: c.statement,
+          isLie: Boolean(c.isLie),
+          revealNote: c.revealNote || ''
+        }))
+      };
+      const ttIdx = twoTruthsSets.findIndex((x) => x.id === setObj.id);
+      if (ttIdx >= 0) twoTruthsSets[ttIdx] = setObj;
+      else twoTruthsSets.unshift(setObj);
+    }
+
+    // Merge News You Can Use tip
+    if (p.tip && p.tip.tip) {
+      const tipObj = {
+        id: `draft-tip-${row.guid}`,
+        guid: row.guid,
+        episodeTitle: row.title,
+        topic,
+        category: primaryCat,
+        artworkUrl: newEp.artworkUrl,
+        audioUrl: newEp.audioUrl,
+        appleUrl: newEp.appleUrl,
+        durationSec: newEp.durationSec,
+        cueSeconds: newEp.cueSeconds,
+        tip: p.tip.tip,
+        keywords: Array.isArray(p.tip.keywords) ? p.tip.keywords : kw
+      };
+      const tIdx = tips.findIndex((x) => x.id === tipObj.id);
+      if (tIdx >= 0) tips[tIdx] = tipObj;
+      else tips.unshift(tipObj);
+    }
+  }
+
+  // Refresh category counts in playlistsData
+  if (playlistsData?.categories) {
+    for (const c of playlistsData.categories) {
+      const matching = episodes.filter((ep) => (ep.categories || [ep.primaryCategory]).includes(c.title));
+      c.totalMatching = matching.length;
+      c.episodeGuids = matching.slice(0, 15).map((e) => e.guid);
+    }
+  }
+
+  if (patreonAdFreeByTitle) {
+    applyAdFreeAudioToAllCatalogs();
+  }
+}
+
 // Silently fetch the newest episode metadata from Megaphone RSS (NO AI question generation!)
 async function refreshLiveLatestEpisode() {
   try {
@@ -741,6 +980,10 @@ async function refreshLiveLatestEpisode() {
         _isLiveFeed: true
       };
       liveLatestEpisode = freshEp;
+      if (patreonAdFreeByTitle) {
+        const match = patreonAdFreeByTitle[normalizeEpTitle(freshEp.title)];
+        if (match) freshEp.audioUrl = match;
+      }
       if (!epByGuid.has(freshEp.guid)) {
         episodes.unshift(freshEp);
       }
@@ -786,6 +1029,7 @@ async function boot() {
     worldLand = await landRes.json();
 
     epByGuid = new Map(episodes.map((e) => [e.guid, e]));
+    await Promise.all([mergeApprovedDrafts(), initPatreonEdition()]);
     bindGlobalInlinePlayerEvents((guid) => epByGuid.get(guid));
     bindGlobalLikeEvents(showToast);
     initLikesEngine();

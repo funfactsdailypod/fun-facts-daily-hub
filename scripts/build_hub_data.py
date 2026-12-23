@@ -24,11 +24,11 @@ os.makedirs(HUB_DATA, exist_ok=True)
 CATEGORY_RULES = [
     (
         "Food",
-        r"\b(food|toast|avocado|root beer|orange|carrot|pizza|yogurt|kiwifruit|school lunch|cotton candy|coffee|grilled cheese|peanut butter|pistachio|jelly bean|hershey|macaroni|pancake|donut|sushi|taco|potato chip|pretzel|hamburger|meatloaf|mushroom|shamrock shake|dr pepper|cookie|egg|gingerbread|hot cocoa|thanksgiving|pie|pickle|chili|pumpkin|cake|banana|cheese|apple|bread|barbecue|chocolate|hot dog|ketchup|candy|maple syrup|culinary|snack|recipe|drink|beverage|spice)\b",
+        r"\b(food|gum|jell-o|jello|stuffing|toast|avocado|root beer|orange|carrot|pizza|yogurt|kiwifruit|school lunch|cotton candy|coffee|grilled cheese|peanut butter|pistachio|jelly bean|hershey|macaroni|pancake|donut|sushi|taco|potato chip|pretzel|hamburger|meatloaf|mushroom|shamrock shake|dr pepper|cookie|egg|gingerbread|hot cocoa|thanksgiving|pie|pickle|chili|pumpkin|cake|banana|cheese|apple|bread|barbecue|chocolate|hot dog|ketchup|candy|maple syrup|culinary|snack|recipe|drink|beverage|spice)\b",
     ),
     (
         "Animals",
-        r"\b(animal|zebra|squid|horse|cat|shrimp|hedgehog|corgi|komodo|kangaroo|skunk|tyrannosaurus|crab|kiwi \(birds\)|snail|shark|klipspringer|sea pig|owl|beetle|crow|lion|ant|otter|pug|manatee|jellyfish|sea jellies|panda|butterfly|butterflies|lobster|platypus|frog|chameleon|rhinoceros|spider|giraffe|fox|reindeer|turtle|tardigrade|turkey|squirrel|koala|mice|dolphin|hippo|honey bee|whale|wombat|dog|sloth|bald eagle|bat|octopus|bear|axolotl|flamingo|barrier reef|coral reef|wildlife|dinosaur)\b",
+        r"\b(animal|arctic fox|narwhal|fiona|jimothy|raccoon|zebra|squid|horse|cat|shrimp|hedgehog|corgi|komodo|kangaroo|skunk|tyrannosaurus|crab|kiwi \(birds\)|snail|shark|klipspringer|sea pig|owl|beetle|crow|lion|ant|otter|pug|manatee|jellyfish|sea jellies|panda|butterfly|butterflies|lobster|platypus|frog|chameleon|rhinoceros|spider|giraffe|fox|reindeer|turtle|tardigrade|turkey|squirrel|koala|mice|dolphin|hippo|honey bee|whale|wombat|dog|sloth|bald eagle|bat|octopus|bear|axolotl|flamingo|barrier reef|coral reef|wildlife|dinosaur)\b",
     ),
     (
         "Space",
@@ -40,31 +40,31 @@ CATEGORY_RULES = [
     ),
     (
         "The Human Body",
-        r"\b(nervous system|gustatory|blood cell|dna|sense of vision|olfactory|auditory|poop|your hair|your senses|circulatory system|digestive system|cells|your eyes|your skin|sleep|your bones|human brain|medical treatment|body|neuron|organ|heart|lungs|taste|smell)\b",
+        r"\b(menstruation|nervous system|gustatory|blood cell|dna|sense of vision|olfactory|auditory|poop|your hair|your senses|circulatory system|digestive system|cells|your eyes|your skin|sleep|your bones|human brain|medical treatment|body|neuron|organ|heart|lungs|taste|smell)\b",
     ),
     (
         "Everyday Objects",
-        r"\b(clock|batteries|battery|email|washing machine|duct tape|chalk|eraser|toothbrush|microwave|paper clip|shower|glitter|vacuum|dishwasher|dishes and utensils|toilet|paper|soap|pencil|bicycle|crayon|shoe|car|cars|tv|radio|money|magnet|accidental inventions|casio|lego|nerf|barbie|needoh|garden gnome|chess|ouija)\b",
+        r"\b(gum|trains|clock|batteries|battery|email|washing machine|duct tape|chalk|eraser|toothbrush|microwave|paper clip|shower|glitter|vacuum|dishwasher|dishes and utensils|toilet|paper|soap|pencil|bicycle|crayon|shoe|car|cars|tv|radio|money|magnet|accidental inventions|casio|lego|nerf|barbie|needoh|garden gnome|chess|ouija)\b",
     ),
     (
         "People",
-        r"\b(robert smalls|kid inventors|r\.l\. stine|thomas edison|agatha christie|timothy dexter|mary anning|grote reber|overlooked scientists|salvador dal|emperor norton|barack obama|claude shannon|franz liszt|nikola tesla|abraham lincoln|king tut|theodore roosevelt|sabrina gonzalez|mr\. rogers|martin luther king|buddha|archimedes|bob ross|aristotle|dolly parton|buster keaton|people who defied|albert einstein|william shakespeare|george washington|hokusai|isaac newton|cleopatra|mae jemison|benjamin franklin|leonardo da vinci|heroes|papacy)\b",
+        r"\b(andy warhol|robert smalls|kid inventors|r\.l\. stine|thomas edison|agatha christie|timothy dexter|mary anning|grote reber|overlooked scientists|salvador dal|emperor norton|barack obama|claude shannon|franz liszt|nikola tesla|abraham lincoln|king tut|theodore roosevelt|sabrina gonzalez|mr\. rogers|martin luther king|buddha|archimedes|bob ross|aristotle|dolly parton|buster keaton|people who defied|albert einstein|william shakespeare|george washington|hokusai|isaac newton|cleopatra|mae jemison|benjamin franklin|leonardo da vinci|heroes|papacy)\b",
     ),
     (
         "Art",
-        r"\b(art|impressionism|sistine chapel|mona lisa|chalk|odyssey|salvador dal|manga|lord of the flies|stupa|ryoan-ji|lascaux|glitter|palais id|paint|alhambra|nazca|longmen grottoes|spirit photography|bob ross|clay and ceramics|shakespeare|taj mahal|hokusai|crayons|leonardo da vinci|museum|sculpture|painting|architecture|fresco)\b",
+        r"\b(andy warhol|art|impressionism|sistine chapel|mona lisa|chalk|odyssey|salvador dal|manga|lord of the flies|stupa|ryoan-ji|lascaux|glitter|palais id|paint|alhambra|nazca|longmen grottoes|spirit photography|bob ross|clay and ceramics|shakespeare|taj mahal|hokusai|crayons|leonardo da vinci|museum|sculpture|painting|architecture|fresco)\b",
     ),
     (
         "Geography",
-        r"\b(svalbard|puerto princesa|salem, massachusetts|lake hillier|arenal volcano|ha long bay|montezuma castle|blarney stone|ozarks|mammoth cave|surtsey|neuschwanstein|pitch lake|galapagos|antigua|niagra|niagara|death valley|mount roraima|yellowstone|mount everest|dead sea|stockholm|outback|mont saint-michel|harbin|north pole|oceans|mountains|venice|transylvania|sand|barrier reef|tokyo|grand canyon|antarctica|chicago|amazon rainforest|angkor wat|sydney opera house|eiffel tower|machu picchu|volcano|island|river|cave|national park|continent)\b",
+        r"\b(rapa nui|easter island|svalbard|puerto princesa|salem, massachusetts|lake hillier|arenal volcano|ha long bay|montezuma castle|blarney stone|ozarks|mammoth cave|surtsey|neuschwanstein|pitch lake|galapagos|antigua|niagra|niagara|death valley|mount roraima|yellowstone|mount everest|dead sea|stockholm|outback|mont saint-michel|harbin|north pole|oceans|mountains|venice|transylvania|sand|barrier reef|tokyo|grand canyon|antarctica|chicago|amazon rainforest|angkor wat|sydney opera house|eiffel tower|machu picchu|volcano|island|river|cave|national park|continent)\b",
     ),
     (
         "History",
-        r"\b(history|mayflower|kush|aztec|rosetta stone|black sox|apollo 13|alcatraz|alphabet|magna carta|ancient|first road trip|washington monument|hershey|ninja|marine corps|tower of london|king tut|versailles|tikal|stonehenge|pompeii|mythology|christmas|hanukkah|thanksgiving|military|edmund fitzgerald|oak island|olmec|great wall|castle|rome|petra|public schools|moai|fireworks|statue of liberty|mesopotamia|terracotta|cinco de mayo|pyramids|election|witch|salem|labor union|winter olympics)\b",
+        r"\b(vikings|human rights|greek mythology|wampanoag|word \"cool\"|trains|history|mayflower|kush|aztec|rosetta stone|black sox|apollo 13|alcatraz|alphabet|magna carta|ancient|first road trip|washington monument|hershey|ninja|marine corps|tower of london|king tut|versailles|tikal|stonehenge|pompeii|mythology|christmas|hanukkah|thanksgiving|military|edmund fitzgerald|oak island|olmec|great wall|castle|rome|petra|public schools|moai|fireworks|statue of liberty|mesopotamia|terracotta|cinco de mayo|pyramids|election|witch|salem|labor union|winter olympics)\b",
     ),
     (
         "Science",
-        r"\b(science|bioluminescence|nervous system|svalbard|batteries|email|flood|dna|james webb|washing machine|vision|dayglo|solar system|olfactory|auditory|x-ray|microwave|ecological|solar power|dark matter|vacuum|diamond|gardening|fire|satellite|pi\b|ai\b|gold|silver|bronze|asteroid|kindness|circulatory|probability|digestive|volcano|aurora|rock|snow|coniferous|deciduous|tardigrade|electricity|cell|time|water|math|lightning|sleep|steam|magnet|soap|cloud|coral reef|nasa|accidental inventions|brain|units of measurement)\b",
+        r"\b(ice|trains|menstruation|science|bioluminescence|nervous system|svalbard|batteries|email|flood|dna|james webb|washing machine|vision|dayglo|solar system|olfactory|auditory|x-ray|microwave|ecological|solar power|dark matter|vacuum|diamond|gardening|fire|satellite|pi\b|ai\b|gold|silver|bronze|asteroid|kindness|circulatory|probability|digestive|volcano|aurora|rock|snow|coniferous|deciduous|tardigrade|electricity|cell|time|water|math|lightning|sleep|steam|magnet|soap|cloud|coral reef|nasa|accidental inventions|brain|units of measurement)\b",
     ),
 ]
 
@@ -162,6 +162,16 @@ GEO_PINS = [
     ("the Odyssey", {"name": "Ithaca, Greece", "region": "Europe & Arctic", "lat": 38.366, "lng": 20.718}),
     ("Aristotle", {"name": "Athens, Greece", "region": "Europe & Arctic", "lat": 37.983, "lng": 23.727}),
     ("Cleopatra", {"name": "Alexandria, Egypt", "region": "Africa", "lat": 31.200, "lng": 29.918}),
+    ("Arctic Foxes", {"name": "Westfjords, Iceland", "region": "Europe & Arctic", "lat": 65.800, "lng": -22.800}),
+    ("Human Rights Day", {"name": "Paris, France (1948 UN)", "region": "Europe & Arctic", "lat": 48.862, "lng": 2.288}),
+    ("Narwhals", {"name": "Baffin Bay, Arctic", "region": "North America", "lat": 72.500, "lng": -67.000}),
+    ("Vikings", {"name": "L'Anse aux Meadows, Canada", "region": "North America", "lat": 51.596, "lng": -55.533}),
+    ("Fiona the Hippo", {"name": "Cincinnati, Ohio", "region": "North America", "lat": 39.144, "lng": -84.508}),
+    ("JELL-O", {"name": "LeRoy, New York", "region": "North America", "lat": 42.978, "lng": -77.987}),
+    ("Greek Mythology", {"name": "Mount Olympus, Greece", "region": "Europe & Arctic", "lat": 40.085, "lng": 22.358}),
+    ("Rapa Nui/Easter Island", {"name": "Rapa Nui, Chile", "region": "South America", "lat": -27.125, "lng": -109.349}),
+    ("Jimothy", {"name": "Ballard, Seattle, USA", "region": "North America", "lat": 47.669, "lng": -122.385}),
+    ("Wampanoag People", {"name": "Mashpee, Massachusetts", "region": "North America", "lat": 41.649, "lng": -70.481}),
 ]
 
 STOPWORDS = {
@@ -370,9 +380,10 @@ def main():
             "type": "vibe",
             "tagline": "Fresh insights into K–12 science, history, math & literature topics.",
             "episodeGuids": pick_guids([
+                "Greek Mythology", "Vikings", "Wampanoag People", "Human Rights Day",
                 "DNA", "Mayflower", "Magna Carta", "Your Nervous System",
                 "Solar System", "Ancient Rome", "Fun Facts About Pi", "William Shakespeare",
-                "Sir Isaac Newton", "Mesopotamia", "Egyptian Pyramids", "Fun Facts About Cells"
+                "Sir Isaac Newton", "Mesopotamia", "Egyptian Pyramids"
             ]),
         },
         {
@@ -381,10 +392,11 @@ def main():
             "icon": "🥨",
             "color": "#FF4D6D",
             "type": "vibe",
-            "tagline": "Strange origins of ketchup, cotton candy, root beer, toast & more.",
+            "tagline": "Strange origins of gum, JELL-O, stuffing, ketchup, cotton candy & more.",
             "episodeGuids": pick_guids([
+                "Fun Facts About Gum", "Fun Facts About JELL-O", "Fun Facts About Stuffing",
                 "Ketchup", "Cotton Candy", "Root Beer", "Potato Chips", "Pretzels",
-                "Dr Pepper", "Pickles", "Chocolate", "Cheese", "Avocados"
+                "Dr Pepper", "Pickles", "Chocolate", "Cheese"
             ]),
         },
         {
@@ -393,11 +405,11 @@ def main():
             "icon": "🌋",
             "color": "#2EC4B6",
             "type": "vibe",
-            "tagline": "Glowing oceans, pink lakes, immortal tardigrades & moving desert rocks.",
+            "tagline": "Arctic foxes, narwhals, glowing oceans, pink lakes & moving desert rocks.",
             "episodeGuids": pick_guids([
+                "Arctic Foxes", "Narwhals", "Fun Facts About Ice",
                 "Bioluminescence", "Lake Hillier", "Tardigrades", "Sailing Stones",
-                "Surtsey Island", "Octopuses", "Aurora Borealis", "Pitch Lake",
-                "Puerto Princesa", "Axolotls"
+                "Surtsey Island", "Octopuses", "Aurora Borealis", "Pitch Lake", "Axolotls"
             ]),
         },
         {
@@ -668,6 +680,54 @@ def main():
                 ("Sharks", "Every single shark species will suffocate within two minutes if it stops swimming forward.", True, "LIE! While great whites need forward motion, many sharks—like nurse sharks and horn sharks—can pump water over their gills while resting on the ocean floor!"),
             ],
         ),
+        (
+            "Gum, Arctic Foxes & Holiday Movies",
+            [
+                ("Fun Facts About Gum", "If you accidentally swallow chewing gum, it sticks to your stomach lining and takes about seven years to digest.", True, "LIE! Although your body can't digest the rubbery gum base, your digestive muscles move it right through your system in just a few days!"),
+                ("Arctic Foxes", "Weighing just 7 to 11 pounds, Arctic foxes do not even begin to shiver until temperatures plunge below -40 degrees Fahrenheit.", False, "TRUTH! Researchers in the 1950s even saw an Arctic fox sit in -112°F air for a full hour without its core body temperature dropping!"),
+                ("Fun Facts About Elf", "Will Ferrell really ate the maple-syrup spaghetti topped with candy while filming 'Elf'—giving him headaches and trouble sleeping.", False, "TRUTH! While the cotton balls were swapped for undyed cotton candy, the candy-topped maple-syrup spaghetti was 100% real!"),
+            ],
+        ),
+        (
+            "Vikings, Narwhals & Andy Warhol",
+            [
+                ("Vikings", "Viking warriors wore heavy horned iron helmets into battle to intimidate coastal villages across Europe.", True, "LIE! Real Vikings wore practical rounded iron caps—horned helmets were invented in 1876 by costume designer Carl Emil Doepler for a Wagner opera!"),
+                ("Narwhals", "A narwhal's 10-foot spiraling horn is actually an overgrown upper left canine tooth packed with millions of sensory nerves.", False, "TRUTH! Narwhals have no chewing teeth inside their mouths, and their spiraling canine tusk senses water temperature, pressure, and salinity!"),
+                ("Andy Warhol", "When archivists opened Andy Warhol's 610 cardboard Time Capsules, they found a wrapped, mummified ancient Egyptian human foot inside.", False, "TRUTH! Alongside everyday mail and receipts, Warhol had tucked away a mummified foot likely bought at a New York flea market!"),
+            ],
+        ),
+        (
+            "Trains, Greek Myths & Raccoons",
+            [
+                ("Fun Facts About Trains", "Standard 4-foot-8.5-inch railroad tracks were copied directly from the wheel spacing of ancient Roman war chariots.", True, "LIE! That's a famous internet myth—English pioneer George Stephenson actually based the gauge on northern English coal mine wagonways in 1830!"),
+                ("Greek Mythology", "In the original ancient Greek myth, Pandora opened a giant ceramic storage jar (a pithos)—not a box.", False, "TRUTH! Dutch scholar Erasmus of Rotterdam mistranslated 'pithos' into the Latin word for box in 1508, and 'Pandora's box' stuck forever!"),
+                ("Fun Facts About Jimothy", "A viral Seattle raccoon named Jimothy inspired matching donations that raised more than $250,000 for the Ballard Food Bank.", False, "TRUTH! After a painting of Jimothy sold for over $6,500, community matching gifts surged past a quarter of a million dollars!"),
+            ],
+        ),
+        (
+            "Ice, JELL-O & Hippos",
+            [
+                ("Fiona the Hippo", "Even though hippos spend up to 16 hours a day in rivers and pools, they cannot actually swim or float.", False, "TRUTH! Their super-dense bones pull them straight to the bottom so they bound off the riverbed in bouncy underwater leaps!"),
+                ("Fun Facts About JELL-O", "JELL-O was once sold in savory 1964 salad flavors including celery, seasoned tomato, and mixed vegetable.", False, "TRUTH! And it even tinted the color-changing horses in 1939's 'The Wizard of Oz' before becoming Utah's official state snack!"),
+                ("Fun Facts About Ice", "Ice skates glide smoothly only because the sharp blade melts the ice purely through extreme downward pressure.", True, "LIE! Pressure alone isn't enough—ice naturally carries a microscopic disordered liquid-like surface layer that works alongside friction!"),
+            ],
+        ),
+        (
+            "Science Myths & Human History",
+            [
+                ("Menstruation", "Women who live together automatically synchronize their menstrual cycles through airborne pheromones.", True, "LIE! Large modern studies have debunked the 'McClintock effect'—overlapping cycles come down to natural cycle variations and confirmation bias!"),
+                ("Human Rights Day", "The 1948 Universal Declaration of Human Rights holds the Guinness World Record as the most translated document on Earth (578 languages).", False, "TRUTH! And Article 24 even recognizes rest, leisure, and paid vacation as basic human rights!"),
+                ("Wampanoag People", "The very first Bible ever printed in North America (1663) was published in the Wôpanâak language—over a century before an English Bible.", False, "TRUTH! Printed in Cambridge, Massachusetts, that 1663 Bible even helped the Wampanoag Nation revive fluent native speakers starting in 1993!"),
+            ],
+        ),
+        (
+            "Cool Science, Rapa Nui & Stuffing",
+            [
+                ("Fun Facts About Jimothy", "Raccoons dunk their food in water because they are obsessive about washing away dirt and germs before eating.", True, "LIE! Known as 'dousing,' wetting their ultra-sensitive paws softens the skin and amplifies their sense of touch so they can inspect snacks!"),
+                ("Rapa Nui/Easter Island", "Astronauts passing overhead on the International Space Station are sometimes closer to Easter Island than any other humans on Earth.", False, "TRUTH! Rapa Nui sits over 1,200 miles from its nearest inhabited neighbor—making ISS astronauts ~250 miles up closer!"),
+                ("Fun Facts About Stuffing", "An 1807 French cookbook featured a wild stuffing recipe that packed 17 different birds inside one another.", False, "TRUTH! That extravagant banquet dish directly foreshadowed the modern Thanksgiving turducken!"),
+            ],
+        ),
     ]
 
     two_truths = []
@@ -751,6 +811,18 @@ def main():
         ("Skunks", "If a pet gets sprayed by a skunk, skip tomato juice! Wash with a fresh mix of 1 quart 3% hydrogen peroxide, ¼ cup baking soda, and 1 tsp dish soap to actually neutralize the odor molecules.", ["skunks", "pets", "dogs", "cleaning", "chemistry"]),
         ("Volcanoes", "When hiking near active geothermal or volcanic parks like Yellowstone, stay strictly on boardwalks—thin mineral crusts often hide boiling acidic water inches below.", ["travel", "national parks", "safety", "nature", "hiking"]),
         ("Maple Syrup", "Always refrigerate pure maple syrup after opening—unlike corn-syrup blends, real maple syrup has no preservatives and can grow mold at room temperature.", ["maple syrup", "breakfast", "kitchen", "storage", "food"]),
+        ("Fun Facts About Gum", "Press an ice cube onto gum stuck in clothes or carpet to turn the polymers brittle enough to scrape off cleanly—or work cooking oil or creamy peanut butter into hair so gum slides right out without scissors!", ["gum", "cleaning", "laundry", "hair", "lifehack"]),
+        ("Menstruation", "For menstrual cramp relief, place a heating pad or warm water bottle above 104°F on your lower abdomen—it doesn't just relax muscles, it activates TRPV1 receptors that block pain signals at a molecular level.", ["health", "cramps", "heat", "body", "science"]),
+        ("Fun Facts About Ice", "Need to chill a warm drink fast? Stir a couple tablespoons of salt into a bowl of ice and water—freezing-point depression drops the bath well below 32°F and chills a can in just 2 to 5 minutes!", ["ice", "drinks", "party", "kitchen", "science"]),
+        ("Narwhals", "After eating or drinking acidic foods like citrus or soda, rinse your mouth with plain water and wait 30 minutes before brushing so you don't scrub softened tooth enamel.", ["teeth", "dental", "health", "brushing", "enamel"]),
+        ("Andy Warhol", "Steal Andy Warhol's 'Time Capsule' decluttering trick: drop sentimental receipts, tickets, and keepsakes into one labeled box per season, then seal and date it instead of letting clutter pile up.", ["organizing", "clutter", "home", "art", "productivity"]),
+        ("Vikings", "Take a cold-weather cue from the Vikings: layer wool instead of cotton when heading into damp winter weather—wool traps insulating air and stays warm even when wet, while wet cotton drains body heat.", ["winter", "clothing", "wool", "outdoor", "travel"]),
+        ("Fiona the Hippo", "To snap crisp, glare-free photos through aquarium or zoo viewing glass, switch off your camera flash and press the lens directly against the glass to block ambient reflections.", ["photography", "zoo", "travel", "camera", "animals"]),
+        ("Fun Facts About JELL-O", "Want pineapple, kiwi, or papaya in JELL-O? Use canned fruit or briefly boil fresh pieces first—raw enzymes chop gelatin's collagen web apart so it will never set otherwise!", ["jello", "cooking", "dessert", "fruit", "kitchen"]),
+        ("Fun Facts About Trains", "For the smoothest train ride with the least sway or motion sickness, pick a seat near the center of the car away from the wheel bogies and facing forward in the direction of travel.", ["trains", "travel", "commute", "comfort", "motion sickness"]),
+        ("Rapa Nui/Easter Island", "Move heavy furniture without straining your back by 'walking' it like Easter Island statues—gently tilt and pivot one corner forward at a time using leverage and center of gravity instead of brute-force lifting.", ["moving", "home", "furniture", "physics", "diy"]),
+        ("Fun Facts About Jimothy", "Share neighborhoods safely with clever urban raccoons by admiring them from a distance, securing outdoor trash cans with locking lids, and bringing pet food indoors before dusk.", ["raccoons", "wildlife", "pets", "home", "safety"]),
+        ("Fun Facts About Stuffing", "For unbeatable homemade stuffing, dry half-inch bread cubes in a 250°F oven for 40 minutes instead of leaving bread out overnight—and always bake stuffing in its own dish or check that the center hits 165°F!", ["stuffing", "thanksgiving", "cooking", "baking", "food safety"]),
     ]
 
     news_tips = []

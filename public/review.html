@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Content Review &amp; Approval — Fun Facts Daily</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <style>
+    .review-login-card {
+      max-width: 440px;
+      margin: 60px auto;
+      text-align: center;
+    }
+    .draft-editor {
+      border: 1.5px solid var(--line-strong);
+      border-radius: var(--radius-xl);
+      background: var(--surface);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 26px;
+    }
+    .draft-editor--approved {
+      border-color: var(--green);
+    }
+    .draft-section {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-top: 14px;
+    }
+    .draft-section__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .draft-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 700px) {
+      .draft-grid-2 { grid-template-columns: 1fr; }
+    }
+    .draft-cat-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .draft-cat-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .draft-cat-chip input { margin: 0; accent-color: var(--orange); }
+    .draft-actions-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1.5px dashed var(--line-strong);
+    }
+    .redraft-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .redraft-row input { flex: 1 1 220px; }
+    .tt-edit-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .status-pill {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .status-pill--pending { background: var(--sun-soft); color: #92400e; }
+    .status-pill--approved { background: var(--green-soft); color: #166534; }
+    .status-pill--rejected { background: var(--red-soft); color: #991b1b; }
+  </style>
+</head>
+<body>
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="brand-btn" style="cursor:default;">
+        <img src="./icons/logo-192.png" alt="Fun Facts Daily" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">Daily Content Review</span>
+          <span class="brand-sub">Private Host Approval Queue • noindex</span>
+        </span>
+      </div>
+      <div class="header-actions" id="review-header-actions">
+        <a href="./creator-stats.html" class="btn btn--ghost btn--sm">📊 Stats</a>
+        <a href="./" class="btn btn--ghost btn--sm">← Back to Hub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="review-root"></main>
+
+  <script type="module" src="./js/review.js"></script>
+</body>
+</html>

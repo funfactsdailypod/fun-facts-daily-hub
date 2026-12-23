@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ffd-hub-v8';
+const CACHE_NAME = 'ffd-hub-v9';
 const APP_SHELL = [
   './',
   './index.html',

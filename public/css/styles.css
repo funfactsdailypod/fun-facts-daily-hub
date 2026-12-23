@@ -196,6 +196,34 @@ h1, h2, h3, h4 {
   border-radius: 999px;
 }
 
+.patreon-top-bar--member {
+  background: linear-gradient(90deg, #0d2b2a 0%, #133f3b 50%, #0d2b2a 100%);
+  border-bottom-color: var(--teal);
+}
+
+.patreon-member-strip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #e6fffa;
+  font-size: 0.82rem;
+}
+
+.patreon-signout-link {
+  color: var(--sun);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Patreon Ad-Free Edition: strip out Patreon support CTAs & external podcast app links */
+body.is-patreon-edition .podcast-apps-menu,
+body.is-patreon-edition .footer-links a[href*="patreon.com"] {
+  display: none !important;
+}
+
 .site-header {
   position: sticky;
   top: 0;
