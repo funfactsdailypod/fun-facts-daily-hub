@@ -8,6 +8,7 @@ export const SHOW_CONFIG = {
   appleShowUrl: 'https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693',
   appleReviewUrl: 'https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693?action=write-review',
   patreonUrl: 'https://www.patreon.com/cw/FunFactsDailyPod',
+  publicHubUrl: 'https://www.funfactsdailypodcast.com',
   podlinkUrl: 'https://pod.link/1810507693',
   defaultArtwork:
     'https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress',

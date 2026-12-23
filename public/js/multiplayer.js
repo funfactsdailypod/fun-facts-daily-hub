@@ -92,6 +92,10 @@ export class GroupRoomClient {
     if (this.useLocalApi && this.lanBaseUrl && (location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       return this.lanBaseUrl;
     }
+    // Always route Play with Friends QR invites from Patreon to the public no-paywall hub
+    if (location.hostname.toLowerCase().startsWith('patreon.') && SHOW_CONFIG.publicHubUrl) {
+      return `${SHOW_CONFIG.publicHubUrl.replace(/\/+$/, '')}/`;
+    }
     return `${location.origin}${location.pathname}`;
   }
 

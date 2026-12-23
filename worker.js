@@ -706,8 +706,13 @@ export default {
       }
     }
 
-    // 4. Gate Patreon Subdomain (Allow only icons/manifest for gate UI; everything else requires active Patreon cookie!)
+    // 4. Gate Patreon Subdomain (Allow only icons/manifest for gate UI; redirect ?room= invites to public no-paywall hub!)
     if (isPatreonHost && !session) {
+      const roomCode = url.searchParams.get('room');
+      if (roomCode) {
+        const publicBase = (env.PUBLIC_HUB_URL || 'https://www.funfactsdailypodcast.com').replace(/\/+$/, '');
+        return Response.redirect(`${publicBase}/?room=${encodeURIComponent(roomCode)}`, 302);
+      }
       const publicGateAsset =
         url.pathname.startsWith('/icons/') ||
         url.pathname === '/manifest.webmanifest' ||
