@@ -383,7 +383,7 @@ h1, h2, h3, h4 {
   display: none;
 }
 
-@media (max-width: 1020px) {
+@media (max-width: 1120px) {
   .main-nav {
     display: none;
   }
@@ -2396,4 +2396,115 @@ h1, h2, h3, h4 {
   gap: 6px;
   margin-top: 10px;
   padding-right: 4px;
+}
+
+/* ==========================================================================
+   ARCHIVE EXPLORER (Search & Listen Episodes Grid)
+   ========================================================================== */
+.archive-search-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.archive-search-input {
+  flex: 1 1 260px;
+}
+
+.archive-sort-select {
+  width: auto;
+  min-width: 155px;
+  flex-shrink: 0;
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+  .archive-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.archive-ep-card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.archive-ep-card:hover {
+  border-color: var(--sun);
+  box-shadow: var(--shadow-md);
+}
+
+.archive-ep-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.archive-ep-card__art {
+  width: 78px;
+  height: 78px;
+  border-radius: 13px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.archive-ep-card__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.archive-ep-card__date {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.archive-ep-card__title {
+  font-size: 1.05rem;
+  line-height: 1.26;
+  margin-bottom: 3px;
+}
+
+.archive-ep-card__dur {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.archive-ep-card__summary {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.48;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.archive-ep-card__player {
+  margin-top: auto;
+}
+
+.archive-ep-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 4px;
 }

@@ -9,6 +9,7 @@ import {
   formatPubDate
 } from './config.js';
 import { bindGlobalInlinePlayerEvents, renderInlinePlayerHtml } from './player.js';
+import { mountArchiveView } from './archive.js';
 import { mountGlobeView } from './globe.js';
 import { mountPlaylistsView } from './playlists.js';
 import { mountTriviaView } from './trivia.js';
@@ -523,6 +524,11 @@ function renderHomeView(container) {
       <section>
         <h2 class="section-heading" style="margin-top:0;">✨ Explore More Ways to Listen &amp; Play</h2>
         <div class="feature-launchpad">
+          <button type="button" class="launch-card" data-nav="archive">
+            <span class="launch-card__icon">🔎</span>
+            <span class="launch-card__title">Explore the Archives</span>
+            <span class="launch-card__desc">Search every episode by topic or keyword, listen right in the card, and ❤️ your favorites.</span>
+          </button>
           <button type="button" class="launch-card" data-nav="globe">
             <span class="launch-card__icon">🌍</span>
             <span class="launch-card__title">Global Explorer</span>
@@ -604,6 +610,8 @@ function navigate(viewName, opts = {}) {
 
   if (viewName === 'home') {
     renderHomeView(appView);
+  } else if (viewName === 'archive') {
+    mountArchiveView(appView, { episodes, onShareCard: handleShareCard });
   } else if (viewName === 'globe') {
     currentCleanup = mountGlobeView(appView, {
       episodes,

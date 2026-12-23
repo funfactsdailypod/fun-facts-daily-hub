@@ -55,6 +55,19 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     return queueGuids.filter((g) => !uncheckedSet.has(g)).map((g) => epByGuid.get(g)).filter(Boolean);
   }
 
+  function getFullPoolGuids(pl) {
+    if (!pl) return [];
+    if (pl.type === 'category') {
+      return episodes
+        .filter((ep) => (ep.categories || [ep.primaryCategory]).includes(pl.title))
+        .map((ep) => ep.guid);
+    }
+    if (pl.type === 'keyword' && Array.isArray(pl.allMatchingGuids)) {
+      return pl.allMatchingGuids.filter((g) => epByGuid.has(g));
+    }
+    return (pl.episodeGuids || []).filter((g) => epByGuid.has(g));
+  }
+
   function buildKeywordPlaylist(keyword) {
     const q = String(keyword || '').trim().toLowerCase();
     if (!q) {
@@ -78,7 +91,8 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
       color: '#3A86FF',
       type: 'keyword',
       tagline: `Auto-generated playlist with ${matches.length} matching Fun Facts Daily episodes.`,
-      episodeGuids: matches.slice(0, 20).map((e) => e.guid)
+      episodeGuids: matches.slice(0, 15).map((e) => e.guid),
+      allMatchingGuids: matches.map((e) => e.guid)
     };
     activePlaylist = dynamicPl;
     queueGuids = [...dynamicPl.episodeGuids];
@@ -296,6 +310,9 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
       episodeGuids: likedGuids
     };
     const checkedCount = getCheckedEpisodes().length;
+    const fullPoolGuids = getFullPoolGuids(activePlaylist);
+    const hasArchivePool = fullPoolGuids.length > 15;
+    const remainingToLoad = fullPoolGuids.filter((g) => !queueGuids.includes(g)).length;
 
     container.innerHTML = `
       <div class="page-header">
@@ -412,8 +429,10 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
                 ${escapeHtml(activePlaylist.tagline || '')} — Drag rows to reorder, uncheck any episode to skip it, or remove it from the queue.
               </p>
             </div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
               <button type="button" class="btn btn--primary" id="btn-play-queue">▶ Play Checked (${checkedCount})</button>
+              ${hasArchivePool && remainingToLoad > 0 ? `<button type="button" class="btn btn--teal btn--sm" id="btn-load-more-queue">➕ Load More (All ${fullPoolGuids.length})</button>` : ''}
+              ${hasArchivePool ? `<button type="button" class="btn btn--ink btn--sm" id="btn-random-15-queue">🎲 Pull a New 15 at Random</button>` : ''}
               <button type="button" class="btn btn--ghost btn--sm" id="btn-reset-queue">↺ Reset Queue</button>
             </div>
           </div>
@@ -614,6 +633,32 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
       }
       playEpisode(checked[0], { queueEpisodes: checked, playlistName: activePlaylist.title });
       onToast(`🎧 Playing "${activePlaylist.title}" (${checked.length} episodes)`);
+    });
+
+    container.querySelector('#btn-load-more-queue')?.addEventListener('click', () => {
+      const fullPool = getFullPoolGuids(activePlaylist);
+      const existingSet = new Set(queueGuids);
+      const extras = fullPool.filter((g) => !existingSet.has(g));
+      if (!extras.length) {
+        onToast(`All ${fullPool.length} matching episodes are already loaded!`);
+        return;
+      }
+      queueGuids = [...queueGuids, ...extras];
+      persistQueueEdits();
+      questState = null;
+      render();
+      onToast(`➕ Loaded all ${queueGuids.length} "${activePlaylist.title}" episodes from the archive!`);
+    });
+
+    container.querySelector('#btn-random-15-queue')?.addEventListener('click', () => {
+      const fullPool = getFullPoolGuids(activePlaylist);
+      const shuffled = [...fullPool].sort(() => Math.random() - 0.5);
+      queueGuids = shuffled.slice(0, 15);
+      uncheckedSet = new Set();
+      persistQueueEdits();
+      questState = null;
+      render();
+      onToast(`🎲 Pulled a fresh random 15 from all ${fullPool.length} "${activePlaylist.title}" episodes!`);
     });
 
     container.querySelector('#btn-reset-queue')?.addEventListener('click', () => {

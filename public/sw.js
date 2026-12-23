@@ -1,9 +1,10 @@
-const CACHE_NAME = 'ffd-hub-v7';
+const CACHE_NAME = 'ffd-hub-v8';
 const APP_SHELL = [
   './',
   './index.html',
   './css/styles.css',
   './js/app.js',
+  './js/archive.js',
   './js/config.js',
   './js/storage.js',
   './js/likes.js',
