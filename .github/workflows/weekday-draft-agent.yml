@@ -1,0 +1,27 @@
+name: Weekday Episode Draft Agent (Pending Review)
+
+on:
+  schedule:
+    # Runs Monday–Friday at 14:00 UTC (9:00 AM Central / 10:00 AM Eastern)
+    - cron: '0 14 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  draft-new-episodes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check Megaphone RSS & Generate Pending Drafts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REVIEW_ADMIN_PASSWORD: ${{ secrets.REVIEW_ADMIN_PASSWORD }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: node scripts/draft_agent.mjs
