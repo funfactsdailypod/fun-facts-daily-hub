@@ -39,6 +39,7 @@ function defaultState() {
     topicSuggested: false,
     unlockedBadges: [],
     customPlaylists: [],
+    favoritePlaylistIds: [],
     playlistOverrides: {}
   };
 }
@@ -254,7 +255,28 @@ export function saveCustomPlaylist(playlist) {
 
 export function deleteCustomPlaylist(id) {
   state.customPlaylists = state.customPlaylists.filter((p) => p.id !== id);
+  state.favoritePlaylistIds = (state.favoritePlaylistIds || []).filter((fid) => fid !== id);
   persist();
+}
+
+export function toggleFavoritePlaylist(id) {
+  if (!id) return false;
+  state.favoritePlaylistIds = Array.isArray(state.favoritePlaylistIds) ? state.favoritePlaylistIds : [];
+  const idx = state.favoritePlaylistIds.indexOf(id);
+  let favNow = false;
+  if (idx >= 0) {
+    state.favoritePlaylistIds.splice(idx, 1);
+    favNow = false;
+  } else {
+    state.favoritePlaylistIds.unshift(id);
+    favNow = true;
+  }
+  persist();
+  return favNow;
+}
+
+export function isFavoritePlaylist(id) {
+  return Array.isArray(state.favoritePlaylistIds) && state.favoritePlaylistIds.includes(id);
 }
 
 export function savePlaylistOverride(id, orderGuids, uncheckedGuids) {
