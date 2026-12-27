@@ -727,7 +727,7 @@ export default {
     if (isPatreonHost && !session) {
       const roomCode = url.searchParams.get('room');
       if (roomCode) {
-        const publicBase = (env.PUBLIC_HUB_URL || 'https://www.funfactsdailypodcast.com').replace(/\/+$/, '');
+        const publicBase = (env.PUBLIC_HUB_URL || 'https://app.funfactsdailypodcast.com').replace(/\/+$/, '');
         return Response.redirect(`${publicBase}/?room=${encodeURIComponent(roomCode)}`, 302);
       }
       const publicGateAsset =

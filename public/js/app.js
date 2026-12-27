@@ -586,19 +586,39 @@ function renderHomeView(container) {
   renderRandomFactCard();
 }
 
+const VALID_VIEWS = new Set(['home', 'archive', 'globe', 'playlists', 'trivia', 'five-clues', 'two-truths', 'tips', 'suggest']);
+
+function viewFromHash() {
+  const raw = String(window.location.hash || '').replace(/^#\/?/, '').trim().toLowerCase();
+  return VALID_VIEWS.has(raw) ? raw : 'home';
+}
+
 // ============================================================================
-// SPA Router
+// SPA Router (with Hash Deep Links & Native Browser Back/Forward Support)
 // ============================================================================
 function navigate(viewName, opts = {}) {
+  const safeView = VALID_VIEWS.has(viewName) ? viewName : 'home';
   if (currentCleanup) {
     try { currentCleanup(); } catch { /* ignore */ }
     currentCleanup = null;
   }
-  currentView = viewName;
+  currentView = safeView;
+
+  // Keep URL hash synced unless triggered by hashchange itself
+  if (!opts.fromHash && !opts.roomCode) {
+    const targetHash = safeView === 'home' ? '' : `#${safeView}`;
+    if (window.location.hash !== targetHash) {
+      try {
+        history.pushState(null, '', targetHash || `${window.location.pathname}${window.location.search}`);
+      } catch {
+        window.location.hash = targetHash;
+      }
+    }
+  }
 
   // Update active states across desktop nav, mobile drawer, and bottom bar
   document.querySelectorAll('[data-nav]').forEach((el) => {
-    const isMatch = el.getAttribute('data-nav') === viewName;
+    const isMatch = el.getAttribute('data-nav') === safeView;
     if (el.classList.contains('nav-pill') || el.classList.contains('mbb-btn')) {
       el.classList.toggle('is-active', isMatch);
     }
@@ -611,18 +631,18 @@ function navigate(viewName, opts = {}) {
 
   window.scrollTo({ top: 0, behavior: 'instant' });
 
-  if (viewName === 'home') {
+  if (safeView === 'home') {
     renderHomeView(appView);
-  } else if (viewName === 'archive') {
+  } else if (safeView === 'archive') {
     mountArchiveView(appView, { episodes, onShareCard: handleShareCard });
-  } else if (viewName === 'globe') {
+  } else if (safeView === 'globe') {
     currentCleanup = mountGlobeView(appView, {
       episodes,
       worldLand,
       spaceStops: playlistsData?.spaceStops || [],
       onShareCard: handleShareCard
     });
-  } else if (viewName === 'playlists') {
+  } else if (safeView === 'playlists') {
     mountPlaylistsView(appView, {
       episodes,
       playlistsData,
@@ -630,7 +650,7 @@ function navigate(viewName, opts = {}) {
       onToast: showToast,
       onConfetti: fireConfetti
     });
-  } else if (viewName === 'trivia') {
+  } else if (safeView === 'trivia') {
     currentCleanup = mountTriviaView(appView, {
       episodes,
       initialRoomCode: opts.roomCode || '',
@@ -638,7 +658,7 @@ function navigate(viewName, opts = {}) {
       onToast: showToast,
       onConfetti: fireConfetti
     });
-  } else if (viewName === 'five-clues') {
+  } else if (safeView === 'five-clues') {
     currentCleanup = mountFiveCluesView(appView, {
       puzzles: fiveCluesPuzzles,
       episodes,
@@ -646,26 +666,38 @@ function navigate(viewName, opts = {}) {
       onToast: showToast,
       onConfetti: fireConfetti
     });
-  } else if (viewName === 'two-truths') {
+  } else if (safeView === 'two-truths') {
     mountTwoTruthsView(appView, {
       twoTruthsSets,
       episodes,
       onShareCard: handleShareCard,
       onConfetti: fireConfetti
     });
-  } else if (viewName === 'tips') {
+  } else if (safeView === 'tips') {
     mountTipsView(appView, {
       tips,
       episodes,
       onShareCard: handleShareCard
     });
-  } else if (viewName === 'suggest') {
+  } else if (safeView === 'suggest') {
     mountSuggestView(appView, {
       onToast: showToast,
       onConfetti: fireConfetti
     });
   }
 }
+
+window.addEventListener('hashchange', () => {
+  if (!episodes.length) return;
+  const target = viewFromHash();
+  if (target !== currentView) navigate(target, { fromHash: true });
+});
+
+window.addEventListener('popstate', () => {
+  if (!episodes.length) return;
+  const target = viewFromHash();
+  if (target !== currentView) navigate(target, { fromHash: true });
+});
 
 // Global navigation click delegation
 document.addEventListener('click', (e) => {
@@ -1040,13 +1072,13 @@ async function boot() {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
 
-    // Check for deep-linked Play with Friends room code (?room=CODE)
+    // Check for deep-linked Play with Friends room code (?room=CODE) or hash route (#globe, #playlists, etc.)
     const params = new URLSearchParams(window.location.search);
     const roomCode = params.get('room');
     if (roomCode) {
       navigate('trivia', { roomCode });
     } else {
-      navigate('home');
+      navigate(viewFromHash(), { fromHash: true });
     }
   } catch (err) {
     appView.innerHTML = `

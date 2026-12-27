@@ -14,6 +14,94 @@ import { recordEpisodeListen } from './storage.js';
 const audio = new Audio();
 audio.preload = 'metadata';
 
+const RESUME_KEY = 'ffd_hub_resume_v1';
+let resumeMap = loadResumeMap();
+let lastResumeSaveMs = 0;
+
+function loadResumeMap() {
+  try {
+    return JSON.parse(localStorage.getItem(RESUME_KEY) || '{}');
+  } catch {
+    return {};
+  }
+}
+
+function saveResumePosition(guid, seconds, duration) {
+  if (!guid || !Number.isFinite(seconds)) return;
+  if (duration > 0 && seconds >= duration - 12) {
+    delete resumeMap[guid];
+  } else if (seconds >= 8) {
+    resumeMap[guid] = Math.floor(seconds);
+  }
+  // Keep at most 60 recent episode timestamps
+  const keys = Object.keys(resumeMap);
+  if (keys.length > 60) delete resumeMap[keys[0]];
+  try {
+    localStorage.setItem(RESUME_KEY, JSON.stringify(resumeMap));
+  } catch {
+    // ignore
+  }
+}
+
+function updateMediaSessionMetadata(ep) {
+  if (!('mediaSession' in navigator) || !ep) return;
+  try {
+    const artSrc = ep.artworkUrl || SHOW_CONFIG.defaultArtwork;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: ep.title || 'Fun Facts Daily',
+      artist: 'Kyle Wood • Fun Facts Daily',
+      album: ep.primaryCategory || 'Fun Facts Daily Podcast',
+      artwork: [
+        { src: artSrc, sizes: '512x512', type: 'image/png' },
+        { src: './icons/logo-512.png', sizes: '512x512', type: 'image/png' }
+      ]
+    });
+  } catch {
+    // ignore unsupported browsers
+  }
+}
+
+function syncMediaSessionPlayback() {
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.playbackState = !audio.paused && !audio.ended && currentEpisode ? 'playing' : 'paused';
+    if (typeof navigator.mediaSession.setPositionState === 'function' && Number.isFinite(audio.duration) && audio.duration > 0) {
+      navigator.mediaSession.setPositionState({
+        duration: audio.duration,
+        playbackRate: audio.playbackRate || 1,
+        position: Math.min(audio.duration, Math.max(0, audio.currentTime || 0))
+      });
+    }
+  } catch {
+    // ignore
+  }
+}
+
+function initMediaSessionHandlers() {
+  if (!('mediaSession' in navigator)) return;
+  const bind = (action, fn) => {
+    try {
+      navigator.mediaSession.setActionHandler(action, fn);
+    } catch {
+      // ignore unsupported action
+    }
+  };
+  bind('play', () => { if (currentEpisode) { audio.play().catch(() => {}); emitPlayerChange(); } });
+  bind('pause', () => { audio.pause(); emitPlayerChange(); });
+  bind('seekbackward', (details) => seekBy(-(details?.seekOffset || 15)));
+  bind('seekforward', (details) => seekBy(details?.seekOffset || 30));
+  bind('seekto', (details) => {
+    if (typeof details?.seekTime === 'number' && currentEpisode) {
+      audio.currentTime = Math.max(0, details.seekTime);
+      emitPlayerChange();
+    }
+  });
+  bind('previoustrack', () => playPrevInQueue());
+  bind('nexttrack', () => playNextInQueue());
+}
+
+initMediaSessionHandlers();
+
 const SPEED_STEPS = [1, 1.25, 1.5, 2];
 const SLEEP_STEPS = [
   { id: 'off', label: 'Off', mins: 0 },
@@ -132,20 +220,24 @@ export function playEpisode(episode, { startSeconds = null, queueEpisodes = null
   }
 
   const isSame = currentEpisode && currentEpisode.guid === episode.guid;
+  const savedResume = !isSame && startSeconds === null ? Number(resumeMap[episode.guid] || 0) : 0;
+  const effectiveStart = typeof startSeconds === 'number' ? startSeconds : (savedResume >= 8 ? savedResume : null);
+
   if (!isSame) {
     currentEpisode = episode;
     listenSecondsAccum = 0;
     episodeCountedGuid = null;
     audio.src = episode.audioUrl;
     audio.load();
+    updateMediaSessionMetadata(episode);
   }
 
   audio.playbackRate = SPEED_STEPS[speedIdx];
 
   const applyStartAndPlay = () => {
-    if (typeof startSeconds === 'number' && startSeconds >= 0) {
+    if (typeof effectiveStart === 'number' && effectiveStart >= 0) {
       try {
-        audio.currentTime = startSeconds;
+        audio.currentTime = effectiveStart;
       } catch {
         // seek after loadedmetadata
       }
@@ -155,11 +247,11 @@ export function playEpisode(episode, { startSeconds = null, queueEpisodes = null
     if (p && typeof p.catch === 'function') p.catch(() => {});
   };
 
-  if (!isSame && typeof startSeconds === 'number' && startSeconds > 0) {
+  if (!isSame && typeof effectiveStart === 'number' && effectiveStart > 0) {
     const onMeta = () => {
       audio.removeEventListener('loadedmetadata', onMeta);
       try {
-        audio.currentTime = Math.min(startSeconds, Math.max(0, (audio.duration || startSeconds + 5) - 5));
+        audio.currentTime = Math.min(effectiveStart, Math.max(0, (audio.duration || effectiveStart + 5) - 5));
         audio.playbackRate = SPEED_STEPS[speedIdx];
       } catch {
         // ignore
@@ -235,10 +327,15 @@ export function stopAndClosePlayer() {
   emitPlayerChange();
 }
 
-audio.addEventListener('play', emitPlayerChange);
-audio.addEventListener('pause', emitPlayerChange);
-audio.addEventListener('loadedmetadata', emitPlayerChange);
+audio.addEventListener('play', () => { syncMediaSessionPlayback(); emitPlayerChange(); });
+audio.addEventListener('pause', () => {
+  if (currentEpisode) saveResumePosition(currentEpisode.guid, audio.currentTime, audio.duration);
+  syncMediaSessionPlayback();
+  emitPlayerChange();
+});
+audio.addEventListener('loadedmetadata', () => { syncMediaSessionPlayback(); emitPlayerChange(); });
 audio.addEventListener('ended', () => {
+  if (currentEpisode) saveResumePosition(currentEpisode.guid, audio.duration || 99999, audio.duration || 99999);
   if (currentEpisode && episodeCountedGuid !== currentEpisode.guid) {
     episodeCountedGuid = currentEpisode.guid;
     const isNew = recordEpisodeListen(currentEpisode);
@@ -273,6 +370,11 @@ audio.addEventListener('timeupdate', () => {
       if (isNew) {
         window.dispatchEvent(new CustomEvent('ffd:listen-credited', { detail: currentEpisode }));
       }
+    }
+    if (now - lastResumeSaveMs >= 5000) {
+      lastResumeSaveMs = now;
+      saveResumePosition(currentEpisode.guid, audio.currentTime, audio.duration);
+      syncMediaSessionPlayback();
     }
   } else {
     lastTimeUpdateMs = now;

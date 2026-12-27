@@ -278,39 +278,134 @@ export function mountGlobeView(container, { episodes, worldLand, spaceStops = []
     canvas.height = Math.max(280, Math.round(rect.height * dpr));
   }
 
+  // Biome-inspired realistic Earth colors per country/continent
+  const ARID_COUNTRIES = new Set([
+    'Algeria', 'Libya', 'Egypt', 'Mali', 'Niger', 'Chad', 'Sudan', 'Mauritania', 'Western Sahara', 'Morocco', 'Tunisia',
+    'Saudi Arabia', 'Oman', 'Yemen', 'United Arab Emirates', 'Qatar', 'Kuwait', 'Iraq', 'Jordan', 'Syria', 'Iran',
+    'Turkmenistan', 'Uzbekistan', 'Kazakhstan', 'Mongolia', 'Namibia', 'Botswana', 'Australia', 'Somalia', 'Eritrea'
+  ]);
+  const ICE_COUNTRIES = new Set(['Antarctica', 'Greenland', 'Iceland']);
+
+  function getCountryFill(country) {
+    const name = country.n || '';
+    const cont = country.c || '';
+    if (ICE_COUNTRIES.has(name)) return '#e8f1f8';
+    if (ARID_COUNTRIES.has(name)) return name === 'Australia' ? '#c99b6d' : '#cbb682';
+    if (cont === 'Africa') return '#5c9355';
+    if (cont === 'South America') return '#3f8a4f';
+    if (cont === 'Europe') return '#5d9b65';
+    if (cont === 'Asia') return '#568f5c';
+    if (cont === 'Oceania') return '#4b9664';
+    return '#4e915b'; // North America & default
+  }
+
+  // Properly clips a geographic polygon ring onto the visible front hemisphere of the 3D sphere
+  function traceClippedRing(ring, cx, cy, R) {
+    const projected = [];
+    let anyVisible = false;
+    let allVisible = true;
+    for (let i = 0; i < ring.length; i++) {
+      const [lng, lat] = ring[i];
+      const p = project(lat, lng, cx, cy, R);
+      projected.push(p);
+      if (p.z > 0) anyVisible = true;
+      else allVisible = false;
+    }
+    if (!anyVisible) return false;
+
+    ctx.beginPath();
+    if (allVisible) {
+      ctx.moveTo(projected[0].x, projected[0].y);
+      for (let i = 1; i < projected.length; i++) {
+        ctx.lineTo(projected[i].x, projected[i].y);
+      }
+      ctx.closePath();
+      return true;
+    }
+
+    // Clip front-facing segments & trace rim arcs cleanly when crossing the horizon
+    const outPts = [];
+    const n = projected.length;
+    const toRim = (ax, ay, az, bx, by, bz) => {
+      const t = az / (az - bz);
+      const ix = ax + (bx - ax) * t - cx;
+      const iy = ay + (by - ay) * t - cy;
+      const len = Math.hypot(ix, iy) || 1;
+      return { x: cx + (ix / len) * R, y: cy + (iy / len) * R, onRim: true, angle: Math.atan2(iy, ix) };
+    };
+
+    for (let i = 0; i < n; i++) {
+      const a = projected[i];
+      const b = projected[(i + 1) % n];
+      const aIn = a.z >= 0;
+      const bIn = b.z >= 0;
+      if (aIn) {
+        outPts.push({ x: a.x, y: a.y, onRim: false });
+        if (!bIn) outPts.push(toRim(a.x, a.y, a.z, b.x, b.y, b.z));
+      } else if (bIn) {
+        outPts.push(toRim(a.x, a.y, a.z, b.x, b.y, b.z));
+      }
+    }
+
+    if (outPts.length < 3) return false;
+
+    ctx.moveTo(outPts[0].x, outPts[0].y);
+    for (let i = 1; i < outPts.length; i++) {
+      const prev = outPts[i - 1];
+      const curr = outPts[i];
+      if (prev.onRim && curr.onRim) {
+        let diff = curr.angle - prev.angle;
+        while (diff > Math.PI) diff -= Math.PI * 2;
+        while (diff < -Math.PI) diff += Math.PI * 2;
+        const steps = Math.max(2, Math.ceil(Math.abs(diff) / 0.14));
+        for (let s = 1; s <= steps; s++) {
+          const ang = prev.angle + (diff * s) / steps;
+          ctx.lineTo(cx + Math.cos(ang) * R, cy + Math.sin(ang) * R);
+        }
+      } else {
+        ctx.lineTo(curr.x, curr.y);
+      }
+    }
+    ctx.closePath();
+    return true;
+  }
+
   function drawGlobe() {
     const w = canvas.width;
     const h = canvas.height;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const cx = w / 2;
     const cy = h / 2;
-    const baseR = Math.min(w, h) * 0.41;
+    const baseR = Math.min(w, h) * 0.42;
     const R = baseR * zoom;
 
     ctx.clearRect(0, 0, w, h);
 
-    // Subtle stars
-    ctx.fillStyle = 'rgba(255,255,255,0.45)';
-    for (let i = 0; i < 36; i++) {
-      const sx = ((i * 197) % 100) / 100 * w;
-      const sy = ((i * 313 + 41) % 100) / 100 * h;
-      ctx.fillRect(sx, sy, 1.5 * dpr, 1.5 * dpr);
+    // Subtle deep-space starfield
+    for (let i = 0; i < 48; i++) {
+      const sx = (((i * 197 + 13) % 100) / 100) * w;
+      const sy = (((i * 313 + 41) % 100) / 100) * h;
+      const sz = (i % 4 === 0 ? 2 : 1.2) * dpr;
+      ctx.fillStyle = i % 5 === 0 ? 'rgba(255,240,200,0.65)' : 'rgba(255,255,255,0.42)';
+      ctx.fillRect(sx, sy, sz, sz);
     }
 
-    // Atmosphere outer glow
-    const halo = ctx.createRadialGradient(cx, cy, R * 0.92, cx, cy, R * 1.18);
-    halo.addColorStop(0, 'rgba(58, 174, 255, 0.34)');
-    halo.addColorStop(1, 'rgba(58, 174, 255, 0)');
+    // Realistic atmospheric Fresnel outer glow
+    const halo = ctx.createRadialGradient(cx, cy, R * 0.94, cx, cy, R * 1.18);
+    halo.addColorStop(0, 'rgba(92, 198, 255, 0.42)');
+    halo.addColorStop(0.45, 'rgba(56, 152, 240, 0.16)');
+    halo.addColorStop(1, 'rgba(56, 152, 240, 0)');
     ctx.fillStyle = halo;
     ctx.beginPath();
     ctx.arc(cx, cy, R * 1.18, 0, Math.PI * 2);
     ctx.fill();
 
-    // Ocean Sphere
-    const ocean = ctx.createRadialGradient(cx - R * 0.3, cy - R * 0.3, R * 0.1, cx, cy, R);
-    ocean.addColorStop(0, '#2a8bd4');
-    ocean.addColorStop(0.55, '#135796');
-    ocean.addColorStop(1, '#092a4f');
+    // Realistic Earth Ocean Sphere with sunlit bathymetric depth
+    const ocean = ctx.createRadialGradient(cx - R * 0.34, cy - R * 0.32, R * 0.06, cx, cy, R);
+    ocean.addColorStop(0, '#2a85c9');
+    ocean.addColorStop(0.42, '#145a9e');
+    ocean.addColorStop(0.82, '#0c3b6e');
+    ocean.addColorStop(1, '#061d3d');
 
     ctx.save();
     ctx.beginPath();
@@ -319,13 +414,13 @@ export function mountGlobeView(container, { episodes, worldLand, spaceStops = []
     ctx.fill();
     ctx.clip();
 
-    // Graticule lines
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
-    ctx.lineWidth = 1 * dpr;
+    // Subtle Graticule Lines
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
+    ctx.lineWidth = 0.9 * dpr;
     for (let lat = -60; lat <= 60; lat += 30) {
       ctx.beginPath();
       let started = false;
-      for (let lng = -180; lng <= 180; lng += 6) {
+      for (let lng = -180; lng <= 180; lng += 5) {
         const p = project(lat, lng, cx, cy, R);
         if (p.z > 0) {
           if (!started) { ctx.moveTo(p.x, p.y); started = true; }
@@ -339,7 +434,7 @@ export function mountGlobeView(container, { episodes, worldLand, spaceStops = []
     for (let lng = -180; lng < 180; lng += 30) {
       ctx.beginPath();
       let started = false;
-      for (let lat = -84; lat <= 84; lat += 6) {
+      for (let lat = -85; lat <= 85; lat += 5) {
         const p = project(lat, lng, cx, cy, R);
         if (p.z > 0) {
           if (!started) { ctx.moveTo(p.x, p.y); started = true; }
@@ -351,55 +446,56 @@ export function mountGlobeView(container, { episodes, worldLand, spaceStops = []
       ctx.stroke();
     }
 
-    // Continents from offline world-land.json
-    const polys = worldLand?.polygons || [];
-    ctx.fillStyle = '#38b48b';
-    ctx.strokeStyle = '#7ce2b8';
-    ctx.lineWidth = 1.1 * dpr;
-    for (const ring of polys) {
-      ctx.beginPath();
-      let hasVisible = false;
-      let started = false;
-      for (let i = 0; i < ring.length; i++) {
-        const [lng, lat] = ring[i];
-        const p = project(lat, lng, cx, cy, R);
-        if (p.z > -0.15) {
-          if (p.z > 0) hasVisible = true;
-          // Clamp slightly back-facing vertices to horizon rim so polygons stay crisp
-          let px = p.x;
-          let py = p.y;
-          if (p.z < 0) {
-            const dx = px - cx;
-            const dy = py - cy;
-            const len = Math.hypot(dx, dy) || 1;
-            px = cx + (dx / len) * R;
-            py = cy + (dy / len) * R;
+    // Real Natural Earth 110m 177 Countries (with fallback to legacy polygons)
+    const countries = worldLand?.countries || [];
+    if (countries.length) {
+      ctx.lineWidth = 0.75 * dpr;
+      ctx.lineJoin = 'round';
+      for (const country of countries) {
+        ctx.fillStyle = getCountryFill(country);
+        ctx.strokeStyle = ICE_COUNTRIES.has(country.n) ? 'rgba(180, 210, 232, 0.65)' : 'rgba(18, 48, 38, 0.34)';
+        for (const ring of country.r) {
+          if (traceClippedRing(ring, cx, cy, R)) {
+            ctx.fill();
+            ctx.stroke();
           }
-          if (!started) { ctx.moveTo(px, py); started = true; }
-          else ctx.lineTo(px, py);
         }
       }
-      if (hasVisible) {
-        ctx.closePath();
-        ctx.fill();
-        ctx.stroke();
+    } else {
+      const polys = worldLand?.polygons || [];
+      ctx.fillStyle = '#4e915b';
+      ctx.strokeStyle = '#9be0b0';
+      ctx.lineWidth = 1 * dpr;
+      for (const ring of polys) {
+        if (traceClippedRing(ring, cx, cy, R)) {
+          ctx.fill();
+          ctx.stroke();
+        }
       }
     }
 
-    // Subtle specular highlight
-    const spec = ctx.createRadialGradient(cx - R * 0.35, cy - R * 0.35, R * 0.05, cx, cy, R);
-    spec.addColorStop(0, 'rgba(255,255,255,0.18)');
-    spec.addColorStop(0.5, 'rgba(255,255,255,0)');
-    spec.addColorStop(1, 'rgba(0,0,0,0.32)');
-    ctx.fillStyle = spec;
+    // Subtle sunlit spherical shading + inner atmospheric haze along limb
+    const sunShade = ctx.createRadialGradient(cx - R * 0.36, cy - R * 0.34, R * 0.08, cx, cy, R * 1.05);
+    sunShade.addColorStop(0, 'rgba(255, 252, 235, 0.16)');
+    sunShade.addColorStop(0.55, 'rgba(255, 255, 255, 0)');
+    sunShade.addColorStop(0.86, 'rgba(0, 18, 42, 0.22)');
+    sunShade.addColorStop(1, 'rgba(0, 10, 28, 0.48)');
+    ctx.fillStyle = sunShade;
     ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+
+    const innerAtmo = ctx.createRadialGradient(cx, cy, R * 0.84, cx, cy, R);
+    innerAtmo.addColorStop(0, 'rgba(125, 211, 252, 0)');
+    innerAtmo.addColorStop(1, 'rgba(125, 211, 252, 0.32)');
+    ctx.fillStyle = innerAtmo;
+    ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+
     ctx.restore();
 
-    // Globe rim stroke
+    // Crisp atmospheric rim outline
     ctx.beginPath();
     ctx.arc(cx, cy, R, 0, Math.PI * 2);
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.28)';
-    ctx.lineWidth = 1.5 * dpr;
+    ctx.strokeStyle = 'rgba(147, 217, 255, 0.45)';
+    ctx.lineWidth = 1.4 * dpr;
     ctx.stroke();
 
     // Draw Episode Pins

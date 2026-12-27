@@ -8,9 +8,10 @@ const REGIONS = ['', 'North America', 'South America', 'Europe & Arctic', 'Afric
 
 let adminPassword = sessionStorage.getItem(SESSION_KEY) || '';
 let drafts = [];
+let communityPlaylists = [];
 let staticGuids = new Set();
 let undraftedRssEpisodes = [];
-let activeTab = 'pending'; // pending | approved | rejected | rss
+let activeTab = 'pending'; // pending | approved | rejected | community
 let backendMode = 'supabase'; // supabase | local
 
 function getSupabaseEndpoint() {
@@ -135,6 +136,49 @@ async function deleteDraftFromBackend(guid) {
     return;
   }
   await rpcCall('ffd_admin_delete_draft', { p_password: adminPassword, p_guid: guid });
+}
+
+async function loadCommunityPlaylistsForReview() {
+  const endpoint = getSupabaseEndpoint();
+  const key = String(CLOUD_CONFIG.supabaseAnonKey || '').trim();
+  if (backendMode === 'supabase' && endpoint && key) {
+    try {
+      const res = await fetch(`${endpoint}/public_playlists?select=*&order=created_at.desc&limit=100`, {
+        headers: { apikey: key, Authorization: `Bearer ${key}` }
+      });
+      if (res.ok) {
+        const rows = await res.json();
+        if (Array.isArray(rows)) {
+          communityPlaylists = rows;
+          return;
+        }
+      }
+    } catch {
+      // fallback below
+    }
+  }
+  try {
+    const res = await fetch('/api/public-playlists');
+    if (res.ok) {
+      const data = await res.json();
+      communityPlaylists = Array.isArray(data.playlists) ? data.playlists : [];
+    }
+  } catch {
+    communityPlaylists = [];
+  }
+}
+
+async function deleteCommunityPlaylistAdmin(id) {
+  if (backendMode === 'local') {
+    const res = await fetch('/api/public-playlists', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'delete', password: adminPassword, id })
+    });
+    if (!res.ok) throw new Error('Could not delete playlist locally.');
+    return;
+  }
+  await rpcCall('ffd_admin_delete_public_playlist', { p_password: adminPassword, p_id: id });
 }
 
 async function fetchRecentRssEpisodes() {
@@ -546,11 +590,35 @@ function renderDashboard() {
       <button type="button" class="region-pill ${activeTab === 'pending' ? 'is-active' : ''}" data-rev-tab="pending">🕒 Pending Review (${pending.length})</button>
       <button type="button" class="region-pill ${activeTab === 'approved' ? 'is-active' : ''}" data-rev-tab="approved">✅ Approved &amp; Live (${approved.length})</button>
       <button type="button" class="region-pill ${activeTab === 'rejected' ? 'is-active' : ''}" data-rev-tab="rejected">🚫 Archived (${rejected.length})</button>
+      <button type="button" class="region-pill ${activeTab === 'community' ? 'is-active' : ''}" data-rev-tab="community">🌐 Community Playlists (${communityPlaylists.length})</button>
     </div>
 
     <div id="drafts-list">
       ${
-        visibleDrafts.length
+        activeTab === 'community'
+          ? communityPlaylists.length
+            ? `<div class="card">
+                <h3 style="font-size:1.15rem;margin-bottom:12px;">🌐 Public Community Playlists Moderation</h3>
+                <div style="display:flex;flex-direction:column;gap:8px;">
+                  ${communityPlaylists.map((pl) => {
+                    const epsArr = Array.isArray(pl.episode_guids) ? pl.episode_guids : (pl.episodeGuids || []);
+                    const creator = pl.creator_name || pl.creatorName || 'Curious Listener';
+                    const likes = Number(pl.likes_count ?? pl.likesCount ?? 0);
+                    return `
+                      <div class="queue-row">
+                        <span style="font-size:1.5rem;">${escapeHtml(pl.icon || '🌐')}</span>
+                        <div class="queue-info">
+                          <div class="queue-title">${escapeHtml(pl.title)}</div>
+                          <div class="queue-sub">By ${escapeHtml(creator)} • ${epsArr.length} episodes • ❤️ ${likes} likes${pl.tagline ? ` — ${escapeHtml(pl.tagline)}` : ''}</div>
+                        </div>
+                        <button type="button" class="btn btn--ghost btn--sm" style="color:var(--red);" data-del-comm-pl="${escapeHtml(pl.id)}">🗑 Remove</button>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </div>`
+            : `<div class="card" style="text-align:center;padding:40px 20px;color:var(--ink-muted);">No public community playlists submitted yet.</div>`
+          : visibleDrafts.length
           ? visibleDrafts.map(renderDraftCardHtml).join('')
           : `<div class="card" style="text-align:center;padding:40px 20px;color:var(--ink-muted);">
               <div style="font-size:2rem;margin-bottom:6px;">${activeTab === 'pending' ? '🎉' : '📂'}</div>
@@ -650,6 +718,24 @@ function bindDashboardEvents() {
     });
   });
 
+  document.querySelectorAll('[data-del-comm-pl]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const pid = btn.getAttribute('data-del-comm-pl');
+      const target = communityPlaylists.find((p) => p.id === pid);
+      if (!confirm(`Remove public playlist "${target?.title || pid}" from the community library?`)) return;
+      btn.disabled = true;
+      try {
+        await deleteCommunityPlaylistAdmin(pid);
+        communityPlaylists = communityPlaylists.filter((p) => p.id !== pid);
+        showToast('🗑 Removed public community playlist.');
+        renderDashboard();
+      } catch (err) {
+        showToast(`Remove failed: ${err.message}`);
+        btn.disabled = false;
+      }
+    });
+  });
+
   // Per-card Save / Approve / Archive / Delete / Redraft
   document.querySelectorAll('[data-draft-guid]').forEach((cardEl) => {
     const guid = cardEl.getAttribute('data-draft-guid');
@@ -730,7 +816,7 @@ function bindDashboardEvents() {
 async function loadDashboardData() {
   root.innerHTML = `<div class="loading-shell"><div class="loading-spinner"></div><p>Loading your review queue...</p></div>`;
   try {
-    const [epsRes] = await Promise.all([fetch('./data/episodes.json'), loadAllDrafts()]);
+    const [epsRes] = await Promise.all([fetch('./data/episodes.json'), loadAllDrafts(), loadCommunityPlaylistsForReview()]);
     const staticEps = await epsRes.json();
     staticGuids = new Set(staticEps.map((e) => e.guid));
     // Auto-check RSS for newly published undrafted episodes in the background
