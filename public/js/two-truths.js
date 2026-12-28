@@ -3,7 +3,7 @@ import { renderInlinePlayerHtml } from './player.js';
 import { renderLikeBtnHtml } from './likes.js';
 import { getState, recordTwoTruthsResult } from './storage.js';
 
-export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShareCard, onConfetti }) {
+export function mountTwoTruthsView(container, { twoTruthsSets, episodes, initialSetId = '', onShareCard, onConfetti }) {
   const epByGuid = new Map(episodes.map((e) => [e.guid, e]));
 
   let currentSet = null;
@@ -11,16 +11,21 @@ export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShare
   let pickedCardId = null;
   let revealed = false;
 
+  function loadSet(targetSet) {
+    currentSet = targetSet || twoTruthsSets[0];
+    shuffledCards = [...currentSet.cards].sort(() => Math.random() - 0.5);
+    pickedCardId = null;
+    revealed = false;
+    render();
+  }
+
   function loadNextSet() {
     const played = getState().twoTruthsPlayedIds || [];
     const unseen = twoTruthsSets.filter((s) => !played.includes(s.id));
     const pool = unseen.length ? unseen : twoTruthsSets;
     const filtered = pool.length > 1 && currentSet ? pool.filter((s) => s.id !== currentSet.id) : pool;
-    currentSet = filtered[Math.floor(Math.random() * filtered.length)] || twoTruthsSets[0];
-    shuffledCards = [...currentSet.cards].sort(() => Math.random() - 0.5);
-    pickedCardId = null;
-    revealed = false;
-    render();
+    const next = filtered[Math.floor(Math.random() * filtered.length)] || twoTruthsSets[0];
+    loadSet(next);
   }
 
   function handlePickCard(cardId) {
@@ -150,6 +155,7 @@ export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShare
         if (!card) return;
         onShareCard({
           kind: 'two-truths',
+          episodeGuid: card.guid,
           badge: card.isLie ? '🎭 FACT OR FICTION • LIE!' : '🎭 FACT OR FICTION • TRUTH!',
           title: card.statement,
           body: card.revealNote,
@@ -163,14 +169,17 @@ export function mountTwoTruthsView(container, { twoTruthsSets, episodes, onShare
       const lieCard = shuffledCards.find((c) => c.isLie);
       onShareCard({
         kind: 'two-truths',
+        twoTruthsSetId: currentSet.id,
         badge: spottedLie ? '🕵️ SPOTTED THE LIE! (+100 PTS)' : '🎭 TWO TRUTHS & A LIE',
         title: `Theme: ${currentSet.title}`,
-        body: `The sneaky lie was: "${lieCard?.statement || ''}" — ${lieCard?.revealNote || ''}`,
-        footer: 'Can you spot the lie on Fun Facts Daily?',
-        shareText: `🎭 Fun Facts Daily — Two Truths & a Lie (${currentSet.title})\n${spottedLie ? '🕵️ I spotted the lie!' : '😜 That one tricked me!'}\nTry to beat me at the Fun Facts Daily Hub!`
+        body: `Can you tell fact from fiction in this 3-card round? Tap or scan to play "${currentSet.title}" without spoilers!`,
+        footer: 'Fun Facts Daily — Two Truths & a Lie',
+        shareText: `🎭 Fun Facts Daily — Two Truths & a Lie (${currentSet.title})\n${spottedLie ? '🕵️ I spotted the lie!' : '😜 That one tricked me!'}`
       });
     });
   }
 
-  loadNextSet();
+  const deepLinkedSet = initialSetId ? twoTruthsSets.find((s) => s.id === initialSetId) : null;
+  if (deepLinkedSet) loadSet(deepLinkedSet);
+  else loadNextSet();
 }

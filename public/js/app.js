@@ -45,6 +45,7 @@ let isPatreonEdition = false;
 let patreonAdFreeByTitle = null;
 
 let currentView = 'home';
+let currentSpotlightGuid = '';
 let currentCleanup = null;
 let currentRandomEp = null;
 let deferredInstallPrompt = null;
@@ -327,6 +328,7 @@ function openScorecardModal() {
     const earned = cur.unlockedBadges.length;
     handleShareCard({
       kind: 'universal-scorecard',
+      hashRoute: 'home',
       badge: `${avatar.emoji} UNIVERSAL LISTENER SCORECARD`,
       title: cur.profile.name,
       stats: {
@@ -486,6 +488,7 @@ function renderHomeView(container) {
     host.querySelector('#btn-share-random-fact')?.addEventListener('click', () => {
       handleShareCard({
         kind: 'fact',
+        episodeGuid: ep.guid,
         badge: `🎲 FUN FACT • ${ep.primaryCategory.toUpperCase()}`,
         title: ep.topic,
         body: ep.factoid,
@@ -575,6 +578,7 @@ function renderHomeView(container) {
   container.querySelector('#btn-share-latest')?.addEventListener('click', () => {
     handleShareCard({
       kind: 'episode',
+      episodeGuid: latestEp.guid,
       badge: '🎙️ LATEST EPISODE',
       title: latestEp.title,
       body: latestEp.shortFact,
@@ -586,15 +590,138 @@ function renderHomeView(container) {
   renderRandomFactCard();
 }
 
-const VALID_VIEWS = new Set(['home', 'archive', 'globe', 'playlists', 'trivia', 'five-clues', 'two-truths', 'tips', 'suggest']);
+// ============================================================================
+// DIRECT EPISODE SPOTLIGHT VIEW (#ep=<GUID> from Shared Cards & QR Codes)
+// ============================================================================
+function renderEpisodeSpotlightView(container, ep) {
+  if (!ep) {
+    renderHomeView(container);
+    return;
+  }
 
-function viewFromHash() {
-  const raw = String(window.location.hash || '').replace(/^#\/?/, '').trim().toLowerCase();
-  return VALID_VIEWS.has(raw) ? raw : 'home';
+  const related = (ep.relatedGuids || [])
+    .map((g) => epByGuid.get(g))
+    .filter((r) => r && r.guid !== ep.guid)
+    .slice(0, 2);
+  while (related.length < 2) {
+    const fallback = pickRandomEpisode(ep.guid);
+    if (fallback && !related.some((r) => r.guid === fallback.guid)) related.push(fallback);
+    else break;
+  }
+
+  container.innerHTML = `
+    <div class="home-stack">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <button type="button" class="btn btn--ghost btn--sm" data-nav="home">← Back to Home</button>
+        <button type="button" class="btn btn--ghost btn--sm" data-nav="archive">🔎 Browse All ${episodes.length} Episodes</button>
+      </div>
+
+      <section class="latest-hero" aria-label="Shared Episode">
+        <div class="latest-hero__art-wrap">
+          <img src="${escapeHtml(ep.artworkUrl || SHOW_CONFIG.defaultArtwork)}" alt="${escapeHtml(ep.title)}" class="latest-hero__art" />
+          <span class="latest-hero__live-pill">🎯 Shared Episode</span>
+        </div>
+        <div class="latest-hero__content">
+          <div class="latest-hero__meta">
+            <span class="cat-badge" style="background:var(--sun);">${escapeHtml(ep.primaryCategory || 'Episode')}</span>
+            ${ep.pubDate ? `<span>📅 ${formatPubDate(ep.pubDate)}</span>` : ''}
+            <span>⏱ ${formatDuration(ep.durationSec)}</span>
+            <div style="margin-left:auto;display:flex;align-items:center;gap:6px;">
+              ${renderLikeBtnHtml(ep.guid, 'episode')}
+              <button type="button" class="btn btn--share" id="btn-share-spotlight">📣 Share</button>
+            </div>
+          </div>
+          <h1 class="latest-hero__title">${escapeHtml(ep.title)}</h1>
+          <p class="latest-hero__teaser">${escapeHtml(ep.factoid || ep.shortFact || '')}</p>
+          ${renderInlinePlayerHtml(ep, { label: 'Listen to this episode' })}
+        </div>
+      </section>
+
+      <section class="card">
+        <h3 class="rabbit-hole__heading" style="margin-top:0;">🐇 Go further down the rabbit hole</h3>
+        <div class="rabbit-hole__grid">
+          ${related
+            .map(
+              (rel) => `
+            <button type="button" class="related-ep-card" data-spotlight-guid="${escapeHtml(rel.guid)}">
+              <img src="${escapeHtml(rel.artworkUrl || SHOW_CONFIG.defaultArtwork)}" alt="${escapeHtml(rel.title)}" class="related-ep-card__art" loading="lazy" />
+              <div class="related-ep-card__info">
+                <div class="related-ep-card__cat">${escapeHtml(rel.primaryCategory)} • ${formatDuration(rel.durationSec)}</div>
+                <div class="related-ep-card__title">${escapeHtml(rel.title)}</div>
+              </div>
+            </button>
+          `
+            )
+            .join('')}
+          <button type="button" class="new-fact-tile" data-nav="trivia">
+            <span class="new-fact-tile__icon">⚡</span>
+            <span>Play Trivia Challenge</span>
+            <span style="font-family:var(--font-body);font-size:0.76rem;font-weight:600;color:var(--ink-soft);">Test your knowledge!</span>
+          </button>
+        </div>
+      </section>
+    </div>
+  `;
+
+  container.querySelector('#btn-share-spotlight')?.addEventListener('click', () => {
+    handleShareCard({
+      kind: 'episode',
+      episodeGuid: ep.guid,
+      badge: `🎧 ${String(ep.primaryCategory || 'EPISODE').toUpperCase()}`,
+      title: ep.title,
+      body: ep.factoid || ep.shortFact || '',
+      footer: 'Listen on Fun Facts Daily Official Hub',
+      shareText: `🎧 Check out "${ep.title}" on Fun Facts Daily!\n\n${ep.shortFact || ep.factoid || ''}`
+    });
+  });
+
+  container.querySelectorAll('[data-spotlight-guid]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const g = btn.getAttribute('data-spotlight-guid');
+      navigate('episode', { episodeGuid: g });
+    });
+  });
+}
+
+const VALID_VIEWS = new Set(['home', 'archive', 'globe', 'playlists', 'trivia', 'five-clues', 'two-truths', 'tips', 'suggest', 'episode']);
+
+function routeFromHash() {
+  const raw = String(window.location.hash || '').replace(/^#\/?/, '').trim();
+  if (/^ep=/i.test(raw)) {
+    const guid = decodeURIComponent(raw.slice(3)).trim();
+    if (guid) return { view: 'episode', episodeGuid: guid };
+  }
+  if (/^pl=/i.test(raw)) {
+    const playlistId = decodeURIComponent(raw.slice(3)).trim();
+    if (playlistId) return { view: 'playlists', playlistId };
+  }
+  if (/^kw=/i.test(raw)) {
+    const keyword = decodeURIComponent(raw.slice(3)).trim();
+    if (keyword) return { view: 'playlists', keyword };
+  }
+  if (/^mix=/i.test(raw)) {
+    const [idsPart, ...rest] = raw.slice(4).split('&t=');
+    const prefixes = decodeURIComponent(idsPart || '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const title = rest.length ? decodeURIComponent(rest.join('&t=')).trim() : '';
+    if (prefixes.length) return { view: 'playlists', mix: { prefixes, title } };
+  }
+  if (/^tip=/i.test(raw)) {
+    const tipId = decodeURIComponent(raw.slice(4)).trim();
+    if (tipId) return { view: 'tips', tipId };
+  }
+  if (/^two-truths=/i.test(raw)) {
+    const twoTruthsSetId = decodeURIComponent(raw.slice(11)).trim();
+    if (twoTruthsSetId) return { view: 'two-truths', twoTruthsSetId };
+  }
+  const lower = raw.toLowerCase();
+  return { view: VALID_VIEWS.has(lower) && lower !== 'episode' ? lower : 'home' };
 }
 
 // ============================================================================
-// SPA Router (with Hash Deep Links & Native Browser Back/Forward Support)
+// SPA Router (with Hash Deep Links: #ep=, #pl=, #kw=, #mix=, #tip=, #two-truths=)
 // ============================================================================
 function navigate(viewName, opts = {}) {
   const safeView = VALID_VIEWS.has(viewName) ? viewName : 'home';
@@ -603,10 +730,27 @@ function navigate(viewName, opts = {}) {
     currentCleanup = null;
   }
   currentView = safeView;
+  currentSpotlightGuid = safeView === 'episode' ? String(opts.episodeGuid || '') : '';
 
   // Keep URL hash synced unless triggered by hashchange itself
   if (!opts.fromHash && !opts.roomCode) {
-    const targetHash = safeView === 'home' ? '' : `#${safeView}`;
+    let targetHash = '';
+    if (safeView === 'episode' && opts.episodeGuid) {
+      targetHash = `#ep=${encodeURIComponent(opts.episodeGuid)}`;
+    } else if (safeView === 'playlists' && opts.playlistId) {
+      targetHash = `#pl=${encodeURIComponent(opts.playlistId)}`;
+    } else if (safeView === 'playlists' && opts.keyword) {
+      targetHash = `#kw=${encodeURIComponent(opts.keyword)}`;
+    } else if (safeView === 'playlists' && opts.mix?.prefixes?.length) {
+      const tPart = opts.mix.title ? `&t=${encodeURIComponent(opts.mix.title)}` : '';
+      targetHash = `#mix=${opts.mix.prefixes.join(',')}${tPart}`;
+    } else if (safeView === 'tips' && opts.tipId) {
+      targetHash = `#tip=${encodeURIComponent(opts.tipId)}`;
+    } else if (safeView === 'two-truths' && opts.twoTruthsSetId) {
+      targetHash = `#two-truths=${encodeURIComponent(opts.twoTruthsSetId)}`;
+    } else if (safeView !== 'home') {
+      targetHash = `#${safeView}`;
+    }
     if (window.location.hash !== targetHash) {
       try {
         history.pushState(null, '', targetHash || `${window.location.pathname}${window.location.search}`);
@@ -617,8 +761,9 @@ function navigate(viewName, opts = {}) {
   }
 
   // Update active states across desktop nav, mobile drawer, and bottom bar
+  const navHighlight = safeView === 'episode' ? 'archive' : safeView;
   document.querySelectorAll('[data-nav]').forEach((el) => {
-    const isMatch = el.getAttribute('data-nav') === safeView;
+    const isMatch = el.getAttribute('data-nav') === navHighlight;
     if (el.classList.contains('nav-pill') || el.classList.contains('mbb-btn')) {
       el.classList.toggle('is-active', isMatch);
     }
@@ -631,7 +776,10 @@ function navigate(viewName, opts = {}) {
 
   window.scrollTo({ top: 0, behavior: 'instant' });
 
-  if (safeView === 'home') {
+  if (safeView === 'episode') {
+    const targetEp = epByGuid.get(opts.episodeGuid) || episodes[0];
+    renderEpisodeSpotlightView(appView, targetEp);
+  } else if (safeView === 'home') {
     renderHomeView(appView);
   } else if (safeView === 'archive') {
     mountArchiveView(appView, { episodes, onShareCard: handleShareCard });
@@ -646,6 +794,9 @@ function navigate(viewName, opts = {}) {
     mountPlaylistsView(appView, {
       episodes,
       playlistsData,
+      initialPlaylistId: opts.playlistId || '',
+      initialKeyword: opts.keyword || '',
+      initialMix: opts.mix || null,
       onShareCard: handleShareCard,
       onToast: showToast,
       onConfetti: fireConfetti
@@ -670,6 +821,7 @@ function navigate(viewName, opts = {}) {
     mountTwoTruthsView(appView, {
       twoTruthsSets,
       episodes,
+      initialSetId: opts.twoTruthsSetId || '',
       onShareCard: handleShareCard,
       onConfetti: fireConfetti
     });
@@ -677,6 +829,7 @@ function navigate(viewName, opts = {}) {
     mountTipsView(appView, {
       tips,
       episodes,
+      initialTipId: opts.tipId || '',
       onShareCard: handleShareCard
     });
   } else if (safeView === 'suggest') {
@@ -689,14 +842,14 @@ function navigate(viewName, opts = {}) {
 
 window.addEventListener('hashchange', () => {
   if (!episodes.length) return;
-  const target = viewFromHash();
-  if (target !== currentView) navigate(target, { fromHash: true });
+  const r = routeFromHash();
+  navigate(r.view, { ...r, fromHash: true });
 });
 
 window.addEventListener('popstate', () => {
   if (!episodes.length) return;
-  const target = viewFromHash();
-  if (target !== currentView) navigate(target, { fromHash: true });
+  const r = routeFromHash();
+  navigate(r.view, { ...r, fromHash: true });
 });
 
 // Global navigation click delegation
@@ -1022,6 +1175,8 @@ async function refreshLiveLatestEpisode() {
       epByGuid.set(freshEp.guid, freshEp);
       if (currentView === 'home') {
         renderHomeView(appView);
+      } else if (currentView === 'episode' && currentSpotlightGuid === freshEp.guid) {
+        renderEpisodeSpotlightView(appView, freshEp);
       }
     }
   } catch {
@@ -1072,13 +1227,26 @@ async function boot() {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
 
-    // Check for deep-linked Play with Friends room code (?room=CODE) or hash route (#globe, #playlists, etc.)
+    // Check for deep-linked Play with Friends room code (?room=CODE), query params (?ep=, ?pl=, ?kw=, ?tip=), or hash routes (#ep=, #pl=, #kw=, #mix=, #tip=, #two-truths=)
     const params = new URLSearchParams(window.location.search);
     const roomCode = params.get('room');
+    const epParam = params.get('ep');
+    const plParam = params.get('pl');
+    const kwParam = params.get('kw');
+    const tipParam = params.get('tip');
     if (roomCode) {
       navigate('trivia', { roomCode });
+    } else if (epParam) {
+      navigate('episode', { episodeGuid: epParam });
+    } else if (plParam) {
+      navigate('playlists', { playlistId: plParam });
+    } else if (kwParam) {
+      navigate('playlists', { keyword: kwParam });
+    } else if (tipParam) {
+      navigate('tips', { tipId: tipParam });
     } else {
-      navigate(viewFromHash(), { fromHash: true });
+      const r = routeFromHash();
+      navigate(r.view, { ...r, fromHash: true });
     }
   } catch (err) {
     appView.innerHTML = `

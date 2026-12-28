@@ -287,11 +287,12 @@ export function mountFiveCluesView(container, { puzzles, episodes, onShareCard, 
       }).join('');
       onShareCard({
         kind: 'fact',
+        episodeGuid: p.guid,
         badge: status === 'won' ? `🔍 5 CLUES • SOLVED IN ${revealedClues}/5 (+${earnedPoints} PTS)` : '🔍 5 CLUES, 1 TOPIC',
         title: `Mystery Topic: ${p.topic}`,
         body: `${grid}\n\n${p.funTakeaway || p.clues[0]}`,
         footer: `From: ${p.title}`,
-        shareText: `🔍 Fun Facts Daily — 5 Clues, 1 Topic\n${grid}\n${status === 'won' ? `Solved in ${revealedClues}/5 clues (+${earnedPoints} pts)!` : 'Stumped on this one!'}\n🎧 Play at Fun Facts Daily Hub!`
+        shareText: `🔍 Fun Facts Daily — 5 Clues, 1 Topic\n${grid}\n${status === 'won' ? `Solved in ${revealedClues}/5 clues (+${earnedPoints} pts)!` : 'Stumped on this one!'}`
       });
     });
   }

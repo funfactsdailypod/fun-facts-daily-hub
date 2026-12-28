@@ -192,6 +192,7 @@ export function mountGlobeView(container, { episodes, worldLand, spaceStops = []
     selectedEl.querySelector('#globe-share-btn')?.addEventListener('click', () => {
       onShareCard({
         kind: 'episode',
+        episodeGuid: ep.guid,
         badge: badgeText,
         title: ep.title,
         body: ep.factoid,

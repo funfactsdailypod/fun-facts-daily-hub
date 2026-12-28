@@ -104,6 +104,7 @@ export function mountArchiveView(container, { episodes, onShareCard }) {
         if (!ep) return;
         onShareCard({
           kind: 'episode',
+          episodeGuid: ep.guid,
           badge: `🎧 ${String(ep.primaryCategory || 'EPISODE').toUpperCase()}`,
           title: ep.title,
           body: ep.shortFact || ep.factoid || '',

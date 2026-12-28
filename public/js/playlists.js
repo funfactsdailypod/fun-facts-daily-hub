@@ -21,7 +21,10 @@ import {
 const BUILDER_ICONS = ['⭐', '🎧', '🚗', '🍕', '🐾', '🚀', '🧠', '🌍', '🎵', '🏛️'];
 const SHELF_LIMIT = 10;
 
-export function mountPlaylistsView(container, { episodes, playlistsData, onShareCard, onToast, onConfetti }) {
+export function mountPlaylistsView(
+  container,
+  { episodes, playlistsData, initialPlaylistId = '', initialKeyword = '', initialMix = null, onShareCard, onToast, onConfetti }
+) {
   const epByGuid = new Map(episodes.map((e) => [e.guid, e]));
 
   let communityPlaylists = getCachedCommunityPlaylists();
@@ -201,6 +204,67 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     onToast(`📋 Copied ${builderSelectedGuids.length} episodes into the builder — customize & save!`);
   }
 
+  function getPlaylistShareLinkSpec(pl) {
+    if (!pl) return { hashRoute: 'playlists' };
+    if (pl.type === 'keyword' && pl.keyword) {
+      return { playlistKeyword: pl.keyword };
+    }
+    if (pl.type === 'vibe' || pl.type === 'category' || pl.type === 'community' || pl.visibility === 'public') {
+      return { playlistId: pl.id };
+    }
+    // Private custom playlists, shared mixes, or My Liked Episodes -> encode exact episode lineup
+    const guids = (activePlaylist?.id === pl.id && queueGuids.length ? getCheckedEpisodes().map((e) => e.guid) : pl.episodeGuids) || [];
+    const prefixes = guids.slice(0, 20).map((g) => String(g).slice(0, 8));
+    if (prefixes.length) {
+      return { playlistMix: { title: pl.title, prefixes } };
+    }
+    return { hashRoute: 'playlists' };
+  }
+
+  function openSharePlaylistCard(pl) {
+    if (!pl) return;
+    const isCurrent = activePlaylist?.id === pl.id;
+    const eps = (isCurrent ? getCheckedEpisodes() : (pl.episodeGuids || []).map((g) => epByGuid.get(g)).filter(Boolean));
+    const linkSpec = getPlaylistShareLinkSpec(pl);
+    const trackPreview = eps.slice(0, 4).map((e, i) => `${i + 1}. ${e.title}`);
+    if (eps.length > 4) {
+      trackPreview.push(`+ ${eps.length - 4} more episodes in this playlist`);
+    }
+    onShareCard({
+      kind: 'playlist',
+      ...linkSpec,
+      badge: `${pl.icon || '🎧'} PLAYLIST • ${eps.length} EPISODE${eps.length === 1 ? '' : 'S'}`,
+      title: pl.title,
+      body: pl.tagline || `Listen to ${eps.length} curated Fun Facts Daily episodes & take the Trivia Quest!`,
+      trackPreview,
+      footer: pl.creatorName ? `Curated by ${pl.creatorName} • Fun Facts Daily` : 'Fun Facts Daily — Official Podcast Hub',
+      shareText: `🎧 Check out the "${pl.title}" playlist on Fun Facts Daily (${eps.length} episodes)!\n${pl.tagline || ''}`
+    });
+  }
+
+  function buildSharedMixPlaylist(mix) {
+    if (!mix || !Array.isArray(mix.prefixes) || !mix.prefixes.length) return null;
+    const matched = [];
+    for (const pref of mix.prefixes) {
+      const clean = String(pref || '').trim().toLowerCase();
+      if (!clean) continue;
+      const found = episodes.find((e) => String(e.guid || '').toLowerCase().startsWith(clean));
+      if (found && !matched.some((m) => m.guid === found.guid)) {
+        matched.push(found);
+      }
+    }
+    if (!matched.length) return null;
+    return {
+      id: `mix-${mix.prefixes.slice(0, 3).join('-')}`,
+      title: mix.title || 'Shared Custom Playlist',
+      icon: '🎁',
+      color: '#3A86FF',
+      type: 'shared-mix',
+      tagline: `Shared Fun Facts Daily lineup with ${matched.length} hand-picked episode${matched.length === 1 ? '' : 's'}.`,
+      episodeGuids: matched.map((e) => e.guid)
+    };
+  }
+
   function buildKeywordPlaylist(keyword) {
     const q = String(keyword || '').trim().toLowerCase();
     if (!q) {
@@ -220,6 +284,7 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     const dynamicPl = {
       id: `kw-${q.replace(/[^a-z0-9]+/g, '-')}`,
       title: `Instant Mix: "${keyword.trim()}"`,
+      keyword: keyword.trim(),
       icon: '🔍',
       color: '#3A86FF',
       type: 'keyword',
@@ -356,6 +421,7 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
       host.querySelector('#btn-share-quest-card')?.addEventListener('click', () => {
         onShareCard({
           kind: 'playlist-scorecard',
+          ...getPlaylistShareLinkSpec(activePlaylist),
           badge: '🏁 PLAYLIST TRIVIA QUEST',
           title: questState.playlistTitle,
           results: [...questState.results],
@@ -755,9 +821,10 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
               <button type="button" class="btn btn--primary" id="btn-play-queue">▶ Play Checked (${checkedCount})</button>
-              ${activePlaylist.type !== 'liked' && activePlaylist.type !== 'keyword' ? `
+              <button type="button" class="btn btn--share" id="btn-share-active-pl">📣 Share Playlist</button>
+              ${activePlaylist.type !== 'liked' && activePlaylist.type !== 'keyword' && activePlaylist.type !== 'shared-mix' ? `
                 <button type="button" class="btn btn--share" id="btn-fav-active-pl">
-                  ${activeIsFav ? '❤️ Favorited' : '🤍 Favorite Playlist'}
+                  ${activeIsFav ? '❤️ Favorited' : '🤍 Favorite'}
                 </button>
               ` : ''}
               <button type="button" class="btn btn--ghost btn--sm" id="btn-copy-customize-pl" title="Make your own editable copy of this playlist">📋 Copy &amp; Customize</button>
@@ -1004,6 +1071,10 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     }
 
     // Active Playlist Controls
+    container.querySelector('#btn-share-active-pl')?.addEventListener('click', () => {
+      openSharePlaylistCard(activePlaylist);
+    });
+
     container.querySelector('#btn-fav-active-pl')?.addEventListener('click', () => {
       handleTogglePlaylistFav(activePlaylist.id);
     });
@@ -1142,10 +1213,35 @@ export function mountPlaylistsView(container, { episodes, playlistsData, onShare
     });
   }
 
-  // Initial load + background community playlists sync
-  loadPlaylist(activePlaylist, { scroll: false });
+  // Initial load (supports deep links: #pl=<id>, #kw=<word>, #mix=<prefixes>) + community sync
+  let pendingCommunityPlId = '';
+  if (initialKeyword) {
+    buildKeywordPlaylist(initialKeyword);
+  } else if (initialMix) {
+    const mixPl = buildSharedMixPlaylist(initialMix);
+    loadPlaylist(mixPl || activePlaylist, { scroll: Boolean(mixPl) });
+  } else if (initialPlaylistId) {
+    const targetPl = findPlaylistById(initialPlaylistId);
+    if (targetPl) {
+      loadPlaylist(targetPl, { scroll: true });
+    } else {
+      pendingCommunityPlId = initialPlaylistId;
+      loadPlaylist(activePlaylist, { scroll: false });
+    }
+  } else {
+    loadPlaylist(activePlaylist, { scroll: false });
+  }
+
   fetchCommunityPlaylists().then((list) => {
     communityPlaylists = list;
+    if (pendingCommunityPlId) {
+      const found = findPlaylistById(pendingCommunityPlId);
+      pendingCommunityPlId = '';
+      if (found) {
+        loadPlaylist(found, { scroll: true });
+        return;
+      }
+    }
     render();
   });
 }

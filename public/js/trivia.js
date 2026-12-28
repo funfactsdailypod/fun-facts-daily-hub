@@ -595,6 +595,7 @@ export function mountTriviaView(container, { episodes, initialRoomCode = '', onS
         const ep = currentSoloEp;
         onShareCard({
           kind: 'fact',
+          episodeGuid: ep.guid,
           badge: `⚡ TRIVIA • ${ep.primaryCategory.toUpperCase()}`,
           title: ep.trivia.question,
           body: ep.trivia.explanation,

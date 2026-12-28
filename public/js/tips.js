@@ -3,10 +3,13 @@ import { renderInlinePlayerHtml } from './player.js';
 import { pickWeightedItem, renderLikeBtnHtml } from './likes.js';
 import { recordTipFlipped } from './storage.js';
 
-export function mountTipsView(container, { tips, episodes, onShareCard }) {
+export function mountTipsView(container, { tips, episodes, initialTipId = '', onShareCard }) {
   const epByGuid = new Map(episodes.map((e) => [e.guid, e]));
 
-  let featuredTip = pickWeightedItem(tips, (t) => t.guid) || tips[0];
+  let featuredTip =
+    (initialTipId && tips.find((t) => t.id === initialTipId)) ||
+    pickWeightedItem(tips, (t) => t.guid) ||
+    tips[0];
   let searchQuery = '';
   const flippedIds = new Set();
 
@@ -55,6 +58,7 @@ export function mountTipsView(container, { tips, episodes, onShareCard }) {
     host.querySelector('#btn-share-featured-tip')?.addEventListener('click', () => {
       onShareCard({
         kind: 'tip',
+        tipId: featuredTip.id,
         badge: `💡 NEWS YOU CAN USE • ${featuredTip.topic.toUpperCase()}`,
         title: `Everyday Tip from ${featuredTip.topic}`,
         body: featuredTip.tip,
@@ -146,6 +150,7 @@ export function mountTipsView(container, { tips, episodes, onShareCard }) {
         if (!tip) return;
         onShareCard({
           kind: 'tip',
+          tipId: tip.id,
           badge: `💡 NEWS YOU CAN USE • ${tip.topic.toUpperCase()}`,
           title: tip.episodeTitle,
           body: tip.tip,
