@@ -3,6 +3,8 @@ import { renderInlinePlayerHtml } from './player.js';
 import { pickWeightedItem, renderLikeBtnHtml } from './likes.js';
 import { recordTipFlipped } from './storage.js';
 
+const TIPS_PAGE_SIZE = 24;
+
 export function mountTipsView(container, { tips, episodes, initialTipId = '', onShareCard }) {
   const epByGuid = new Map(episodes.map((e) => [e.guid, e]));
 
@@ -11,6 +13,7 @@ export function mountTipsView(container, { tips, episodes, initialTipId = '', on
     pickWeightedItem(tips, (t) => t.guid) ||
     tips[0];
   let searchQuery = '';
+  let visibleCount = TIPS_PAGE_SIZE;
   const flippedIds = new Set();
 
   function pickRandomFeatured() {
@@ -71,6 +74,7 @@ export function mountTipsView(container, { tips, episodes, initialTipId = '', on
   function renderGallery() {
     const grid = container.querySelector('#tips-gallery-grid');
     const countEl = container.querySelector('#tips-count-badge');
+    const paginationHost = container.querySelector('#tips-pagination-host');
     if (!grid) return;
 
     const filtered = getFilteredTips();
@@ -78,10 +82,12 @@ export function mountTipsView(container, { tips, episodes, initialTipId = '', on
 
     if (!filtered.length) {
       grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--ink-muted);">No tips matched "${escapeHtml(searchQuery)}". Try keywords like <em>sleep</em>, <em>kitchen</em>, <em>coffee</em>, <em>dogs</em>, or <em>travel</em>!</div>`;
+      if (paginationHost) paginationHost.innerHTML = '';
       return;
     }
 
-    grid.innerHTML = filtered.map((tip) => {
+    const visibleTips = filtered.slice(0, visibleCount);
+    grid.innerHTML = visibleTips.map((tip) => {
       const ep = epByGuid.get(tip.guid) || tip;
       const isFlipped = flippedIds.has(tip.id);
       return `
@@ -159,6 +165,42 @@ export function mountTipsView(container, { tips, episodes, initialTipId = '', on
         });
       });
     });
+
+    if (paginationHost) {
+      const remaining = filtered.length - visibleTips.length;
+      if (remaining > 0) {
+        const nextBatch = Math.min(TIPS_PAGE_SIZE, remaining);
+        paginationHost.innerHTML = `
+          <div style="text-align:center;margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:10px;">
+            <div style="font-size:0.86rem;color:var(--ink-muted);font-weight:600;">
+              Showing ${visibleTips.length} of ${filtered.length} episode tips
+            </div>
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+              <button type="button" class="btn btn--primary" id="btn-tips-load-more">
+                ➕ Load More Tips (+${nextBatch})
+              </button>
+              <button type="button" class="btn btn--ghost" id="btn-tips-show-all">
+                Show All ${filtered.length}
+              </button>
+            </div>
+          </div>
+        `;
+        paginationHost.querySelector('#btn-tips-load-more')?.addEventListener('click', () => {
+          visibleCount += TIPS_PAGE_SIZE;
+          renderGallery();
+        });
+        paginationHost.querySelector('#btn-tips-show-all')?.addEventListener('click', () => {
+          visibleCount = filtered.length;
+          renderGallery();
+        });
+      } else {
+        paginationHost.innerHTML = `
+          <div style="text-align:center;margin-top:20px;font-size:0.84rem;color:var(--ink-muted);font-weight:600;">
+            Showing all ${filtered.length} episode tips ✨
+          </div>
+        `;
+      }
+    }
   }
 
   container.innerHTML = `
@@ -181,15 +223,18 @@ export function mountTipsView(container, { tips, episodes, initialTipId = '', on
     </div>
 
     <div class="tips-gallery" id="tips-gallery-grid"></div>
+    <div id="tips-pagination-host"></div>
   `;
 
   container.querySelector('#tips-search-input')?.addEventListener('input', (e) => {
     searchQuery = e.target.value;
+    visibleCount = TIPS_PAGE_SIZE;
     renderGallery();
   });
 
   container.querySelector('#tips-search-clear')?.addEventListener('click', () => {
     searchQuery = '';
+    visibleCount = TIPS_PAGE_SIZE;
     const inp = container.querySelector('#tips-search-input');
     if (inp) inp.value = '';
     renderGallery();
