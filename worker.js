@@ -1,8 +1,9 @@
 /**
  * Cloudflare Worker entry point for Fun Facts Daily Official Podcast Hub.
- * Serves BOTH:
- *   1) Public Hub (e.g. app.funfactsdailypod.com)
- *   2) Ad-Free Patreon Supporter Hub (patreon.funfactsdailypodcast.com) — protected by official Patreon OAuth 2.0
+ * Serves ALL THREE domains cleanly from one Worker:
+ *   1) Official Podcast Website / Landing Page (www.funfactsdailypodcast.com & funfactsdailypodcast.com) -> /landing.html
+ *   2) Free Interactive Web App (app.funfactsdailypodcast.com) -> /index.html
+ *   3) Ad-Free Patreon Supporter Hub (patreon.funfactsdailypodcast.com) -> protected by official Patreon OAuth 2.0
  *
  * Plus edge APIs:
  *   - GET  /api/latest-rss           -> Metadata-only newest episode from Megaphone RSS
@@ -723,7 +724,25 @@ export default {
       }
     }
 
-    // 4. Gate Patreon Subdomain (Allow only icons/manifest for gate UI; redirect ?room= invites to public no-paywall hub!)
+    // 4. Official Landing Page on www.funfactsdailypodcast.com & apex funfactsdailypodcast.com
+    const host = url.hostname.toLowerCase();
+    const isLandingHost =
+      host === 'www.funfactsdailypodcast.com' ||
+      host === 'funfactsdailypodcast.com' ||
+      host === 'www.funfactsdailypod.com' ||
+      host === 'funfactsdailypod.com';
+
+    if (isLandingHost && (url.pathname === '/' || url.pathname === '/index.html')) {
+      const publicBase = (env.PUBLIC_HUB_URL || 'https://app.funfactsdailypodcast.com').replace(/\/+$/, '');
+      const roomCode = url.searchParams.get('room');
+      if (roomCode) {
+        return Response.redirect(`${publicBase}/?room=${encodeURIComponent(roomCode)}`, 302);
+      }
+      const landingUrl = new URL('/landing.html', url.origin);
+      return env.ASSETS.fetch(new Request(landingUrl.toString(), request));
+    }
+
+    // 5. Gate Patreon Subdomain (Allow only icons/manifest for gate UI; redirect ?room= invites to public no-paywall hub!)
     if (isPatreonHost && !session) {
       const roomCode = url.searchParams.get('room');
       if (roomCode) {
@@ -742,7 +761,7 @@ export default {
       }
     }
 
-    // 5. Serve static assets from ./public
+    // 6. Serve static assets from ./public
     return env.ASSETS.fetch(request);
   }
 };

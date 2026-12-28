@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fun Facts Daily with Kyle Wood — Official Podcast Website</title>
+  <meta
+    name="description"
+    content="Just the good stuff. Official website for Fun Facts Daily with Kyle Wood, an Airwave Media podcast. Launch the interactive Free Web App or sign in with Patreon for 100% ad-free listening."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Fun Facts Daily" />
+  <meta property="og:title" content="Fun Facts Daily with Kyle Wood — Official Podcast Website" />
+  <meta
+    property="og:description"
+    content="Just the good stuff. Explore 435+ episodes, spin the 3D Global Explorer, build playlists, play trivia & deduction games—free or 100% ad-free on Patreon!"
+  />
+  <meta property="og:url" content="https://www.funfactsdailypodcast.com/" />
+  <meta property="og:image" content="https://www.funfactsdailypodcast.com/icons/logo-512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Fun Facts Daily with Kyle Wood" />
+  <meta
+    name="twitter:description"
+    content="Just the good stuff. An Airwave Media podcast — launch the interactive hub free or sign in with Patreon for 100% ad-free listening."
+  />
+  <meta name="twitter:image" content="https://www.funfactsdailypodcast.com/icons/logo-512.png" />
+  <meta name="theme-color" content="#FFD23F" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --bg-subtle: #F2EFE7;
+      --surface: #FFFFFF;
+      --ink: #181824;
+      --ink-soft: #4E5064;
+      --ink-muted: #7B7E95;
+      --sun: #FFD23F;
+      --sun-soft: #FFF6D1;
+      --orange: #FF7A00;
+      --orange-soft: #FFEAD5;
+      --teal: #00A896;
+      --teal-soft: #E0F7F4;
+      --coral: #FF4D6D;
+      --cobalt: #3A86FF;
+      --line: rgba(24, 24, 36, 0.1);
+      --line-strong: rgba(24, 24, 36, 0.16);
+      --shadow-sm: 0 3px 10px rgba(24, 24, 36, 0.06);
+      --shadow-md: 0 12px 32px rgba(24, 24, 36, 0.09);
+      --shadow-lg: 0 22px 54px rgba(24, 24, 36, 0.13);
+      --font-display: 'Fredoka', system-ui, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink);
+      background: var(--bg);
+      background-image:
+        radial-gradient(circle at 10% 8%, rgba(255, 210, 63, 0.24), transparent 34%),
+        radial-gradient(circle at 90% 18%, rgba(0, 168, 150, 0.14), transparent 36%),
+        radial-gradient(circle at 75% 88%, rgba(255, 122, 0, 0.1), transparent 38%);
+      background-attachment: fixed;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    h1, h2, h3, h4 { font-family: var(--font-display); margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+    a { color: inherit; }
+
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-family: var(--font-body);
+      font-weight: 800;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--sun {
+      background: var(--sun);
+      color: var(--ink);
+      border-color: rgba(24, 24, 36, 0.14);
+      box-shadow: 0 6px 18px rgba(255, 180, 0, 0.34);
+    }
+    .btn--sun:hover { background: #ffda57; box-shadow: 0 10px 24px rgba(255, 180, 0, 0.42); }
+    .btn--ink {
+      background: var(--ink);
+      color: var(--sun);
+      box-shadow: 0 6px 18px rgba(24, 24, 36, 0.24);
+    }
+    .btn--ink:hover { background: #27273b; }
+    .btn--teal {
+      background: var(--teal);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(0, 168, 150, 0.28);
+    }
+    .btn--teal:hover { background: #009282; }
+    .btn--ghost {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+    .btn--ghost:hover { border-color: var(--ink); background: var(--bg-subtle); }
+    .btn--sm { padding: 9px 15px; font-size: 0.85rem; border-radius: 11px; }
+
+    /* Header */
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 244, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-bar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+      padding: 10px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .brand__logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 2px solid var(--sun);
+      box-shadow: 0 4px 12px rgba(255, 122, 0, 0.22);
+    }
+    .brand__name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      display: block;
+      line-height: 1.05;
+    }
+    .brand__sub {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--orange);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      padding: 7px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .nav-links a:hover { background: var(--bg-subtle); color: var(--ink); }
+    .nav-ctas {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    @media (max-width: 1020px) {
+      .nav-links { display: none; }
+    }
+    @media (max-width: 560px) {
+      .nav-ctas .btn--ghost { display: none; }
+    }
+
+    /* Eyebrow Pill */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--sun-soft);
+      color: #9a3412;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 48px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    @media (max-width: 880px) {
+      .hero { padding: 36px 0 32px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+    .hero__title {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      line-height: 1.06;
+      margin-bottom: 14px;
+    }
+    .hero__title span {
+      background: linear-gradient(120deg, var(--orange), #e11d48);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero__lead {
+      font-size: 1.08rem;
+      color: var(--ink-soft);
+      margin: 0 0 26px;
+      max-width: 56ch;
+    }
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .hero__subnote {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+    .hero__subnote a {
+      color: var(--orange);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .hero__stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+    .hero-stat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      color: var(--ink);
+    }
+    .hero-stat span {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero Latest Episode Showcase Card */
+    .ep-showcase {
+      background: var(--surface);
+      border: 2px solid var(--line);
+      border-top: 6px solid var(--sun);
+      border-radius: 26px;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+    .ep-showcase__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--teal-soft);
+      color: #006d60;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .ep-showcase__art-row {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .ep-showcase__art {
+      width: 108px;
+      height: 108px;
+      border-radius: 18px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 2px solid var(--line);
+      box-shadow: var(--shadow-sm);
+    }
+    .ep-showcase__title {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+    .ep-showcase__meta {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+    .ep-showcase__desc {
+      margin: 0 0 18px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .ep-showcase__btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 480px) {
+      .ep-showcase__art-row { flex-direction: column; align-items: flex-start; }
+      .ep-showcase__btns { grid-template-columns: 1fr; }
+    }
+
+    /* Sections */
+    .section {
+      padding: 54px 0;
+    }
+    .section--tint {
+      background: rgba(255, 255, 255, 0.55);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .section__head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 34px;
+    }
+    .section__title {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      margin-bottom: 10px;
+    }
+    .section__desc {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+    }
+
+    /* Editions Comparison (Free vs Patreon Ad-Free) */
+    .editions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    @media (max-width: 780px) {
+      .editions-grid { grid-template-columns: 1fr; }
+    }
+    .edition-card {
+      background: var(--surface);
+      border: 2px solid var(--line);
+      border-radius: 26px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+    }
+    .edition-card--patreon {
+      background: linear-gradient(145deg, #fffdf4 0%, #e7fbf8 100%);
+      border-color: var(--teal);
+      position: relative;
+      box-shadow: 0 18px 44px rgba(0, 168, 150, 0.14);
+    }
+    .edition-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .edition-badge--free { background: var(--sun-soft); color: #9a3412; }
+    .edition-badge--pro { background: var(--teal); color: #fff; }
+    .edition-card h3 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+    .edition-card__sub {
+      margin: 0 0 18px;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+    }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+    .check-list .chk {
+      font-weight: 800;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+    .edition-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Feature Showcase Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 920px) {
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .features-grid { grid-template-columns: 1fr; }
+    }
+    .feat-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .feat-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--sun);
+      box-shadow: var(--shadow-md);
+    }
+    .feat-card__icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--sun-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+    .feat-card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 6px;
+    }
+    .feat-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+
+    /* About & Airwave Network */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    @media (max-width: 820px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-card--network {
+      background: linear-gradient(135deg, #181824 0%, #27213c 100%);
+      color: #fff;
+      border-color: rgba(255, 210, 63, 0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .info-card--network p {
+      color: rgba(255, 255, 255, 0.84);
+    }
+    .network-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 210, 63, 0.16);
+      color: var(--sun);
+      border: 1px solid rgba(255, 210, 63, 0.35);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    /* Podcast Apps Row */
+    .platforms-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .platform-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 18px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .platform-chip:hover {
+      transform: translateY(-2px);
+      border-color: var(--orange);
+    }
+    .platform-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 820px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .contact-card h3 { font-size: 1.15rem; }
+    .contact-card p { margin: 0; font-size: 0.89rem; color: var(--ink-soft); flex: 1; }
+    .contact-link {
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--orange);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    @media (max-width: 960px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    .contact-link:hover { text-decoration: underline; }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 28px 0 36px;
+      margin-top: 24px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+    .footer-brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+    }
+    .footer-muted {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+    .footer-links a { text-decoration: none; }
+    .footer-links a:hover { color: var(--orange); }
+  </style>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="nav-bar">
+    <div class="wrap nav-bar__inner">
+      <a href="#top" class="brand">
+        <img src="./icons/logo-192.png" alt="Fun Facts Daily" class="brand__logo" width="44" height="44" />
+        <span>
+          <span class="brand__name">Fun Facts Daily</span>
+          <span class="brand__sub">Just the good stuff</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#features">Web App Features</a>
+        <a href="#editions">Free vs. Ad-Free</a>
+        <a href="#about">About &amp; Network</a>
+        <a href="#listen">Podcast Apps</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-ctas">
+        <a href="https://app.funfactsdailypodcast.com" class="btn btn--ghost btn--sm">☀️ Free Web App</a>
+        <a href="https://patreon.funfactsdailypodcast.com" class="btn btn--ink btn--sm">✨ Patreon Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">☀️ An Airwave Media Podcast • New Episodes Weekdays</div>
+          <h1 class="hero__title">Curiosity every day.<br /><span>Just the good stuff.</span></h1>
+          <p class="hero__lead">
+            Welcome to the official home of <strong>Fun Facts Daily with Kyle Wood</strong>! Dive into 435+ bite-sized,
+            family-friendly episodes—plus our interactive web app packed with a 3D Global Explorer, curated playlists,
+            trivia games, and practical everyday tips.
+          </p>
+
+          <div class="hero__actions">
+            <a href="https://app.funfactsdailypodcast.com" class="btn btn--sun">
+              ☀️ Open the Free Web App →
+            </a>
+            <a href="https://patreon.funfactsdailypodcast.com" class="btn btn--ink">
+              ✨ Sign In with Patreon (Ad-Free) →
+            </a>
+          </div>
+          <p class="hero__subnote">
+            Want 100% ad-free episodes across the whole hub?
+            <a href="https://www.patreon.com/cw/FunFactsDailyPod" target="_blank" rel="noopener">Join Fun Facts Daily on Patreon ↗</a>
+          </p>
+
+          <div class="hero__stats">
+            <div class="hero-stat">
+              <strong>435+</strong>
+              <span>Archive Episodes</span>
+            </div>
+            <div class="hero-stat">
+              <strong>440+</strong>
+              <span>News You Can Use Tips</span>
+            </div>
+            <div class="hero-stat">
+              <strong>100%</strong>
+              <span>Family-Friendly</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Latest Episode Preview Card -->
+        <aside class="ep-showcase" aria-label="Latest Episode Preview">
+          <div class="ep-showcase__top">
+            <span class="live-pill">🎙️ Latest Episode</span>
+            <span class="ep-showcase__meta" id="latest-ep-meta">Updated live from feed</span>
+          </div>
+          <div class="ep-showcase__art-row">
+            <img
+              src="./icons/logo-512.png"
+              alt="Fun Facts Daily Latest Episode"
+              class="ep-showcase__art"
+              id="latest-ep-art"
+            />
+            <div>
+              <h2 class="ep-showcase__title" id="latest-ep-title">Fun Facts Daily — Newest Episode</h2>
+              <div class="ep-showcase__meta" id="latest-ep-sub">Hosted by Kyle Wood • Listen in the Web App</div>
+            </div>
+          </div>
+          <p class="ep-showcase__desc" id="latest-ep-desc">
+            Every weekday brings a fresh, surprising deep dive into science, history, nature, food, and the hidden stories behind everyday life.
+          </p>
+          <div class="ep-showcase__btns">
+            <a href="https://app.funfactsdailypodcast.com" class="btn btn--sun btn--sm" id="latest-ep-free-link">▶ Listen Free</a>
+            <a href="https://patreon.funfactsdailypodcast.com" class="btn btn--teal btn--sm">✨ Listen Ad-Free</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Web App Features Showcase -->
+    <section class="section section--tint" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <div class="eyebrow">🚀 Inside the Interactive Web App</div>
+          <h2 class="section__title">Way More Than an Audio Player</h2>
+          <p class="section__desc">
+            Save the Fun Facts Daily Hub right to your phone or tablet home screen for quick daily visits, road trips, classrooms, and family game nights.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feat-card">
+            <div class="feat-card__icon">🌍</div>
+            <h3>3D Global Explorer &amp; Space</h3>
+            <p>Drag, spin, and zoom our realistic world globe to uncover 100+ stories by continent—or launch into The Final Frontier for space episodes.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">🎧</div>
+            <h3>Smart Playlists &amp; Quests</h3>
+            <p>Pick topic or vibe mixes like <em>Dinner Table Starters</em> and <em>Too Cool for School</em>, generate instant keyword playlists, or publish &amp; remix community queues.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">⚡</div>
+            <h3>Trivia Challenge &amp; Multiplayer</h3>
+            <p>Test your knowledge solo across 430+ episodes, or host a live Play with Friends game where everyone joins on their phones with a quick QR scan.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">🔍</div>
+            <h3>5 Clues, 1 Topic</h3>
+            <p>A game for the ultimate fans—see if you can name the episode’s subject in five clues or fewer, complete with a built-in audio teaser!</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">🎭</div>
+            <h3>Two Truths and a Lie</h3>
+            <p>Challenge yourself to tell fact from fiction! Flip three cards each round to spot the sneaky lie hidden among surprising true fun facts.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">💡</div>
+            <h3>News You Can Use</h3>
+            <p>Browse and search practical, real-life tips from every single episode in the archives—flip any cover art card to reveal the tip and listen immediately.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">🔎</div>
+            <h3>Explore the Archives</h3>
+            <p>Search all 435+ episodes by topic, keyword, or category, stream right inside each episode card, and ❤️ your favorites to build a custom playlist.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">🏅</div>
+            <h3>Badges, Sync &amp; Share Cards</h3>
+            <p>Collect points toward 24 listening &amp; achievement badges, share sleek cards with scannable QR codes, and keep playing seamlessly with the sticky mini-player.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-card__icon">📬</div>
+            <h3>Suggest a Topic</h3>
+            <p>Be a part of the show! Submit your suggestions for topics you’d love Kyle to cover in future episodes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Choose Your Experience: Free vs Ad-Free Patreon -->
+    <section class="section" id="editions">
+      <div class="wrap">
+        <div class="section__head">
+          <div class="eyebrow">🎧 Choose Your Hub Experience</div>
+          <h2 class="section__title">Listen Free, or Go 100% Ad-Free on Patreon</h2>
+          <p class="section__desc">
+            Both versions give you the entire interactive Fun Facts Daily web app—pick the experience that fits you best!
+          </p>
+        </div>
+
+        <div class="editions-grid">
+          <!-- Free Edition -->
+          <div class="edition-card">
+            <span class="edition-badge edition-badge--free">☀️ Free Forever</span>
+            <h3>Free Podcast Hub</h3>
+            <p class="edition-card__sub">Jump straight in with zero sign-up required—supported by podcast sponsors.</p>
+            <ul class="check-list">
+              <li><span class="chk">✓</span><span>Stream all 435+ archive episodes &amp; new weekday releases</span></li>
+              <li><span class="chk">✓</span><span>Spin the 3D Global Explorer &amp; Final Frontier space widget</span></li>
+              <li><span class="chk">✓</span><span>Build custom playlists, remix community mixes &amp; play Trivia Quests</span></li>
+              <li><span class="chk">✓</span><span>Play Trivia Challenge (Solo &amp; Play with Friends), 5 Clues &amp; Two Truths</span></li>
+              <li><span class="chk">✓</span><span>Flip 440+ News You Can Use tip cards &amp; earn 24 badges</span></li>
+            </ul>
+            <div class="edition-actions">
+              <a href="https://app.funfactsdailypodcast.com" class="btn btn--sun">
+                ☀️ Continue to Free Hub →
+              </a>
+            </div>
+          </div>
+
+          <!-- Patreon Ad-Free Edition -->
+          <div class="edition-card edition-card--patreon">
+            <span class="edition-badge edition-badge--pro">✨ Supporter Edition • Just $3/Month</span>
+            <h3>Ad-Free Patreon Member Hub</h3>
+            <p class="edition-card__sub">Everything in the Free Hub—completely ad-free, distraction-free, and a better value every single weekday.</p>
+            <ul class="check-list">
+              <li><span class="chk">✓</span><span><strong>100% ad-free audio</strong> across all 435+ episodes &amp; every new weekday release—plus a clean, clutter-free hub with zero promos.</span></li>
+              <li><span class="chk">✓</span><span><strong>The catalog grows, not the price:</strong> Get new weekday episodes, ongoing new app games &amp; features, <em>plus</em> ad-free versions of Kyle’s previous podcasts, <em>Who ARTed</em> and <em>Art Smart</em>—all for just <strong>$3/month</strong>, making it a better value every day.</span></li>
+              <li><span class="chk">✓</span><span><strong>Host Play with Friends matches</strong>—your friends &amp; family always join free via QR code with no login required!</span></li>
+              <li><span class="chk">✓</span><span><strong>Keep the good stuff coming every day:</strong> Creating Fun Facts Daily is a labor of love, and hardware, software, websites, and hosting all cost money. Subscribing on Patreon is the best way to help cover production costs.</span></li>
+            </ul>
+            <div class="edition-actions">
+              <a href="https://patreon.funfactsdailypodcast.com" class="btn btn--ink">
+                🔑 Sign In with Patreon →
+              </a>
+              <a href="https://www.patreon.com/cw/FunFactsDailyPod" target="_blank" rel="noopener" class="btn btn--teal">
+                💛 Join on Patreon for $3/mo ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Podcast & Airwave Media Network -->
+    <section class="section section--tint" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="info-card">
+            <div class="eyebrow">🎙️ About the Show</div>
+            <h2 style="font-size:1.85rem;margin-bottom:12px;">Fun Facts Daily: Just the Good Stuff</h2>
+            <p style="margin:0 0 12px;color:var(--ink-soft);">
+              <strong>Fun Facts Daily</strong> is an all-ages podcast hosted, written, recorded, mixed and edited by
+              <strong>Kyle Wood</strong>, a veteran elementary school teacher. Every episode is safe for work, clean and
+              appropriate for listeners of all ages. In fact, on the first Friday of every month, Kyle’s kids co-host for a
+              <em>Family Fun Friday</em>.
+            </p>
+            <p style="margin:0 0 12px;color:var(--ink-soft);">
+              Every episode has a fact or fiction challenge to get you thinking critically, a word of the day, five fun facts
+              and a practical tip to help you learn, grow and live better. Tune in every weekday for odd and amazing insights
+              into everyday objects, animals, art, food, history, science and more. We’re covering everything awesome around
+              the world and beyond in just about 10–15 minutes every weekday.
+            </p>
+            <p style="margin:0;color:var(--ink-soft);">
+              Whether you’re looking for a lively 10-minute morning commute companion, fresh K–12 classroom conversation starters,
+              or trivia fuel for your next family dinner, there’s always a rabbit hole waiting for you to explore in the archive.
+            </p>
+          </div>
+
+          <div class="info-card info-card--network">
+            <div>
+              <h2 style="font-size:1.7rem;margin-bottom:12px;color:#fff;">Proud Member of Airwave Media</h2>
+              <p style="margin:0 0 22px;font-size:0.96rem;line-height:1.6;">
+                Fun Facts Daily is an <strong>Airwave Media</strong> podcast—a curated network of smart, engaging shows dedicated
+                to history, science, and culture for the constantly curious.
+              </p>
+            </div>
+            <div>
+              <a href="https://www.airwavemedia.com" target="_blank" rel="noopener" class="btn btn--sun btn--sm">
+                Visit Airwave Media ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listen on Your Favorite Podcast App (Top 15 Platforms) -->
+    <section class="section" id="listen">
+      <div class="wrap" style="text-align:center;">
+        <div class="eyebrow">📱 Listen Anywhere</div>
+        <h2 class="section__title">Follow Fun Facts Daily on Your Favorite Podcast App</h2>
+        <p class="section__desc" style="max-width:640px;margin:0 auto;">
+          Prefer listening in a traditional podcast player? Follow Fun Facts Daily free across the top 15 podcast platforms—or open our web app for games, playlists, and the 3D globe!
+        </p>
+
+        <div class="platforms-row">
+          <!-- 1. Apple Podcasts -->
+          <a href="https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#9933FF;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><circle cx="12" cy="11" r="2.2"/><path d="M12 14.5c-1.8 0-3 1.1-2.7 3.1l.4 2.7c.1.7.7 1.2 1.4 1.2h1.8c.7 0 1.3-.5 1.4-1.2l.4-2.7c.3-2-.9-3.1-2.7-3.1z"/><path d="M12 3a8 8 0 0 0-5.4 13.9.8.8 0 1 0 1.1-1.2A6.4 6.4 0 1 1 16.3 15.7a.8.8 0 1 0 1.1 1.2A8 8 0 0 0 12 3z"/></svg>
+            </span>
+            <span>Apple Podcasts</span>
+          </a>
+
+          <!-- 2. Spotify -->
+          <a href="https://open.spotify.com/show/6Zc3C8l4L3AAdEKIkjpIOY" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#1DB954;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 9.8c3.6-1 7.8-.8 11 .7"/><path d="M7.5 13.3c2.9-.8 6.3-.6 8.9.6"/><path d="M8.5 16.6c2.2-.5 4.9-.4 6.9.5"/></svg>
+            </span>
+            <span>Spotify</span>
+          </a>
+
+          <!-- 3. YouTube -->
+          <a href="https://www.youtube.com/@KyleWoodArtEd" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#FF0000;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><path d="M9.5 7.5l7 4.5-7 4.5v-9z"/></svg>
+            </span>
+            <span>YouTube</span>
+          </a>
+
+          <!-- 4. Amazon Music -->
+          <a href="https://music.amazon.com/podcasts/c7c07d39-5d4e-4098-a172-ac831e041921/fun-facts-daily" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#00A8E1;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 14.5c4 3 10 3 14 0"/><path d="M16.5 14.2l2.7.2-.6 2.6"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg>
+            </span>
+            <span>Amazon Music</span>
+          </a>
+
+          <!-- 5. iHeartRadio -->
+          <a href="https://www.iheart.com/search/?q=Fun+Facts+Daily+Kyle+Wood" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#C6002B;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><path d="M12 19.5l-1.2-1.1C6.2 14.3 3.5 11.8 3.5 8.6 3.5 6.1 5.4 4.2 7.9 4.2c1.4 0 2.8.7 3.6 1.8.8-1.1 2.2-1.8 3.6-1.8 2.5 0 4.4 1.9 4.4 4.4 0 3.2-2.7 5.7-7.3 9.8L12 19.5z"/></svg>
+            </span>
+            <span>iHeartRadio</span>
+          </a>
+
+          <!-- 6. Audible -->
+          <a href="https://www.audible.com/search?keywords=Fun+Facts+Daily+Kyle+Wood" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#F7991C;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M4 15.5l8-5 8 5"/><path d="M7 11.5a6.5 6.5 0 0 1 10 0"/><path d="M10 9a2.8 2.8 0 0 1 4 0"/></svg>
+            </span>
+            <span>Audible</span>
+          </a>
+
+          <!-- 7. Pandora -->
+          <a href="https://www.pandora.com/search/Fun%20Facts%20Daily%20Kyle%20Wood/podcasts" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#005483;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><path d="M8 5h5.2c3.2 0 5.3 1.9 5.3 4.8 0 3.1-2.2 5-5.5 5H11v4.2H8V5zm3 2.7v4.4h1.8c1.6 0 2.6-.8 2.6-2.2 0-1.4-1-2.2-2.6-2.2H11z"/></svg>
+            </span>
+            <span>Pandora</span>
+          </a>
+
+          <!-- 8. Pocket Casts -->
+          <a href="https://pca.st/itunes/1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#F43E37;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 19a7 7 0 1 1 7-7"/><path d="M12 15.5a3.5 3.5 0 1 1 3.5-3.5"/></svg>
+            </span>
+            <span>Pocket Casts</span>
+          </a>
+
+          <!-- 9. Overcast -->
+          <a href="https://overcast.fm/itunes1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#FC7E0F;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="#fff"/><path d="M8.5 8.5a5 5 0 0 0 0 7"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+            </span>
+            <span>Overcast</span>
+          </a>
+
+          <!-- 10. Castbox -->
+          <a href="https://castbox.fm/vic/1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#F55B23;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M6 10v4"/><path d="M10 7v10"/><path d="M14 9v6"/><path d="M18 11v2"/></svg>
+            </span>
+            <span>Castbox</span>
+          </a>
+
+          <!-- 11. Podcast Addict -->
+          <a href="https://podcastaddict.com/feed/https%3A%2F%2Ffeeds.megaphone.fm%2FARML3789803370" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#F4842D;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.3" fill="#fff"/></svg>
+            </span>
+            <span>Podcast Addict</span>
+          </a>
+
+          <!-- 12. Goodpods -->
+          <a href="https://goodpods.com/search/Fun%20Facts%20Daily" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#EAB308;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M9 13.5c.8 1.3 2 2 3 2s2.2-.7 3-2"/><circle cx="9.5" cy="10" r="1" fill="#fff"/><circle cx="14.5" cy="10" r="1" fill="#fff"/></svg>
+            </span>
+            <span>Goodpods</span>
+          </a>
+
+          <!-- 13. Castro -->
+          <a href="https://castro.fm/itunes/1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#00B265;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M10 9.5l5 2.5-5 2.5v-5z" fill="#fff"/></svg>
+            </span>
+            <span>Castro</span>
+          </a>
+
+          <!-- 14. Player FM -->
+          <a href="https://player.fm/subscribe?id=https%3A%2F%2Ffeeds.megaphone.fm%2FARML3789803370" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#E53935;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><path d="M8 6.5l10 5.5-10 5.5v-11z"/></svg>
+            </span>
+            <span>Player FM</span>
+          </a>
+
+          <!-- 15. Podcast Republic -->
+          <a href="https://www.podcastrepublic.net/podcast/1810507693" target="_blank" rel="noopener" class="platform-chip">
+            <span class="platform-dot" style="background:#2563EB;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 13a7 7 0 0 1 14 0"/><rect x="4" y="13" width="3.5" height="5.5" rx="1.5" fill="#fff"/><rect x="16.5" y="13" width="3.5" height="5.5" rx="1.5" fill="#fff"/></svg>
+            </span>
+            <span>Podcast Republic</span>
+          </a>
+        </div>
+
+        <p style="margin:18px 0 0;font-size:0.84rem;color:var(--ink-muted);">
+          Use another podcast app? Copy our <a href="https://feeds.megaphone.fm/ARML3789803370" target="_blank" rel="noopener" style="color:var(--orange);font-weight:700;text-decoration:underline;">Direct RSS Feed ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact, Topic Suggestions & Advertising -->
+    <section class="section section--tint" id="contact">
+      <div class="wrap">
+        <div class="section__head">
+          <div class="eyebrow">📬 Get in Touch</div>
+          <h2 class="section__title">Questions, Topic Ideas &amp; Partnerships</h2>
+          <p class="section__desc">We love hearing from listeners, teachers, families, and sponsors!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>💡 Suggest an Episode Topic</h3>
+            <p>Have a quirky question or topic you’d love Kyle to explore in a future episode? Send it straight through our Topic Suggestion form!</p>
+            <a href="https://app.funfactsdailypodcast.com/#suggest" class="btn btn--sun btn--sm" style="align-self:flex-start;">
+              Suggest a Topic →
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h3>✉️ Listener &amp; Press Contact</h3>
+            <p>Questions about the show, classroom use, press inquiries, or feedback on the web app? Drop Kyle an email anytime.</p>
+            <a href="mailto:funfactsdailypod@gmail.com" class="contact-link">funfactsdailypod@gmail.com</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>📢 Advertising &amp; Sponsorships</h3>
+            <p>Interested in advertising on Fun Facts Daily? Sponsorships are managed by our partners at the Airwave Media network.</p>
+            <a href="mailto:advertising@airwavemedia.com" class="contact-link">advertising@airwavemedia.com</a>
+            <a href="https://www.airwavemedia.com" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:var(--ink-soft);">www.airwavemedia.com ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="./icons/logo-192.png" alt="Fun Facts Daily" width="38" height="38" />
+        <div>
+          <strong>Fun Facts Daily</strong> with Kyle Wood
+          <div class="footer-muted">Just the good stuff. • An <a href="https://www.airwavemedia.com" target="_blank" rel="noopener" style="text-decoration:underline;">Airwave Media</a> podcast.</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://app.funfactsdailypodcast.com">Free Web App</a>
+        <a href="https://patreon.funfactsdailypodcast.com">Patreon Ad-Free Login</a>
+        <a href="https://www.patreon.com/cw/FunFactsDailyPod" target="_blank" rel="noopener">Join Patreon ↗</a>
+        <a href="https://www.airwavemedia.com" target="_blank" rel="noopener">Airwave Media ↗</a>
+        <a href="mailto:funfactsdailypod@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hydrate the Latest Episode Hero Card live from /api/latest-rss -->
+  <script>
+    (async function loadLatestEpisodePreview() {
+      try {
+        const res = await fetch('/api/latest-rss');
+        if (!res.ok) return;
+        const ep = await res.json();
+        if (!ep || !ep.title) return;
+
+        const artEl = document.getElementById('latest-ep-art');
+        const titleEl = document.getElementById('latest-ep-title');
+        const descEl = document.getElementById('latest-ep-desc');
+        const metaEl = document.getElementById('latest-ep-meta');
+        const subEl = document.getElementById('latest-ep-sub');
+        const freeLink = document.getElementById('latest-ep-free-link');
+
+        if (artEl && ep.artworkUrl) {
+          artEl.src = ep.artworkUrl;
+          artEl.alt = ep.title;
+        }
+        if (titleEl) titleEl.textContent = ep.title;
+        if (descEl && ep.description) descEl.textContent = ep.description;
+
+        const parts = [];
+        if (ep.pubDate) {
+          const d = new Date(ep.pubDate);
+          if (!Number.isNaN(d.getTime())) {
+            parts.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }));
+          }
+        }
+        if (ep.durationSec) {
+          const mins = Math.max(1, Math.round(Number(ep.durationSec) / 60));
+          parts.push(mins + ' min');
+        }
+        if (metaEl && parts.length) metaEl.textContent = parts.join(' • ');
+        if (subEl) subEl.textContent = 'Hosted by Kyle Wood • Stream now in the Hub';
+        if (freeLink && ep.guid) {
+          freeLink.href = 'https://app.funfactsdailypodcast.com/#ep=' + encodeURIComponent(ep.guid);
+        }
+      } catch {
+        // Fallback static text stays cleanly in place
+      }
+    })();
+  </script>
+</body>
+</html>
