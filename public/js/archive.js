@@ -4,6 +4,12 @@ import { getLikeCount, renderLikeBtnHtml } from './likes.js';
 
 const PAGE_SIZE = 24;
 
+function getPubTimestamp(ep) {
+  if (!ep || !ep.pubDate) return 0;
+  const t = Date.parse(String(ep.pubDate).trim());
+  return Number.isFinite(t) ? t : 0;
+}
+
 export function mountArchiveView(container, { episodes, onShareCard }) {
   let query = '';
   let activeCategory = 'ALL';
@@ -24,8 +30,10 @@ export function mountArchiveView(container, { episodes, onShareCard }) {
       return true;
     });
 
-    if (sortBy === 'popular') {
-      list = [...list].sort((a, b) => getLikeCount(b.guid) - getLikeCount(a.guid) || a.index - b.index);
+    if (sortBy === 'newest') {
+      list = [...list].sort((a, b) => getPubTimestamp(b) - getPubTimestamp(a) || (a.index ?? 999999) - (b.index ?? 999999));
+    } else if (sortBy === 'popular') {
+      list = [...list].sort((a, b) => getLikeCount(b.guid) - getLikeCount(a.guid) || getPubTimestamp(b) - getPubTimestamp(a));
     } else if (sortBy === 'shortest') {
       list = [...list].sort((a, b) => (a.durationSec || 9999) - (b.durationSec || 9999));
     } else if (sortBy === 'az') {

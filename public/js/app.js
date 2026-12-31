@@ -46,6 +46,7 @@ let patreonAdFreeByTitle = null;
 
 let currentView = 'home';
 let currentSpotlightGuid = '';
+let hasRenderedInitialView = false;
 let currentCleanup = null;
 let currentRandomEp = null;
 let deferredInstallPrompt = null;
@@ -902,6 +903,40 @@ function normalizeEpTitle(title) {
     .trim();
 }
 
+function parsePubTime(pubDate) {
+  if (!pubDate) return 0;
+  const t = Date.parse(String(pubDate).trim());
+  return Number.isFinite(t) ? t : 0;
+}
+
+function sortCatalogsNewestFirst() {
+  episodes.sort((a, b) => {
+    const diff = parsePubTime(b.pubDate) - parsePubTime(a.pubDate);
+    if (diff !== 0) return diff;
+    return (a.index ?? 999999) - (b.index ?? 999999);
+  });
+  episodes.forEach((ep, idx) => {
+    ep.index = idx;
+    ep._pubTs = parsePubTime(ep.pubDate);
+  });
+
+  if (tips.length) {
+    tips.sort((a, b) => {
+      const ta = epByGuid.get(a.guid)?._pubTs || parsePubTime(a.pubDate);
+      const tb = epByGuid.get(b.guid)?._pubTs || parsePubTime(b.pubDate);
+      return tb - ta;
+    });
+  }
+
+  if (fiveCluesPuzzles.length) {
+    fiveCluesPuzzles.sort((a, b) => {
+      const ta = parsePubTime(a.pubDate) || epByGuid.get(a.guid)?._pubTs || 0;
+      const tb = parsePubTime(b.pubDate) || epByGuid.get(b.guid)?._pubTs || 0;
+      return tb - ta;
+    });
+  }
+}
+
 function makeCluePattern(topic) {
   return String(topic || '')
     .split(/\s+/)
@@ -1094,7 +1129,7 @@ async function mergeApprovedDrafts() {
       else twoTruthsSets.unshift(setObj);
     }
 
-    // Merge News You Can Use tip
+    // Merge News You Can Use tip (update in place if same id OR same episode guid)
     if (p.tip && p.tip.tip) {
       const tipObj = {
         id: `draft-tip-${row.guid}`,
@@ -1107,16 +1142,20 @@ async function mergeApprovedDrafts() {
         appleUrl: newEp.appleUrl,
         durationSec: newEp.durationSec,
         cueSeconds: newEp.cueSeconds,
+        pubDate: row.pub_date || '',
         tip: p.tip.tip,
         keywords: Array.isArray(p.tip.keywords) ? p.tip.keywords : kw
       };
-      const tIdx = tips.findIndex((x) => x.id === tipObj.id);
-      if (tIdx >= 0) tips[tIdx] = tipObj;
+      const tIdx = tips.findIndex((x) => x.id === tipObj.id || x.guid === row.guid);
+      if (tIdx >= 0) tips[tIdx] = { ...tips[tIdx], ...tipObj, id: tips[tIdx].id };
       else tips.unshift(tipObj);
     }
   }
 
-  // Refresh category counts in playlistsData
+  // Always sort episodes, tips, and puzzles strictly newest pubDate first
+  sortCatalogsNewestFirst();
+
+  // Refresh category counts & newest-first queues in playlistsData
   if (playlistsData?.categories) {
     for (const c of playlistsData.categories) {
       const matching = episodes.filter((ep) => (ep.categories || [ep.primaryCategory]).includes(c.title));
@@ -1131,16 +1170,25 @@ async function mergeApprovedDrafts() {
 }
 
 // Silently fetch the newest episode metadata from Megaphone RSS (NO AI question generation!)
-async function refreshLiveLatestEpisode() {
+async function refreshLiveLatestEpisode({ rerender = true } = {}) {
   try {
     const res = await fetch('/api/latest-rss');
     if (!res.ok) return;
     const live = await res.json();
     if (!live || !live.guid || !live.audioUrl) return;
 
-    const existing = epByGuid.get(live.guid);
+    const prevLatestGuid = (liveLatestEpisode || episodes[0])?.guid || '';
+
+    // Match by GUID OR normalized title (prevents duplicate cards when Patreon RSS uses different GUIDs)
+    const existing =
+      epByGuid.get(live.guid) ||
+      episodes.find((e) => normalizeEpTitle(e.title) === normalizeEpTitle(live.title));
+
     if (existing) {
+      if (live.pubDate && !existing.pubDate) existing.pubDate = live.pubDate;
+      if (live.isAdFree && live.audioUrl) existing.audioUrl = live.audioUrl;
       liveLatestEpisode = { ...existing, _isLiveFeed: true };
+      sortCatalogsNewestFirst();
     } else {
       const cleanDesc = live.description || 'Listen to the newest episode of Fun Facts Daily with Kyle Wood!';
       const liveKeywords = `${live.title || ''} ${cleanDesc}`
@@ -1164,19 +1212,24 @@ async function refreshLiveLatestEpisode() {
         shortFact: cleanDesc,
         _isLiveFeed: true
       };
-      liveLatestEpisode = freshEp;
       if (patreonAdFreeByTitle) {
         const match = patreonAdFreeByTitle[normalizeEpTitle(freshEp.title)];
         if (match) freshEp.audioUrl = match;
       }
-      if (!epByGuid.has(freshEp.guid)) {
-        episodes.unshift(freshEp);
-      }
+      liveLatestEpisode = freshEp;
+      episodes.unshift(freshEp);
       epByGuid.set(freshEp.guid, freshEp);
-      if (currentView === 'home') {
+      sortCatalogsNewestFirst();
+    }
+
+    if (rerender && hasRenderedInitialView) {
+      const nextLatestGuid = liveLatestEpisode?.guid || '';
+      if (currentView === 'home' && nextLatestGuid && nextLatestGuid !== prevLatestGuid) {
         renderHomeView(appView);
-      } else if (currentView === 'episode' && currentSpotlightGuid === freshEp.guid) {
-        renderEpisodeSpotlightView(appView, freshEp);
+      } else if (currentView === 'archive') {
+        mountArchiveView(appView, { episodes, onShareCard: handleShareCard });
+      } else if (currentView === 'episode' && currentSpotlightGuid === liveLatestEpisode?.guid) {
+        renderEpisodeSpotlightView(appView, liveLatestEpisode);
       }
     }
   } catch {
@@ -1217,10 +1270,14 @@ async function boot() {
 
     epByGuid = new Map(episodes.map((e) => [e.guid, e]));
     await Promise.all([mergeApprovedDrafts(), initPatreonEdition()]);
+    sortCatalogsNewestFirst();
+    // Race live RSS check against a quick 1.5s budget so Home displays the newest episode immediately on first paint!
+    const liveRssPromise = refreshLiveLatestEpisode({ rerender: true });
+    await Promise.race([liveRssPromise, new Promise((resolve) => setTimeout(resolve, 1500))]);
+
     bindGlobalInlinePlayerEvents((guid) => epByGuid.get(guid));
     bindGlobalLikeEvents(showToast);
     initLikesEngine();
-    refreshLiveLatestEpisode();
 
     // Register Service Worker for PWA installability
     if ('serviceWorker' in navigator) {
@@ -1248,6 +1305,7 @@ async function boot() {
       const r = routeFromHash();
       navigate(r.view, { ...r, fromHash: true });
     }
+    hasRenderedInitialView = true;
   } catch (err) {
     appView.innerHTML = `
       <div class="card" style="text-align:center;padding:40px;">
